@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "archive": "ahmp",
+ "portal": "pragapublica",
+ "portal_id": "0E38C4CF8F274DB78091835F63BEA176",
+ "url": "https://katalog.ahmp.cz/pragapublica/permalink?xid=0E38C4CF8F274DB78091835F63BEA176",
+ "signature": "VÍT N3Z2O1 Vít",
+ "parish": "VÍT N3Z2O1 Vít",
+ "records": {
+  "O": "1659",
+  "N": "1654"
+ },
+ "points": [
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1654,
+   "by": "schranka"
+  },
+  {
+   "scan": 85,
+   "type": "O",
+   "year": 1659,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "ahmp",
+ "portal": "pragapublica",
+ "portal_id": "7C9B98690F254F82A7D0D4AF3B1E6B26",
+ "url": "https://katalog.ahmp.cz/pragapublica/permalink?xid=7C9B98690F254F82A7D0D4AF3B1E6B26",
+ "signature": "STD N1 Stodůlky",
+ "parish": "STD N1 Stodůlky",
+ "records": {
+  "N": "1795"
+ },
+ "points": [
+  {
+   "scan": 41,
+   "type": "N",
+   "year": 1795,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ]
+}

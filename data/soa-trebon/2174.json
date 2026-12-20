@@ -11,6 +11,12 @@
  },
  "points": [
   {
+   "scan": 76,
+   "type": "N",
+   "year": 1854,
+   "by": "schranka"
+  },
+  {
    "scan": 107,
    "type": "N",
    "year": 1855,
@@ -30,6 +36,12 @@
    "year": 1861,
    "months": "II",
    "by": "mpeterka"
+  },
+  {
+   "scan": 356,
+   "type": "N",
+   "year": 1861,
+   "by": "schranka"
   }
  ],
  "sources": [
@@ -40,6 +52,10 @@
   {
    "by": "mpeterka",
    "date": "2026-12-19"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
   }
  ]
 }

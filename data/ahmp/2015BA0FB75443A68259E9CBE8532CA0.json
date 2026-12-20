@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "archive": "ahmp",
+ "portal": "pragapublica",
+ "portal_id": "2015BA0FB75443A68259E9CBE8532CA0",
+ "url": "https://katalog.ahmp.cz/pragapublica/permalink?xid=2015BA0FB75443A68259E9CBE8532CA0",
+ "signature": "LBC N8O8Z7 Liboc N+O+Z",
+ "parish": "LBC N8O8Z7 Liboc N+O+Z",
+ "records": {
+  "Z": "1771–1786",
+  "O": "1771–1786",
+  "N": "1771–1786"
+ },
+ "points": [
+  {
+   "scan": 7,
+   "type": "O",
+   "year": 1771,
+   "by": "schranka"
+  },
+  {
+   "scan": 138,
+   "type": "Z",
+   "year": 1771,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ]
+}

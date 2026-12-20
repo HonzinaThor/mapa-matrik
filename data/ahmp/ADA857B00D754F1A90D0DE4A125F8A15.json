@@ -161,6 +161,30 @@
    "by": "kosarlukascz"
   },
   {
+   "scan": 30,
+   "type": "N",
+   "year": 1699,
+   "by": "schranka"
+  },
+  {
+   "scan": 37,
+   "type": "N",
+   "year": 1701,
+   "by": "schranka"
+  },
+  {
+   "scan": 38,
+   "type": "N",
+   "year": 1701,
+   "by": "schranka"
+  },
+  {
+   "scan": 54,
+   "type": "N",
+   "year": 1705,
+   "by": "schranka"
+  },
+  {
    "scan": 55,
    "type": "N",
    "year": 1705,
@@ -192,6 +216,12 @@
    "months": "V–X",
    "page": "fol. 55",
    "by": "kosarlukascz"
+  },
+  {
+   "scan": 62,
+   "type": "N",
+   "year": 1708,
+   "by": "schranka"
   },
   {
    "scan": 80,
@@ -275,6 +305,12 @@
    "by": "matriky-index"
   },
   {
+   "scan": 149,
+   "type": "O",
+   "year": 1721,
+   "by": "schranka"
+  },
+  {
    "scan": 150,
    "type": "O",
    "year": 1722,
@@ -292,6 +328,18 @@
    "page": "fol. 6v–7",
    "note": "foliace oddílu zemřelých",
    "by": "kosarlukascz"
+  },
+  {
+   "scan": 171,
+   "type": "Z",
+   "year": 1713,
+   "by": "schranka"
+  },
+  {
+   "scan": 188,
+   "type": "Z",
+   "year": 1724,
+   "by": "schranka"
   }
  ],
  "sources": [
@@ -302,6 +350,10 @@
   {
    "by": "matriky-index",
    "date": "2026-11-30"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
   }
  ]
 }

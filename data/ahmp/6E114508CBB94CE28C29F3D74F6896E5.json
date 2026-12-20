@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "ahmp",
+ "portal": "pragapublica",
+ "portal_id": "6E114508CBB94CE28C29F3D74F6896E5",
+ "url": "https://katalog.ahmp.cz/pragapublica/permalink?xid=6E114508CBB94CE28C29F3D74F6896E5",
+ "signature": "VÍT N4O2 Vít",
+ "parish": "VÍT N4O2 Vít",
+ "records": {
+  "N": "1665"
+ },
+ "points": [
+  {
+   "scan": 28,
+   "type": "N",
+   "year": 1665,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ]
+}

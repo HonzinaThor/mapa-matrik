@@ -148,6 +148,12 @@
    "by": "kosarlukascz"
   },
   {
+   "scan": 46,
+   "type": "O",
+   "year": 1820,
+   "by": "schranka"
+  },
+  {
    "scan": 50,
    "type": "O",
    "year": 1822,
@@ -253,6 +259,10 @@
   {
    "by": "matriky-index",
    "date": "2026-11-29"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
   }
  ]
 }
