@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "7315",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/7315",
+ "signature": "Křečovice 06",
+ "parish": "Křečovice",
+ "records": {
+  "Z": "1784–1826"
+ },
+ "points": [
+  {
+   "scan": 33,
+   "type": "Z",
+   "year": 1814,
+   "by": "schranka"
+  },
+  {
+   "scan": 33,
+   "type": "Z",
+   "year": 1809,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ]
+}

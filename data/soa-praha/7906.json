@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "7906",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/7906",
+ "signature": "Všeradice 01",
+ "parish": "Všeradice",
+ "records": {
+  "N": "1767"
+ },
+ "points": [
+  {
+   "scan": 57,
+   "type": "N",
+   "year": 1767,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ]
+}

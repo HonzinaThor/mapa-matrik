@@ -26,6 +26,12 @@
  },
  "points": [
   {
+   "scan": 4,
+   "type": "N",
+   "year": 1772,
+   "by": "schranka"
+  },
+  {
    "scan": 50,
    "type": "O",
    "year": 1772,
@@ -83,6 +89,12 @@
    "by": "kosarlukascz"
   },
   {
+   "scan": 66,
+   "type": "O",
+   "year": 1793,
+   "by": "schranka"
+  },
+  {
    "scan": 70,
    "type": "O",
    "year": 1797,
@@ -117,6 +129,12 @@
    "months": "XI–VI",
    "page": "27",
    "by": "kosarlukascz"
+  },
+  {
+   "scan": 94,
+   "type": "Z",
+   "year": 1799,
+   "by": "schranka"
   },
   {
    "scan": 102,
@@ -162,6 +180,10 @@
   {
    "by": "matriky-index",
    "date": "2026-11-30"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
   }
  ]
 }

@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "9730",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/9730",
+ "signature": "Neveklov 11",
+ "parish": "Neveklov",
+ "records": {
+  "N": "1773"
+ },
+ "points": [
+  {
+   "scan": 6,
+   "type": "N",
+   "year": 1773,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ]
+}

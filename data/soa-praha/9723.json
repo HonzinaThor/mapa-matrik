@@ -21,11 +21,23 @@
    "by": "rudakvapil"
   },
   {
+   "scan": 34,
+   "type": "N",
+   "year": 1734,
+   "by": "schranka"
+  },
+  {
    "scan": 47,
    "type": "N",
    "year": 1736,
    "months": "VI",
    "by": "rudakvapil"
+  },
+  {
+   "scan": 86,
+   "type": "N",
+   "year": 1742,
+   "by": "schranka"
   },
   {
    "scan": 93,
@@ -35,11 +47,23 @@
    "by": "rudakvapil"
   },
   {
+   "scan": 133,
+   "type": "O",
+   "year": 1731,
+   "by": "schranka"
+  },
+  {
    "scan": 172,
    "type": "O",
    "year": 1745,
    "months": "IX",
    "by": "rudakvapil"
+  },
+  {
+   "scan": 193,
+   "type": "Z",
+   "year": 1735,
+   "by": "schranka"
   },
   {
    "scan": 216,
@@ -63,6 +87,12 @@
    "by": "rudakvapil"
   },
   {
+   "scan": 273,
+   "type": "Z",
+   "year": 1747,
+   "by": "schranka"
+  },
+  {
    "scan": 274,
    "type": "Z",
    "year": 1747,
@@ -73,6 +103,10 @@
  "sources": [
   {
    "by": "rudakvapil",
+   "date": "2026-12-20"
+  },
+  {
+   "by": "schranka",
    "date": "2026-12-20"
   }
  ]

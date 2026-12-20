@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "8344",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/8344",
+ "signature": "Maršovice 01",
+ "parish": "Maršovice",
+ "records": {
+  "N": "1729"
+ },
+ "points": [
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1729,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ]
+}

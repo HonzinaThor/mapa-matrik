@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "5043",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/5043",
+ "signature": "Dobřichovice 08",
+ "parish": "Dobřichovice",
+ "records": {
+  "Z": "1807"
+ },
+ "points": [
+  {
+   "scan": 117,
+   "type": "Z",
+   "year": 1807,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ]
+}

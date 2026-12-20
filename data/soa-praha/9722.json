@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "9722",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/9722",
+ "signature": "Neveklov 03",
+ "parish": "Neveklov",
+ "records": {
+  "O": "1726",
+  "N": "1714"
+ },
+ "points": [
+  {
+   "scan": 22,
+   "type": "N",
+   "year": 1714,
+   "by": "schranka"
+  },
+  {
+   "scan": 158,
+   "type": "O",
+   "year": 1726,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ]
+}

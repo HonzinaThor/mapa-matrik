@@ -28,6 +28,44 @@
  "order": "chronological",
  "points": [
   {
+   "scan": 128,
+   "type": "N",
+   "year": 1761,
+   "by": "schranka"
+  },
+  {
+   "scan": 147,
+   "type": "N",
+   "year": 1763,
+   "by": "schranka"
+  },
+  {
+   "scan": 174,
+   "type": "N",
+   "year": 1766,
+   "months": "IX",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 185,
+   "type": "N",
+   "year": 1768,
+   "by": "schranka"
+  },
+  {
+   "scan": 210,
+   "type": "O",
+   "year": 1748,
+   "months": "II",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 220,
+   "type": "O",
+   "year": 1752,
+   "by": "schranka"
+  },
+  {
    "scan": 272,
    "type": "N",
    "year": 1770,
@@ -95,20 +133,6 @@
    "by": "kosarlukascz"
   },
   {
-   "scan": 174,
-   "type": "N",
-   "year": 1766,
-   "months": "IX",
-   "by": "rudakvapil"
-  },
-  {
-   "scan": 210,
-   "type": "O",
-   "year": 1748,
-   "months": "II",
-   "by": "rudakvapil"
-  },
-  {
    "scan": 327,
    "type": "Z",
    "year": 1760,
@@ -130,6 +154,10 @@
   },
   {
    "by": "rudakvapil",
+   "date": "2026-12-20"
+  },
+  {
+   "by": "schranka",
    "date": "2026-12-20"
   }
  ]

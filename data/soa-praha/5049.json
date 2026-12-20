@@ -21,6 +21,12 @@
  },
  "points": [
   {
+   "scan": 7,
+   "type": "O",
+   "year": 1738,
+   "by": "schranka"
+  },
+  {
    "scan": 30,
    "type": "O",
    "year": 1749,
@@ -33,12 +39,22 @@
    "year": 1755,
    "months": "I–VIII",
    "by": "kosarlukascz"
+  },
+  {
+   "scan": 62,
+   "type": "O",
+   "year": 1767,
+   "by": "schranka"
   }
  ],
  "sources": [
   {
    "by": "kosarlukascz",
    "date": "2026-11-28"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
   }
  ]
 }

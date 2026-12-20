@@ -28,6 +28,12 @@
  ],
  "points": [
   {
+   "scan": 83,
+   "type": "N",
+   "year": 1746,
+   "by": "schranka"
+  },
+  {
    "scan": 263,
    "type": "N",
    "page": "fol. 129r",
@@ -71,6 +77,12 @@
    "months": "XII–IV",
    "page": "fol. 150v",
    "by": "kosarlukascz"
+  },
+  {
+   "scan": 307,
+   "type": "N",
+   "year": 1756,
+   "by": "schranka"
   },
   {
    "scan": 308,
@@ -136,6 +148,10 @@
   {
    "by": "matriky-index",
    "date": "2026-11-30"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
   }
  ]
 }
