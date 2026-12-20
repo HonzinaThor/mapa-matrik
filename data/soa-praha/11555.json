@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "11555",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/11555",
+ "signature": "Plaňany 02",
+ "parish": "Plaňany",
+ "records": {
+  "N": "1677–1733",
+  "O": "1677–1733",
+  "Z": "1677–1733"
+ },
+ "points": [
+  {
+   "scan": 41,
+   "type": "N",
+   "year": 1699,
+   "by": "schranka"
+  },
+  {
+   "scan": 51,
+   "type": "N",
+   "year": 1704,
+   "by": "schranka"
+  },
+  {
+   "scan": 77,
+   "type": "N",
+   "year": 1715,
+   "by": "schranka"
+  },
+  {
+   "scan": 100,
+   "type": "N",
+   "year": 1722,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ],
+ "scans": 219
+}

@@ -1,0 +1,87 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "10140",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/10140",
+ "signature": "Žleby 34",
+ "parish": "Žleby",
+ "records": {
+  "Z": "1837–1923"
+ },
+ "points": [
+  {
+   "scan": 22,
+   "type": "Z",
+   "year": 1849,
+   "by": "schranka"
+  },
+  {
+   "scan": 24,
+   "type": "Z",
+   "year": 1850,
+   "by": "schranka"
+  },
+  {
+   "scan": 36,
+   "type": "Z",
+   "year": 1860,
+   "by": "schranka"
+  },
+  {
+   "scan": 44,
+   "type": "Z",
+   "year": 1865,
+   "by": "schranka"
+  },
+  {
+   "scan": 47,
+   "type": "Z",
+   "year": 1866,
+   "by": "schranka"
+  },
+  {
+   "scan": 54,
+   "type": "Z",
+   "year": 1869,
+   "by": "schranka"
+  },
+  {
+   "scan": 56,
+   "type": "Z",
+   "year": 1870,
+   "by": "schranka"
+  },
+  {
+   "scan": 130,
+   "type": "Z",
+   "year": 1899,
+   "by": "schranka"
+  },
+  {
+   "scan": 143,
+   "type": "Z",
+   "year": 1905,
+   "by": "schranka"
+  },
+  {
+   "scan": 156,
+   "type": "Z",
+   "year": 1911,
+   "by": "schranka"
+  },
+  {
+   "scan": 166,
+   "type": "Z",
+   "year": 1917,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ],
+ "scans": 176
+}

@@ -1,0 +1,51 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "10112",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/10112",
+ "signature": "Žleby 06",
+ "parish": "Žleby",
+ "records": {
+  "N": "1823–1838"
+ },
+ "points": [
+  {
+   "scan": 7,
+   "type": "N",
+   "year": 1823,
+   "by": "schranka"
+  },
+  {
+   "scan": 80,
+   "type": "N",
+   "year": 1827,
+   "by": "schranka"
+  },
+  {
+   "scan": 140,
+   "type": "N",
+   "year": 1831,
+   "by": "schranka"
+  },
+  {
+   "scan": 322,
+   "type": "N",
+   "year": 1837,
+   "by": "schranka"
+  },
+  {
+   "scan": 357,
+   "type": "N",
+   "year": 1838,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ],
+ "scans": 380
+}

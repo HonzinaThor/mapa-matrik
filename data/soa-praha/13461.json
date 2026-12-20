@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "13461",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/13461",
+ "signature": "Velké Popovice 13",
+ "parish": "Velké Popovice",
+ "records": {
+  "N": "1853–1871"
+ },
+ "points": [
+  {
+   "scan": 80,
+   "type": "N",
+   "year": 1862,
+   "by": "schranka"
+  },
+  {
+   "scan": 83,
+   "type": "N",
+   "year": 1864,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ],
+ "scans": 136
+}

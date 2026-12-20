@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "10350",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/10350",
+ "signature": "Velim-ev 09",
+ "parish": "Velim-ev",
+ "records": {
+  "Z": "1800–1859"
+ },
+ "points": [
+  {
+   "scan": 27,
+   "type": "Z",
+   "year": 1813,
+   "by": "schranka"
+  },
+  {
+   "scan": 43,
+   "type": "Z",
+   "year": 1827,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ],
+ "scans": 192
+}

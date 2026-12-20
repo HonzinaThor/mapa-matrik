@@ -1,0 +1,45 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "10127",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/10127",
+ "signature": "Žleby 21",
+ "parish": "Žleby",
+ "records": {
+  "N": "1867–1885"
+ },
+ "points": [
+  {
+   "scan": 5,
+   "type": "N",
+   "year": 1867,
+   "by": "schranka"
+  },
+  {
+   "scan": 13,
+   "type": "N",
+   "year": 1869,
+   "by": "schranka"
+  },
+  {
+   "scan": 51,
+   "type": "N",
+   "year": 1874,
+   "by": "schranka"
+  },
+  {
+   "scan": 64,
+   "type": "N",
+   "year": 1877,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ],
+ "scans": 127
+}

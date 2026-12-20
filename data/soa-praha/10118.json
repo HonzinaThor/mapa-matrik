@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "10118",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/10118",
+ "signature": "Žleby 12",
+ "parish": "Žleby",
+ "records": {
+  "O": "1784–1819"
+ },
+ "points": [
+  {
+   "scan": 17,
+   "type": "O",
+   "year": 1807,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ],
+ "scans": 105
+}

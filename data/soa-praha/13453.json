@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "13453",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/13453",
+ "signature": "Velké Popovice 20",
+ "parish": "Velké Popovice",
+ "records": {
+  "O": "1848–1889"
+ },
+ "points": [
+  {
+   "scan": 274,
+   "type": "O",
+   "year": 1884,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ],
+ "scans": 299
+}

@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "13079",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/13079",
+ "signature": "Předměřice nad Jizerou 08",
+ "parish": "Předměřice nad Jizerou",
+ "records": {
+  "N": "1773–1776",
+  "O": "1772",
+  "Z": "1756–1780"
+ },
+ "points": [
+  {
+   "scan": 72,
+   "type": "N",
+   "year": 1773,
+   "by": "schranka"
+  },
+  {
+   "scan": 76,
+   "type": "N",
+   "year": 1775,
+   "by": "schranka"
+  },
+  {
+   "scan": 77,
+   "type": "N",
+   "year": 1776,
+   "by": "schranka"
+  },
+  {
+   "scan": 121,
+   "type": "O",
+   "year": 1772,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ]
+}

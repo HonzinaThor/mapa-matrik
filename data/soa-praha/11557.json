@@ -1,0 +1,29 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "11557",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/11557",
+ "signature": "Plaňany 04",
+ "parish": "Plaňany",
+ "records": {
+  "N": "1743–1778",
+  "O": "1758–1778",
+  "Z": "1747–1779"
+ },
+ "points": [
+  {
+   "scan": 94,
+   "type": "N",
+   "year": 1756,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ],
+ "scans": 339
+}
