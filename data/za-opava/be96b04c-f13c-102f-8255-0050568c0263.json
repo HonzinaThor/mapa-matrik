@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be96b04c-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/vysledekDetail/be96b04c-f13c-102f-8255-0050568c0263",
+ "signature": "Tovačov D XII",
+ "parish": "Tovačov D XII",
+ "records": {
+  "O": "1840–1883"
+ },
+ "points": [
+  {
+   "scan": 92,
+   "type": "O",
+   "year": 1862,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ]
+}

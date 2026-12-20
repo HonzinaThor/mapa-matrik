@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be956d5e-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink/be956d5e-f13c-102f-8255-0050568c0263",
+ "signature": "Hlinsko L V",
+ "parish": "Hlinsko L V",
+ "records": {
+  "N": "1784–1824"
+ },
+ "points": [
+  {
+   "scan": 28,
+   "type": "N",
+   "year": 1794,
+   "by": "schranka"
+  },
+  {
+   "scan": 102,
+   "type": "N",
+   "year": 1823,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ]
+}

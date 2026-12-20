@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be95a620-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink/be95a620-f13c-102f-8255-0050568c0263",
+ "signature": "Lipník Bečvou Hlinsko Kladníky Lhota Loučka Slavkov Týn Bečvou L I",
+ "parish": "Lipník Bečvou Hlinsko Kladníky Lhota Loučka Slavkov Týn Bečvou L I",
+ "records": {
+  "N": "1722–1772"
+ },
+ "points": [
+  {
+   "scan": 297,
+   "type": "N",
+   "year": 1769,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ]
+}

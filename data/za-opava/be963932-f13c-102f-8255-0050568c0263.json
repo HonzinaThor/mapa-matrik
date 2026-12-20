@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be963932-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/vysledekDetail/be963932-f13c-102f-8255-0050568c0263",
+ "signature": "Křelov Břuchotín Řepčín Skrbeň Ch V",
+ "parish": "Křelov Břuchotín Řepčín Skrbeň Ch V",
+ "records": {
+  "N": "1865–1885"
+ },
+ "points": [
+  {
+   "scan": 89,
+   "type": "N",
+   "year": 1877,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ]
+}

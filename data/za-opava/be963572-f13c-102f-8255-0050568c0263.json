@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be963572-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink/be963572-f13c-102f-8255-0050568c0263",
+ "signature": "Chomoutov Ch V",
+ "parish": "Chomoutov Ch V",
+ "records": {
+  "O": "1855–1883"
+ },
+ "points": [
+  {
+   "scan": 56,
+   "type": "O",
+   "year": 1872,
+   "by": "schranka"
+  },
+  {
+   "scan": 122,
+   "type": "O",
+   "year": 1880,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ]
+}
