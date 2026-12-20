@@ -42,6 +42,12 @@
    "months": "VI",
    "page": "20",
    "by": "kosarlukascz"
+  },
+  {
+   "scan": 76,
+   "type": "O",
+   "year": 1861,
+   "by": "schranka"
   }
  ],
  "sources": [
@@ -52,6 +58,10 @@
   {
    "by": "matriky-index",
    "date": "2026-11-30"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
   }
  ]
 }

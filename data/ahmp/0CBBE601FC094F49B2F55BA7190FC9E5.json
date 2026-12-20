@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "ahmp",
+ "portal": "pragapublica",
+ "portal_id": "0CBBE601FC094F49B2F55BA7190FC9E5",
+ "url": "https://katalog.ahmp.cz/pragapublica/permalink?xid=0CBBE601FC094F49B2F55BA7190FC9E5",
+ "signature": "LBC Z20 Fabián Šebestián Liboc",
+ "parish": "LBC Z20 Fabián Šebestián Liboc",
+ "records": {
+  "Z": "1899–1912"
+ },
+ "points": [
+  {
+   "scan": 11,
+   "type": "Z",
+   "year": 1899,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ]
+}

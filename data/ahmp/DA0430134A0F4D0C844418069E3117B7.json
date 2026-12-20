@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "archive": "ahmp",
+ "portal": "pragapublica",
+ "portal_id": "DA0430134A0F4D0C844418069E3117B7",
+ "url": "https://katalog.ahmp.cz/pragapublica/permalink?xid=DA0430134A0F4D0C844418069E3117B7",
+ "signature": "LBC N26 Liboc Vokovice",
+ "parish": "LBC N26 Liboc Vokovice",
+ "records": {
+  "N": "1831–1868"
+ },
+ "points": [
+  {
+   "scan": 11,
+   "type": "N",
+   "year": 1836,
+   "by": "schranka"
+  },
+  {
+   "scan": 72,
+   "type": "N",
+   "year": 1862,
+   "by": "schranka"
+  },
+  {
+   "scan": 81,
+   "type": "N",
+   "year": 1863,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ]
+}

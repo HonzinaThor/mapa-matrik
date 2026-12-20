@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "ahmp",
+ "portal": "pragapublica",
+ "portal_id": "4767381615104029BF3D06F715D910CC",
+ "url": "https://katalog.ahmp.cz/pragapublica/permalink?xid=4767381615104029BF3D06F715D910CC",
+ "signature": "BŘV Z9 Markéta Břevnov",
+ "parish": "BŘV Z9 Markéta Břevnov",
+ "records": {
+  "Z": "1887–1900"
+ },
+ "points": [
+  {
+   "scan": 149,
+   "type": "Z",
+   "year": 1893,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ]
+}

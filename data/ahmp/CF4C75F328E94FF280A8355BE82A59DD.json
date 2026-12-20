@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "ahmp",
+ "portal": "pragapublica",
+ "portal_id": "CF4C75F328E94FF280A8355BE82A59DD",
+ "url": "https://katalog.ahmp.cz/pragapublica/permalink?xid=CF4C75F328E94FF280A8355BE82A59DD",
+ "signature": "BŘV N8 Markéta Břevnov",
+ "parish": "BŘV N8 Markéta Břevnov",
+ "records": {
+  "N": "1833–1842"
+ },
+ "points": [
+  {
+   "scan": 56,
+   "type": "N",
+   "year": 1838,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ]
+}

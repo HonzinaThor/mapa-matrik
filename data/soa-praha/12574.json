@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12574",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12574",
+ "signature": "Středokluky 01",
+ "parish": "Středokluky",
+ "records": {
+  "N": "1800"
+ },
+ "points": [
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1800,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ]
+}

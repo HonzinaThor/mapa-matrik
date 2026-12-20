@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "ahmp",
+ "portal": "pragapublica",
+ "portal_id": "E32E265BBE0740FFABE81E95381FFA4E",
+ "url": "https://katalog.ahmp.cz/pragapublica/permalink?xid=E32E265BBE0740FFABE81E95381FFA4E",
+ "signature": "BŘV Z8 Markéta Břevnov",
+ "parish": "BŘV Z8 Markéta Břevnov",
+ "records": {
+  "Z": "1866–1886"
+ },
+ "points": [
+  {
+   "scan": 61,
+   "type": "Z",
+   "year": 1873,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ]
+}
