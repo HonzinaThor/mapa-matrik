@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "7293",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/7293",
+ "signature": "Křečhoř 11",
+ "parish": "Křečhoř",
+ "records": {
+  "N": "1835–1876"
+ },
+ "points": [
+  {
+   "scan": 91,
+   "type": "N",
+   "year": 1865,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ],
+ "scans": 125
+}

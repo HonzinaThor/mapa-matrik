@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "8983",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/8983",
+ "signature": "Zbyslav 15",
+ "parish": "Zbyslav",
+ "records": {
+  "Z": "1753–1792",
+  "O": "1753–1792"
+ },
+ "points": [
+  {
+   "scan": 8,
+   "type": "Z",
+   "year": 1755,
+   "by": "schranka"
+  },
+  {
+   "scan": 17,
+   "type": "Z",
+   "year": 1759,
+   "by": "schranka"
+  },
+  {
+   "scan": 194,
+   "type": "O",
+   "year": 1773,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ],
+ "scans": 229
+}

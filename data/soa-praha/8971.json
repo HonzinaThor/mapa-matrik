@@ -1,0 +1,83 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "8971",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/8971",
+ "signature": "Zbyslav 03",
+ "parish": "Zbyslav",
+ "records": {
+  "N": "1716–1753",
+  "O": "1716–1753",
+  "Z": "1716–1753"
+ },
+ "points": [
+  {
+   "scan": 97,
+   "type": "N",
+   "year": 1729,
+   "by": "schranka"
+  },
+  {
+   "scan": 102,
+   "type": "N",
+   "year": 1731,
+   "by": "schranka"
+  },
+  {
+   "scan": 111,
+   "type": "N",
+   "year": 1733,
+   "by": "schranka"
+  },
+  {
+   "scan": 119,
+   "type": "N",
+   "year": 1735,
+   "by": "schranka"
+  },
+  {
+   "scan": 129,
+   "type": "N",
+   "year": 1737,
+   "by": "schranka"
+  },
+  {
+   "scan": 138,
+   "type": "N",
+   "year": 1739,
+   "by": "schranka"
+  },
+  {
+   "scan": 158,
+   "type": "N",
+   "year": 1742,
+   "by": "schranka"
+  },
+  {
+   "scan": 165,
+   "type": "N",
+   "year": 1743,
+   "by": "schranka"
+  },
+  {
+   "scan": 182,
+   "type": "N",
+   "year": 1745,
+   "by": "schranka"
+  },
+  {
+   "scan": 258,
+   "type": "O",
+   "year": 1728,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ],
+ "scans": 477
+}

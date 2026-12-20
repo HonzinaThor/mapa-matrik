@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "8476",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/8476",
+ "signature": "Městec Králové 07",
+ "parish": "Městec Králové",
+ "records": {
+  "N": "1798–1820"
+ },
+ "points": [
+  {
+   "scan": 286,
+   "type": "N",
+   "year": 1819,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ],
+ "scans": 289
+}

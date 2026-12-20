@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "8481",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/8481",
+ "signature": "Městec Králové 12",
+ "parish": "Městec Králové",
+ "records": {
+  "O": "1743–1784"
+ },
+ "points": [
+  {
+   "scan": 98,
+   "type": "O",
+   "year": 1774,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ],
+ "scans": 134
+}

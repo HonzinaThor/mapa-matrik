@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "8480",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/8480",
+ "signature": "Městec Králové 11",
+ "parish": "Městec Králové",
+ "records": {
+  "Z": "1685–1742"
+ },
+ "points": [
+  {
+   "scan": 174,
+   "type": "Z",
+   "year": 1720,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ]
+}

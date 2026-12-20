@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "8470",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/8470",
+ "signature": "Městec Králové 01",
+ "parish": "Městec Králové",
+ "records": {
+  "N": "1685–1727"
+ },
+ "points": [
+  {
+   "scan": 5,
+   "type": "N",
+   "year": 1685,
+   "by": "schranka"
+  },
+  {
+   "scan": 237,
+   "type": "N",
+   "year": 1716,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ],
+ "scans": 316
+}

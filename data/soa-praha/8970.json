@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "8970",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/8970",
+ "signature": "Zbyslav 02",
+ "parish": "Zbyslav",
+ "records": {
+  "N": "1697–1715",
+  "O": "1697–1715",
+  "Z": "1697–1715"
+ },
+ "points": [
+  {
+   "scan": 35,
+   "type": "N",
+   "year": 1706,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ]
+}

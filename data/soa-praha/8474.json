@@ -8,7 +8,7 @@
  "parish": "Městec Králové",
  "records": {
   "N": "1763–1784",
-  "Z": "1771–1778"
+  "Z": "1770–1778"
  },
  "points": [
   {
@@ -72,6 +72,12 @@
    "by": "schranka"
   },
   {
+   "scan": 84,
+   "type": "Z",
+   "year": 1770,
+   "by": "schranka"
+  },
+  {
    "scan": 92,
    "type": "Z",
    "year": 1773,
@@ -88,6 +94,10 @@
   {
    "by": "schranka",
    "date": "2026-11-16"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
   }
  ]
 }
