@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "12130",
+ "url": "https://digi.ceskearchivy.cz/12130",
+ "signature": "Sudoměřice u Bechyně 6A",
+ "parish": "Sudoměřice u Bechyně",
+ "records": {
+  "N": "1882–1907"
+ },
+ "points": [
+  {
+   "scan": 9,
+   "type": "N",
+   "year": 1882,
+   "by": "schranka"
+  },
+  {
+   "scan": 71,
+   "type": "N",
+   "year": 1886,
+   "by": "schranka"
+  },
+  {
+   "scan": 114,
+   "type": "N",
+   "year": 1889,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ]
+}

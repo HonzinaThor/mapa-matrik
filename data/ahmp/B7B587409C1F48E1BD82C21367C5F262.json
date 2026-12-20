@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "ahmp",
+ "portal": "pragapublica",
+ "portal_id": "B7B587409C1F48E1BD82C21367C5F262",
+ "url": "https://katalog.ahmp.cz/pragapublica/permalink?xid=B7B587409C1F48E1BD82C21367C5F262",
+ "signature": "JIN Z3 Vavřinec Butovice",
+ "parish": "JIN Z3 Vavřinec Butovice",
+ "records": {
+  "Z": "1784–1832"
+ },
+ "points": [
+  {
+   "scan": 23,
+   "type": "Z",
+   "year": 1788,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ]
+}

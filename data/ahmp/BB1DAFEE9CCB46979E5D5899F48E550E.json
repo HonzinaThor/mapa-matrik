@@ -1,0 +1,52 @@
+{
+ "schema": 1,
+ "archive": "ahmp",
+ "portal": "pragapublica",
+ "portal_id": "BB1DAFEE9CCB46979E5D5899F48E550E",
+ "url": "https://katalog.ahmp.cz/pragapublica/permalink?xid=BB1DAFEE9CCB46979E5D5899F48E550E",
+ "signature": "JIN N1O1Z1 Vavřinec Butovice N+O+Z",
+ "parish": "JIN N1O1Z1 Vavřinec Butovice N+O+Z",
+ "records": {
+  "O": "1714–1770",
+  "N": "1714–1770",
+  "Z": "1714–1770"
+ },
+ "points": [
+  {
+   "scan": 18,
+   "type": "N",
+   "year": 1722,
+   "by": "schranka"
+  },
+  {
+   "scan": 83,
+   "type": "N",
+   "year": 1755,
+   "by": "schranka"
+  },
+  {
+   "scan": 133,
+   "type": "O",
+   "year": 1714,
+   "by": "schranka"
+  },
+  {
+   "scan": 155,
+   "type": "O",
+   "year": 1746,
+   "by": "schranka"
+  },
+  {
+   "scan": 189,
+   "type": "Z",
+   "year": 1726,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ]
+}

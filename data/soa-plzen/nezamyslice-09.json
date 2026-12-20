@@ -40,12 +40,25 @@
    "by": "ondrnovy"
   },
   {
+   "scan": 103,
+   "type": "N",
+   "year": 1835,
+   "by": "schranka"
+  },
+  {
    "scan": 112,
    "type": "N",
    "year": 1836,
    "months": "IV–VII",
    "page": "str. 109–110",
    "by": "ondrnovy"
+  },
+  {
+   "scan": 123,
+   "type": "N",
+   "year": 1838,
+   "months": "I",
+   "by": "rudakvapil"
   },
   {
    "scan": 225,
@@ -55,13 +68,6 @@
    "page": "224",
    "note": "celá fara chronologicky",
    "by": "ondrnovy"
-  },
-  {
-   "scan": 123,
-   "type": "N",
-   "year": 1838,
-   "months": "I",
-   "by": "rudakvapil"
   }
  ],
  "sources": [
@@ -75,6 +81,10 @@
   },
   {
    "by": "rudakvapil",
+   "date": "2026-12-20"
+  },
+  {
+   "by": "schranka",
    "date": "2026-12-20"
   }
  ]

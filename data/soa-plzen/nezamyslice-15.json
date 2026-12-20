@@ -54,6 +54,12 @@
    "by": "ondrnovy"
   },
   {
+   "scan": 26,
+   "type": "O",
+   "year": 1834,
+   "by": "schranka"
+  },
+  {
    "scan": 50,
    "type": "O",
    "year": 1844,
@@ -86,6 +92,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-11"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
   }
  ]
 }

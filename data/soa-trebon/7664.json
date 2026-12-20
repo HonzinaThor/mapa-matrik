@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "7664",
+ "url": "https://digi.ceskearchivy.cz/7664",
+ "signature": "Sudoměřice u Bechyně 5",
+ "parish": "Sudoměřice u Bechyně",
+ "records": {
+  "N": "1844–1857"
+ },
+ "points": [
+  {
+   "scan": 321,
+   "type": "N",
+   "year": 1857,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ]
+}
