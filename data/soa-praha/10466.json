@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "10466",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/10466",
+ "signature": "Tmaň 12",
+ "parish": "Tmaň",
+ "records": {
+  "Z": "1819–1858"
+ },
+ "points": [
+  {
+   "scan": 116,
+   "type": "Z",
+   "year": 1851,
+   "by": "schranka"
+  },
+  {
+   "scan": 122,
+   "type": "Z",
+   "year": 1851,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ],
+ "scans": 149
+}

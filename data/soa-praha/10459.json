@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "10459",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/10459",
+ "signature": "Tmaň 05",
+ "parish": "Tmaň",
+ "records": {
+  "N": "1815–1842"
+ },
+ "points": [
+  {
+   "scan": 55,
+   "type": "N",
+   "year": 1821,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ],
+ "scans": 306
+}
