@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be8f1256-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/vysledekDetail/be8f1256-f13c-102f-8255-0050568c0263",
+ "signature": "Karviná Tom. VI Ka II",
+ "parish": "Karviná Tom. VI Ka II",
+ "records": {
+  "O": "1913"
+ },
+ "points": [
+  {
+   "scan": 114,
+   "type": "O",
+   "year": 1913,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ]
+}
