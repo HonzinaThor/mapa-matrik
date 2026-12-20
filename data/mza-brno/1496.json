@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "1496",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/1496",
+ "signature": "Křižanovice N/O/Z",
+ "parish": "Křižanovice N/O/Z",
+ "records": {
+  "O": "1758–1778"
+ },
+ "points": [
+  {
+   "scan": 73,
+   "type": "O",
+   "year": 1758,
+   "by": "schranka"
+  },
+  {
+   "scan": 85,
+   "type": "O",
+   "year": 1778,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ]
+}

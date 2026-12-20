@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "1948",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/1948",
+ "signature": "Slavkov Brna",
+ "parish": "Slavkov Brna",
+ "records": {
+  "O": "1763"
+ },
+ "points": [
+  {
+   "scan": 313,
+   "type": "O",
+   "year": 1763,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ]
+}

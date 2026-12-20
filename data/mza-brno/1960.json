@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "1960",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/1960",
+ "signature": "Slavkov Brna",
+ "parish": "Slavkov Brna",
+ "records": {
+  "O": "1821–1860"
+ },
+ "points": [
+  {
+   "scan": 337,
+   "type": "O",
+   "year": 1837,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ]
+}

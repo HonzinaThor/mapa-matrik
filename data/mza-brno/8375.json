@@ -8,7 +8,8 @@
  "parish": "Brno-Tuřany",
  "records": {
   "N": "1711–1779",
-  "O": "1711–1779"
+  "O": "1711–1779",
+  "Z": "1711–1779"
  },
  "points": [
   {
@@ -366,6 +367,12 @@
    "by": "matriky-index"
   },
   {
+   "scan": 342,
+   "type": "O",
+   "year": 1757,
+   "by": "schranka"
+  },
+  {
    "scan": 344,
    "type": "O",
    "year": 1754,
@@ -394,6 +401,12 @@
    "type": "O",
    "year": 1768,
    "by": "vmachek"
+  },
+  {
+   "scan": 360,
+   "type": "O",
+   "year": 1767,
+   "by": "schranka"
   },
   {
    "scan": 361,
@@ -428,6 +441,10 @@
   {
    "by": "vmachek",
    "date": "2026-11-27"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
   }
  ]
 }

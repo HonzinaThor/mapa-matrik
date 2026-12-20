@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "4495",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/4495",
+ "signature": "Újezd Brna",
+ "parish": "Újezd Brna",
+ "records": {
+  "O": "1786–1845"
+ },
+ "points": [
+  {
+   "scan": 96,
+   "type": "O",
+   "year": 1802,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ]
+}
