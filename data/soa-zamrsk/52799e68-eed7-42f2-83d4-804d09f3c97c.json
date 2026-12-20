@@ -116,6 +116,13 @@
    "by": "kosarlukascz"
   },
   {
+   "scan": 43,
+   "type": "O",
+   "year": 1681,
+   "months": "XI",
+   "by": "schranka"
+  },
+  {
    "scan": 62,
    "type": "O",
    "year": 1692,
@@ -187,6 +194,13 @@
    "by": "kosarlukascz"
   },
   {
+   "scan": 98,
+   "type": "N",
+   "year": 1664,
+   "months": "XII",
+   "by": "schranka"
+  },
+  {
    "scan": 105,
    "type": "N",
    "year": 1665,
@@ -219,6 +233,13 @@
    "by": "kosarlukascz"
   },
   {
+   "scan": 153,
+   "type": "N",
+   "year": 1671,
+   "months": "X",
+   "by": "schranka"
+  },
+  {
    "scan": 255,
    "type": "N",
    "page": "327–328",
@@ -247,6 +268,13 @@
    "months": "V–VII",
    "page": "447–448",
    "by": "kosarlukascz"
+  },
+  {
+   "scan": 326,
+   "type": "N",
+   "year": 1699,
+   "months": "V",
+   "by": "schranka"
   },
   {
    "scan": 327,
@@ -305,6 +333,10 @@
   {
    "by": "matriky-index",
    "date": "2026-11-30"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
   }
  ]
 }

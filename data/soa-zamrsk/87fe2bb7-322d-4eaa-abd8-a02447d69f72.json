@@ -142,6 +142,13 @@
    "by": "kosarlukascz"
   },
   {
+   "scan": 147,
+   "type": "N",
+   "year": 1651,
+   "months": "II",
+   "by": "schranka"
+  },
+  {
    "scan": 150,
    "type": "title",
    "year": 1650,
@@ -298,6 +305,20 @@
    "by": "kosarlukascz"
   },
   {
+   "scan": 261,
+   "type": "N",
+   "year": 1661,
+   "months": "III",
+   "by": "schranka"
+  },
+  {
+   "scan": 275,
+   "type": "N",
+   "year": 1663,
+   "months": "VIII",
+   "by": "schranka"
+  },
+  {
    "scan": 277,
    "type": "N",
    "year": 1663,
@@ -312,6 +333,10 @@
   {
    "by": "kosarlukascz",
    "date": "2026-11-28"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
   }
  ]
 }

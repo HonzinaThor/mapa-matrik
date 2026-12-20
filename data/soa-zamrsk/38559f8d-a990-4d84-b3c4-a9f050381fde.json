@@ -38,6 +38,13 @@
    "by": "vmachek"
   },
   {
+   "scan": 77,
+   "type": "N",
+   "year": 1748,
+   "months": "VI",
+   "by": "schranka"
+  },
+  {
    "scan": 81,
    "type": "N",
    "year": 1750,
@@ -49,6 +56,12 @@
    "year": 1750,
    "months": "III",
    "by": "petriczech"
+  },
+  {
+   "scan": 83,
+   "type": "N",
+   "year": 1750,
+   "by": "schranka"
   },
   {
    "scan": 84,
@@ -63,6 +76,13 @@
    "year": 1737,
    "months": "III",
    "by": "vmachek"
+  },
+  {
+   "scan": 108,
+   "type": "O",
+   "year": 1742,
+   "months": "XI",
+   "by": "schranka"
   },
   {
    "scan": 114,
@@ -101,6 +121,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-11"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
   }
  ]
 }

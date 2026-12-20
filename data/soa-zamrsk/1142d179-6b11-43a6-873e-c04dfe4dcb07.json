@@ -78,6 +78,13 @@
    "by": "kosarlukascz"
   },
   {
+   "scan": 97,
+   "type": "N",
+   "year": 1722,
+   "months": "I",
+   "by": "schranka"
+  },
+  {
    "scan": 118,
    "type": "N",
    "year": 1723,
@@ -132,12 +139,23 @@
    "months": "IX",
    "page": "314–315",
    "by": "kosarlukascz"
+  },
+  {
+   "scan": 249,
+   "type": "O",
+   "year": 1721,
+   "months": "VII",
+   "by": "schranka"
   }
  ],
  "sources": [
   {
    "by": "kosarlukascz",
    "date": "2026-11-28"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
   }
  ]
 }

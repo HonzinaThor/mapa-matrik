@@ -120,6 +120,13 @@
    "type": "iN",
    "letters": "S–Z",
    "by": "Jenik5"
+  },
+  {
+   "scan": 230,
+   "type": "Z",
+   "year": 1730,
+   "months": "XII",
+   "by": "schranka"
   }
  ],
  "notes": [
@@ -129,6 +136,10 @@
   {
    "by": "Jenik5",
    "date": "2026-12-19"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
   }
  ]
 }
