@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "ahmp",
+ "portal": "pragapublica",
+ "portal_id": "727461264E5240F9B0824E6BEC2233DE",
+ "url": "https://katalog.ahmp.cz/pragapublica/permalink?xid=727461264E5240F9B0824E6BEC2233DE",
+ "signature": "PRO N10 Prokop Žižkov",
+ "parish": "PRO N10 Prokop Žižkov",
+ "records": {
+  "N": "1902–1904"
+ },
+ "points": [
+  {
+   "scan": 341,
+   "type": "N",
+   "year": 1904,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ]
+}

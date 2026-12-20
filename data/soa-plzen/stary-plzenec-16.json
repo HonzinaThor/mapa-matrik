@@ -36,6 +36,12 @@
  "order": "by_village",
  "points": [
   {
+   "scan": 56,
+   "type": "O",
+   "year": 1819,
+   "by": "schranka"
+  },
+  {
    "scan": 127,
    "type": "O",
    "year": 1814,
@@ -61,12 +67,22 @@
    "page": "319–322",
    "place": "Šťáhlavy",
    "by": "ondrnovy"
+  },
+  {
+   "scan": 192,
+   "type": "O",
+   "year": 1820,
+   "by": "schranka"
   }
  ],
  "sources": [
   {
    "by": "ondrnovy",
    "date": "2026-11-18"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
   }
  ]
 }

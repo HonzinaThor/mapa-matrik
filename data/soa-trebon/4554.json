@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "4554",
+ "url": "https://digi.ceskearchivy.cz/4554",
+ "signature": "Kadov 12",
+ "parish": "Kadov",
+ "records": {
+  "O": "1870–1903"
+ },
+ "points": [
+  {
+   "scan": 151,
+   "type": "O",
+   "year": 1873,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ]
+}

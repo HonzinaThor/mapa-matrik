@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "ahmp",
+ "portal": "pragapublica",
+ "portal_id": "094DE63063D54671AC2B717E6B959FD2",
+ "url": "https://katalog.ahmp.cz/pragapublica/permalink?xid=094DE63063D54671AC2B717E6B959FD2",
+ "signature": "LBC N38 Liboc Vokovice",
+ "parish": "LBC N38 Liboc Vokovice",
+ "records": {
+  "N": "1868–1890"
+ },
+ "points": [
+  {
+   "scan": 9,
+   "type": "N",
+   "year": 1869,
+   "by": "schranka"
+  },
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1871,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ]
+}

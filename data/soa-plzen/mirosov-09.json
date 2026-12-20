@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "mirosov-09",
+ "url": "https://www.portafontium.eu/register/soap-pn/mirosov-09",
+ "signature": "Mirošov 09",
+ "parish": "Mirošov",
+ "records": {
+  "N": "1828"
+ },
+ "points": [
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1828,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ],
+ "scans": 271
+}

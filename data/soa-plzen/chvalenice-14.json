@@ -67,12 +67,22 @@
    "page": "124",
    "place": "Šťáhlavice",
    "by": "ondrnovy"
+  },
+  {
+   "scan": 118,
+   "type": "O",
+   "year": 1819,
+   "by": "schranka"
   }
  ],
  "sources": [
   {
    "by": "ondrnovy",
    "date": "2026-12-17"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
   }
  ]
 }

@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "ahmp",
+ "portal": "pragapublica",
+ "portal_id": "226D09794F65440F82183CC2DFA4AC97",
+ "url": "https://katalog.ahmp.cz/pragapublica/permalink?xid=226D09794F65440F82183CC2DFA4AC97",
+ "signature": "JCH O21 Jindřich Praha",
+ "parish": "JCH O21 Jindřich Praha",
+ "records": {
+  "O": "1900–1904"
+ },
+ "points": [
+  {
+   "scan": 56,
+   "type": "O",
+   "year": 1900,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ]
+}

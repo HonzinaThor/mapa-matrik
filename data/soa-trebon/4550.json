@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "4550",
+ "url": "https://digi.ceskearchivy.cz/4550",
+ "signature": "Kadov 8",
+ "parish": "Kadov",
+ "records": {
+  "N": "1856–1883"
+ },
+ "points": [
+  {
+   "scan": 329,
+   "type": "N",
+   "year": 1878,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ]
+}

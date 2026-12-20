@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "nove-mitrovice-07",
+ "url": "https://www.portafontium.eu/register/soap-pn/nove-mitrovice-07",
+ "signature": "Nové Mitrovice 07",
+ "parish": "Nové Mitrovice",
+ "records": {
+  "O": "1835",
+  "N": "1815–1819"
+ },
+ "points": [
+  {
+   "scan": 7,
+   "type": "N",
+   "year": 1815,
+   "by": "schranka"
+  },
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1818,
+   "by": "schranka"
+  },
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1819,
+   "by": "schranka"
+  },
+  {
+   "scan": 83,
+   "type": "O",
+   "year": 1835,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ],
+ "scans": 87
+}
