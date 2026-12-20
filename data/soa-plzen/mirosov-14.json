@@ -7,7 +7,7 @@
  "signature": "Mirošov 14, Matrika oddaných Index oddaných",
  "parish": "Mirošov",
  "records": {
-  "O": "1839"
+  "O": "1839–1847"
  },
  "points": [
   {
@@ -16,11 +16,21 @@
    "year": 1839,
    "months": "II",
    "by": "pe-pan"
+  },
+  {
+   "scan": 41,
+   "type": "O",
+   "year": 1847,
+   "by": "schranka"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
+   "date": "2026-12-20"
+  },
+  {
+   "by": "schranka",
    "date": "2026-12-20"
   }
  ],

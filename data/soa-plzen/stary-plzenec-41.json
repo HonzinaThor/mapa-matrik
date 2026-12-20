@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "stary-plzenec-41",
+ "url": "https://www.portafontium.eu/register/soap-pn/stary-plzenec-41",
+ "signature": "Starý Plzenec 41",
+ "parish": "Starý Plzenec",
+ "records": {
+  "N": "1883"
+ },
+ "points": [
+  {
+   "scan": 35,
+   "type": "N",
+   "year": 1883,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ],
+ "scans": 192
+}

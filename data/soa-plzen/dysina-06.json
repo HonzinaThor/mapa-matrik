@@ -7,7 +7,7 @@
  "signature": "Dýšina 06, Matrika narozených Index narozených",
  "parish": "Dýšina",
  "records": {
-  "N": "1837"
+  "N": "1824–1837"
  },
  "points": [
   {
@@ -16,11 +16,21 @@
    "year": 1837,
    "months": "XI",
    "by": "pe-pan"
+  },
+  {
+   "scan": 421,
+   "type": "N",
+   "year": 1824,
+   "by": "schranka"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
+   "date": "2026-12-20"
+  },
+  {
+   "by": "schranka",
    "date": "2026-12-20"
   }
  ],

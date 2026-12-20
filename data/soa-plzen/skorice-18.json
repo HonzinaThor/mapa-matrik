@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "skorice-18",
+ "url": "https://www.portafontium.eu/register/soap-pn/skorice-18",
+ "signature": "Skořice 18",
+ "parish": "Skořice",
+ "records": {
+  "O": "1875"
+ },
+ "points": [
+  {
+   "scan": 45,
+   "type": "O",
+   "year": 1875,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ],
+ "scans": 213
+}

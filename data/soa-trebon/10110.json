@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "10110",
+ "url": "https://digi.ceskearchivy.cz/10110",
+ "signature": "Choustník 25A",
+ "parish": "Choustník",
+ "records": {
+  "O": "1890–1938"
+ },
+ "points": [
+  {
+   "scan": 118,
+   "type": "O",
+   "year": 1911,
+   "by": "schranka"
+  },
+  {
+   "scan": 120,
+   "type": "O",
+   "year": 1911,
+   "by": "schranka"
+  },
+  {
+   "scan": 159,
+   "type": "O",
+   "year": 1920,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ]
+}

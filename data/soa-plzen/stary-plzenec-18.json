@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "stary-plzenec-18",
+ "url": "https://www.portafontium.eu/register/soap-pn/stary-plzenec-18",
+ "signature": "Starý Plzenec 18",
+ "parish": "Starý Plzenec",
+ "records": {
+  "O": "1844"
+ },
+ "points": [
+  {
+   "scan": 116,
+   "type": "O",
+   "year": 1844,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ],
+ "scans": 137
+}

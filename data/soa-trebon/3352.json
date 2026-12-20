@@ -23,6 +23,12 @@
    "by": "schranka"
   },
   {
+   "scan": 12,
+   "type": "N",
+   "year": 1807,
+   "by": "schranka"
+  },
+  {
    "scan": 19,
    "type": "N",
    "year": 1809,
@@ -35,7 +41,19 @@
    "by": "schranka"
   },
   {
+   "scan": 27,
+   "type": "N",
+   "year": 1815,
+   "by": "schranka"
+  },
+  {
    "scan": 31,
+   "type": "N",
+   "year": 1814,
+   "by": "schranka"
+  },
+  {
+   "scan": 32,
    "type": "N",
    "year": 1814,
    "by": "schranka"
@@ -44,6 +62,12 @@
    "scan": 34,
    "type": "N",
    "year": 1815,
+   "by": "schranka"
+  },
+  {
+   "scan": 36,
+   "type": "N",
+   "year": 1817,
    "by": "schranka"
   },
   {
@@ -57,6 +81,10 @@
   {
    "by": "schranka",
    "date": "2026-12-18"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
   }
  ],
  "places": [

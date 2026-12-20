@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "stary-plzenec-33",
+ "url": "https://www.portafontium.eu/register/soap-pn/stary-plzenec-33",
+ "signature": "Starý Plzenec 33",
+ "parish": "Starý Plzenec",
+ "records": {
+  "O": "1902"
+ },
+ "points": [
+  {
+   "scan": 231,
+   "type": "O",
+   "year": 1902,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ],
+ "scans": 251
+}

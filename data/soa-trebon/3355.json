@@ -11,6 +11,48 @@
  },
  "points": [
   {
+   "scan": 196,
+   "type": "N",
+   "year": 1861,
+   "by": "schranka"
+  },
+  {
+   "scan": 227,
+   "type": "N",
+   "year": 1863,
+   "by": "schranka"
+  },
+  {
+   "scan": 250,
+   "type": "N",
+   "year": 1864,
+   "by": "schranka"
+  },
+  {
+   "scan": 265,
+   "type": "N",
+   "year": 1865,
+   "by": "schranka"
+  },
+  {
+   "scan": 283,
+   "type": "N",
+   "year": 1866,
+   "by": "schranka"
+  },
+  {
+   "scan": 301,
+   "type": "N",
+   "year": 1868,
+   "by": "schranka"
+  },
+  {
+   "scan": 359,
+   "type": "N",
+   "year": 1871,
+   "by": "schranka"
+  },
+  {
    "scan": 387,
    "type": "N",
    "year": 1873,
@@ -39,6 +81,10 @@
   {
    "by": "schranka",
    "date": "2026-12-18"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
   }
  ],
  "places": [
