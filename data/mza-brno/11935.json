@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "11935",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/11935",
+ "signature": "Kladky 8999",
+ "parish": "Kladky",
+ "records": {
+  "N": "1898–1921"
+ },
+ "points": [
+  {
+   "scan": 138,
+   "type": "N",
+   "year": 1919,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ]
+}

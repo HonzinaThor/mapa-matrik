@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "10852",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/10852",
+ "signature": "Starý Hrozenkov 11991",
+ "parish": "Starý Hrozenkov",
+ "records": {
+  "Z": "1898–1937"
+ },
+ "points": [
+  {
+   "scan": 73,
+   "type": "Z",
+   "year": 1921,
+   "by": "schranka"
+  },
+  {
+   "scan": 80,
+   "type": "Z",
+   "year": 1925,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ]
+}

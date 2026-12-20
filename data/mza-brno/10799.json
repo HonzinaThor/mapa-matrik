@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "10799",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/10799",
+ "signature": "Starý Hrozenkov 11974",
+ "parish": "Starý Hrozenkov",
+ "records": {
+  "O": "1914–1937"
+ },
+ "points": [
+  {
+   "scan": 193,
+   "type": "O",
+   "year": 1930,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "13134",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/13134",
+ "signature": "Chvalkovice Hané 12605",
+ "parish": "Chvalkovice Hané",
+ "records": {
+  "O": "1900–1949"
+ },
+ "points": [
+  {
+   "scan": 44,
+   "type": "O",
+   "year": 1912,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ]
+}
