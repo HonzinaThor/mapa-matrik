@@ -1,0 +1,63 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "92e97d06-e16e-4cac-a527-9caa5e64a0c8",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/92e97d06-e16e-4cac-a527-9caa5e64a0c8",
+ "signature": "95-3",
+ "parish": "Lužec nad Cidlinou",
+ "records": {
+  "N": "1784–1822"
+ },
+ "points": [
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1787,
+   "by": "schranka"
+  },
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1791,
+   "by": "schranka"
+  },
+  {
+   "scan": 18,
+   "type": "N",
+   "year": 1793,
+   "by": "schranka"
+  },
+  {
+   "scan": 51,
+   "type": "N",
+   "year": 1813,
+   "by": "schranka"
+  },
+  {
+   "scan": 85,
+   "type": "N",
+   "year": 1792,
+   "by": "schranka"
+  },
+  {
+   "scan": 89,
+   "type": "N",
+   "year": 1797,
+   "by": "schranka"
+  },
+  {
+   "scan": 111,
+   "type": "N",
+   "year": 1820,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ],
+ "scans": 202
+}

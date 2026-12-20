@@ -16,12 +16,40 @@
    "year": 1817,
    "months": "II",
    "by": "matriky-index"
+  },
+  {
+   "scan": 45,
+   "type": "O",
+   "year": 1786,
+   "by": "schranka"
+  },
+  {
+   "scan": 50,
+   "type": "O",
+   "year": 1787,
+   "by": "schranka"
+  },
+  {
+   "scan": 56,
+   "type": "O",
+   "year": 1818,
+   "by": "schranka"
+  },
+  {
+   "scan": 69,
+   "type": "O",
+   "year": 1790,
+   "by": "schranka"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-12-11"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
   }
  ]
 }

@@ -11,6 +11,12 @@
  },
  "points": [
   {
+   "scan": 24,
+   "type": "N",
+   "year": 1822,
+   "by": "schranka"
+  },
+  {
    "scan": 99,
    "type": "N",
    "year": 1830,
@@ -29,6 +35,10 @@
   {
    "by": "matriky-index",
    "date": "2026-11-15"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
   }
  ]
 }

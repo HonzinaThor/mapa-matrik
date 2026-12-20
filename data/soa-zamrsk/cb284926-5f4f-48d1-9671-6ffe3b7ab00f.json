@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "cb284926-5f4f-48d1-9671-6ffe3b7ab00f",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/cb284926-5f4f-48d1-9671-6ffe3b7ab00f",
+ "signature": "95-4848",
+ "parish": "Lužec nad Cidlinou",
+ "records": {
+  "N": "1865–1892"
+ },
+ "points": [
+  {
+   "scan": 265,
+   "type": "N",
+   "year": 1885,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ],
+ "scans": 362
+}

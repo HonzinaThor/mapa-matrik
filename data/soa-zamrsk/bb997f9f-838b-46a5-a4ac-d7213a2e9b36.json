@@ -30,12 +30,22 @@
    "year": 1759,
    "months": "X",
    "by": "matriky-index"
+  },
+  {
+   "scan": 333,
+   "type": "N",
+   "year": 1760,
+   "by": "schranka"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-12-11"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
   }
  ]
 }
