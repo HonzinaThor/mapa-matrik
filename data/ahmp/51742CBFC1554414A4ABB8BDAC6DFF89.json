@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "ahmp",
+ "portal": "pragapublica",
+ "portal_id": "51742CBFC1554414A4ABB8BDAC6DFF89",
+ "url": "https://digi.ahmp.cz/pragapublica/permalink?xid=51742CBFC1554414A4ABB8BDAC6DFF89",
+ "signature": "Praha Vojtěch VO O11",
+ "parish": "Praha Vojtěch VO O11",
+ "records": {
+  "O": "1868"
+ },
+ "points": [
+  {
+   "scan": 64,
+   "type": "O",
+   "year": 1868,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ],
+ "scans": 337
+}

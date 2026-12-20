@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "7658",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/7658",
+ "signature": "Líbeznice 19",
+ "parish": "Líbeznice",
+ "records": {
+  "O": "1899"
+ },
+ "points": [
+  {
+   "scan": 366,
+   "type": "O",
+   "year": 1899,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ],
+ "scans": 420
+}

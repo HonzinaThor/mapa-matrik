@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "6929",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/6929",
+ "signature": "Kostelec nad Labem 21",
+ "parish": "Kostelec nad Labem",
+ "records": {
+  "O": "1839"
+ },
+ "points": [
+  {
+   "scan": 100,
+   "type": "O",
+   "year": 1839,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ],
+ "scans": 106
+}

@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "7649",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/7649",
+ "signature": "Líbeznice 10",
+ "parish": "Líbeznice",
+ "records": {
+  "O": "1870"
+ },
+ "points": [
+  {
+   "scan": 103,
+   "type": "O",
+   "year": 1870,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ],
+ "scans": 338
+}

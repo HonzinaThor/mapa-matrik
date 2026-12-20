@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "6896",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/6896",
+ "signature": "Kostelec Černými",
+ "parish": "Kostelec Černými",
+ "records": {
+  "N": "1862–1876"
+ },
+ "points": [
+  {
+   "scan": 47,
+   "type": "N",
+   "year": 1864,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ]
+}
