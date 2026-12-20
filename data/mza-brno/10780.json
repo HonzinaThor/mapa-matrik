@@ -34,6 +34,12 @@
    "year": 1897,
    "months": "II",
    "by": "kosarlukascz"
+  },
+  {
+   "scan": 139,
+   "type": "O",
+   "year": 1881,
+   "by": "schranka"
   }
  ],
  "sources": [
@@ -44,6 +50,10 @@
   {
    "by": "matriky-index",
    "date": "2026-11-29"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
   }
  ]
 }

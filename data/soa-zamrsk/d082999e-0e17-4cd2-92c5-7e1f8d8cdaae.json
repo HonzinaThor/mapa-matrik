@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "d082999e-0e17-4cd2-92c5-7e1f8d8cdaae",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/d082999e-0e17-4cd2-92c5-7e1f8d8cdaae",
+ "signature": "Sbírka Východočeského",
+ "parish": "Sbírka Východočeského",
+ "records": {
+  "N": "1870"
+ },
+ "points": [
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1870,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ],
+ "scans": 282
+}
