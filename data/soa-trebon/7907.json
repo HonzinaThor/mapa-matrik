@@ -11,17 +11,33 @@
  },
  "points": [
   {
+   "scan": 81,
+   "type": "Z",
+   "year": 1909,
+   "by": "schranka"
+  },
+  {
    "scan": 91,
    "type": "Z",
    "year": 1909,
    "months": "IX",
    "by": "jindraj"
+  },
+  {
+   "scan": 108,
+   "type": "Z",
+   "year": 1910,
+   "by": "schranka"
   }
  ],
  "sources": [
   {
    "by": "jindraj",
    "date": "2026-12-14"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
   }
  ]
 }

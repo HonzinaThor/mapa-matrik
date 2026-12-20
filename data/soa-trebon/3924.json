@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "3924",
+ "url": "https://digi.ceskearchivy.cz/3924",
+ "signature": "Radenín",
+ "parish": "Radenín",
+ "records": {
+  "O": "1756–1854"
+ },
+ "points": [
+  {
+   "scan": 3,
+   "type": "O",
+   "year": 1756,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ]
+}

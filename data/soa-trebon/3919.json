@@ -1,0 +1,50 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "3919",
+ "url": "https://digi.ceskearchivy.cz/3919",
+ "signature": "Hroby",
+ "parish": "Hroby",
+ "records": {
+  "Z": "1802–1856"
+ },
+ "points": [
+  {
+   "scan": 61,
+   "type": "Z",
+   "year": 1821,
+   "by": "schranka"
+  },
+  {
+   "scan": 83,
+   "type": "Z",
+   "year": 1842,
+   "by": "schranka"
+  },
+  {
+   "scan": 87,
+   "type": "Z",
+   "year": 1847,
+   "by": "schranka"
+  },
+  {
+   "scan": 89,
+   "type": "Z",
+   "year": 1848,
+   "by": "schranka"
+  },
+  {
+   "scan": 90,
+   "type": "Z",
+   "year": 1849,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ]
+}

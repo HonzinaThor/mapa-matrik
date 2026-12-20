@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "3910",
+ "url": "https://digi.ceskearchivy.cz/3910",
+ "signature": "Hroby",
+ "parish": "Hroby",
+ "records": {
+  "N": "1715–1796"
+ },
+ "points": [
+  {
+   "scan": 232,
+   "type": "N",
+   "year": 1796,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ]
+}

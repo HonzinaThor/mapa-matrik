@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "11991",
+ "url": "https://digi.ceskearchivy.cz/11991",
+ "signature": "Tábor 25D",
+ "parish": "Tábor",
+ "records": {
+  "N": "1912–1914"
+ },
+ "points": [
+  {
+   "scan": 35,
+   "type": "N",
+   "year": 1913,
+   "by": "schranka"
+  },
+  {
+   "scan": 157,
+   "type": "N",
+   "year": 1914,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ]
+}

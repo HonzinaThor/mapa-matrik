@@ -1,0 +1,62 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "4117",
+ "url": "https://digi.ceskearchivy.cz/4117",
+ "signature": "Choustník 23",
+ "parish": "Choustník",
+ "records": {
+  "N": "1886–1903"
+ },
+ "points": [
+  {
+   "scan": 56,
+   "type": "N",
+   "year": 1888,
+   "by": "schranka"
+  },
+  {
+   "scan": 113,
+   "type": "N",
+   "year": 1889,
+   "by": "schranka"
+  },
+  {
+   "scan": 165,
+   "type": "N",
+   "year": 1891,
+   "by": "schranka"
+  },
+  {
+   "scan": 220,
+   "type": "N",
+   "year": 1894,
+   "by": "schranka"
+  },
+  {
+   "scan": 263,
+   "type": "N",
+   "year": 1896,
+   "by": "schranka"
+  },
+  {
+   "scan": 323,
+   "type": "N",
+   "year": 1899,
+   "by": "schranka"
+  },
+  {
+   "scan": 369,
+   "type": "N",
+   "year": 1901,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ]
+}
