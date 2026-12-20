@@ -13,9 +13,25 @@
  },
  "points": [
   {
+   "scan": 146,
+   "type": "N",
+   "year": 1717,
+   "year_to": 1718,
+   "note": "křty XII 1717 – V 1718",
+   "by": "schranka"
+  },
+  {
    "scan": 242,
    "type": "N",
    "year": 1749,
+   "by": "schranka"
+  },
+  {
+   "scan": 340,
+   "type": "O",
+   "year": 1717,
+   "year_to": 1718,
+   "note": "oddíl oddaných, IV–XI 1717, I 1718",
    "by": "schranka"
   }
  ],
@@ -23,6 +39,10 @@
   {
    "by": "schranka",
    "date": "2026-12-19"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
   }
  ]
 }
