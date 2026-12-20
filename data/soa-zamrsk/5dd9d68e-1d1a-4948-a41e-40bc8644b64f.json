@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "5dd9d68e-1d1a-4948-a41e-40bc8644b64f",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/5dd9d68e-1d1a-4948-a41e-40bc8644b64f",
+ "signature": "20-4089",
+ "parish": "Červený Kostelec",
+ "records": {
+  "O": "1884"
+ },
+ "points": [
+  {
+   "scan": 48,
+   "type": "O",
+   "year": 1884,
+   "months": "I",
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ]
+}

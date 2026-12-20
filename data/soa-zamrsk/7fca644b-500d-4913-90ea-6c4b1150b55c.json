@@ -11,6 +11,13 @@
  },
  "points": [
   {
+   "scan": 192,
+   "type": "O",
+   "year": 1930,
+   "months": "VI",
+   "by": "schranka"
+  },
+  {
    "scan": 195,
    "type": "O",
    "year": 1930,
@@ -22,6 +29,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-11"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
   }
  ]
 }

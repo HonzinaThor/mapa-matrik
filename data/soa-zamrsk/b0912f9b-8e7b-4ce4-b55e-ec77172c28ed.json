@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "b0912f9b-8e7b-4ce4-b55e-ec77172c28ed",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/b0912f9b-8e7b-4ce4-b55e-ec77172c28ed",
+ "signature": "167-7248",
+ "parish": "Úpice",
+ "records": {
+  "O": "1903"
+ },
+ "points": [
+  {
+   "scan": 79,
+   "type": "O",
+   "year": 1903,
+   "months": "XI",
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ]
+}

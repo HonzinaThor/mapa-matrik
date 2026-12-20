@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "2994",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/2994",
+ "signature": "Cetkovice, kniha 212, římskokatolická fara Cetkovice, narození 1836–1855 (německ",
+ "parish": "Cetkovice",
+ "records": {
+  "N": "1839–1854"
+ },
+ "points": [
+  {
+   "scan": 25,
+   "type": "N",
+   "year": 1841,
+   "months": "XII",
+   "by": "schranka"
+  },
+  {
+   "scan": 92,
+   "type": "N",
+   "year": 1839,
+   "months": "VIII",
+   "by": "schranka"
+  },
+  {
+   "scan": 164,
+   "type": "N",
+   "year": 1854,
+   "months": "X",
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ]
+}

@@ -7,13 +7,20 @@
  "signature": "Sbírka Východočeského",
  "parish": "Sbírka Východočeského",
  "records": {
-  "N": "1849"
+  "N": "1849–1852"
  },
  "points": [
   {
    "scan": 18,
    "type": "N",
    "year": 1849,
+   "by": "schranka"
+  },
+  {
+   "scan": 166,
+   "type": "N",
+   "year": 1852,
+   "months": "VI",
    "by": "schranka"
   }
  ],

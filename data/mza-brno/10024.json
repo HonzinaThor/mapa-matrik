@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "10024",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/10024",
+ "signature": "Cetkovice, kniha 214, římskokatolická fara Cetkovice, narození 1898–1919",
+ "parish": "Cetkovice",
+ "records": {
+  "N": "1907"
+ },
+ "points": [
+  {
+   "scan": 183,
+   "type": "N",
+   "year": 1907,
+   "months": "XI",
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ]
+}

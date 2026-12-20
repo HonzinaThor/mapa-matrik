@@ -60,6 +60,13 @@
    "by": "matriky-index"
   },
   {
+   "scan": 279,
+   "type": "O",
+   "year": 1862,
+   "months": "II",
+   "by": "schranka"
+  },
+  {
    "scan": 281,
    "type": "O",
    "year": 1864,
@@ -78,6 +85,10 @@
   {
    "by": "matriky-index",
    "date": "2026-11-30"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
   }
  ]
 }
