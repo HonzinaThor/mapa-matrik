@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be984ce0-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/vysledekDetail/be984ce0-f13c-102f-8255-0050568c0263",
+ "signature": "I-O Skalička Ke I",
+ "parish": "I-O Skalička Ke I",
+ "records": {
+  "O": "1785–1892"
+ },
+ "points": [
+  {
+   "scan": 33,
+   "type": "O",
+   "year": 1857,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ]
+}

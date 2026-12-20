@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be984bf0-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/vysledekDetail/be984bf0-f13c-102f-8255-0050568c0263",
+ "signature": "Skalička Ke I",
+ "parish": "Skalička Ke I",
+ "records": {
+  "N": "1849–1893"
+ },
+ "points": [
+  {
+   "scan": 28,
+   "type": "N",
+   "year": 1862,
+   "by": "schranka"
+  },
+  {
+   "scan": 99,
+   "type": "N",
+   "year": 1888,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ]
+}
