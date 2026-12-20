@@ -11,6 +11,18 @@
  },
  "points": [
   {
+   "scan": 25,
+   "type": "N",
+   "year": 1766,
+   "by": "schranka"
+  },
+  {
+   "scan": 27,
+   "type": "N",
+   "year": 1767,
+   "by": "schranka"
+  },
+  {
    "scan": 35,
    "type": "N",
    "year": 1769,
@@ -23,12 +35,22 @@
    "year": 1771,
    "months": "III",
    "by": "matriky-index"
+  },
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1774,
+   "by": "schranka"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-12-11"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
   }
  ]
 }

@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "9840",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/9840",
+ "signature": "Nová Ves 10",
+ "parish": "Nová Ves",
+ "records": {
+  "N": "1826–1882"
+ },
+ "points": [
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1827,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ],
+ "scans": 169
+}

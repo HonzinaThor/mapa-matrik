@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "10736",
+ "url": "https://digi.ceskearchivy.cz/10736",
+ "signature": "Milevsko 18A",
+ "parish": "Milevsko",
+ "records": {
+  "N": "1899–1913"
+ },
+ "points": [
+  {
+   "scan": 427,
+   "type": "N",
+   "year": 1910,
+   "by": "schranka"
+  },
+  {
+   "scan": 498,
+   "type": "N",
+   "year": 1911,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ],
+ "scans": 583
+}

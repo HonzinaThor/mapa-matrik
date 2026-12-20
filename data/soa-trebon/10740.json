@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "10740",
+ "url": "https://digi.ceskearchivy.cz/10740",
+ "signature": "Milevsko 26A",
+ "parish": "Milevsko",
+ "records": {
+  "O": "1923–1940"
+ },
+ "points": [
+  {
+   "scan": 162,
+   "type": "O",
+   "year": 1933,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ]
+}

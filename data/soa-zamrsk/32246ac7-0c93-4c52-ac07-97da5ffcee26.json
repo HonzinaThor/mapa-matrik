@@ -16,12 +16,28 @@
    "year": 1818,
    "months": "VIII",
    "by": "matriky-index"
+  },
+  {
+   "scan": 103,
+   "type": "N",
+   "year": 1821,
+   "by": "schranka"
+  },
+  {
+   "scan": 104,
+   "type": "N",
+   "year": 1823,
+   "by": "schranka"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-12-11"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
   }
  ]
 }

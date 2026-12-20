@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "3121780f-dcbb-4d2f-bd36-b12a7351064a",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/3121780f-dcbb-4d2f-bd36-b12a7351064a",
+ "signature": "190-10",
+ "parish": "Žlunice",
+ "records": {
+  "O": "1829–1849"
+ },
+ "points": [
+  {
+   "scan": 41,
+   "type": "O",
+   "year": 1842,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ],
+ "scans": 86
+}

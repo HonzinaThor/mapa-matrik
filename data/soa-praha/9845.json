@@ -1,0 +1,51 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "9845",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/9845",
+ "signature": "Nová Ves 15",
+ "parish": "Nová Ves",
+ "records": {
+  "Z": "1818–1928"
+ },
+ "points": [
+  {
+   "scan": 80,
+   "type": "Z",
+   "year": 1871,
+   "by": "schranka"
+  },
+  {
+   "scan": 100,
+   "type": "Z",
+   "year": 1891,
+   "by": "schranka"
+  },
+  {
+   "scan": 159,
+   "type": "Z",
+   "year": 1912,
+   "by": "schranka"
+  },
+  {
+   "scan": 198,
+   "type": "Z",
+   "year": 1927,
+   "by": "schranka"
+  },
+  {
+   "scan": 200,
+   "type": "Z",
+   "year": 1928,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ],
+ "scans": 203
+}

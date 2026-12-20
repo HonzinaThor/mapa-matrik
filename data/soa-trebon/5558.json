@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "5558",
+ "url": "https://digi.ceskearchivy.cz/5558",
+ "signature": "Milevsko 26",
+ "parish": "Milevsko",
+ "records": {
+  "O": "1906–1923"
+ },
+ "points": [
+  {
+   "scan": 60,
+   "type": "O",
+   "year": 1909,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ]
+}
