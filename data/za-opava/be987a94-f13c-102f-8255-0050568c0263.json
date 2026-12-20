@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be987a94-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/vysledekDetail/be987a94-f13c-102f-8255-0050568c0263",
+ "signature": "Přerov VIII Př I",
+ "parish": "Přerov VIII Př I",
+ "records": {
+  "Z": "1910–1922"
+ },
+ "points": [
+  {
+   "scan": 316,
+   "type": "Z",
+   "year": 1917,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ]
+}
