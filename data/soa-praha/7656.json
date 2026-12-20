@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "7656",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/7656",
+ "signature": "Líbeznice",
+ "parish": "Líbeznice",
+ "records": {
+  "N": "1889–1900"
+ },
+ "points": [
+  {
+   "scan": 416,
+   "type": "N",
+   "year": 1900,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ]
+}

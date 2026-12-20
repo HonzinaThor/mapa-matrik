@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "4404",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/4404",
+ "signature": "Telnice",
+ "parish": "Telnice",
+ "records": {
+  "O": "1784–1867"
+ },
+ "points": [
+  {
+   "scan": 61,
+   "type": "O",
+   "year": 1866,
+   "by": "schranka"
+  },
+  {
+   "scan": 102,
+   "type": "O",
+   "year": 1839,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ]
+}

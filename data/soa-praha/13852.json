@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "13852",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/13852",
+ "signature": "Líbeznice",
+ "parish": "Líbeznice",
+ "records": {
+  "O": "1915–1929"
+ },
+ "points": [
+  {
+   "scan": 182,
+   "type": "O",
+   "year": 1925,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ]
+}

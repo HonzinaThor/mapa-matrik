@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "4403",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/4403",
+ "signature": "Telnice",
+ "parish": "Telnice",
+ "records": {
+  "N": "1852–1887"
+ },
+ "points": [
+  {
+   "scan": 44,
+   "type": "N",
+   "year": 1874,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ]
+}

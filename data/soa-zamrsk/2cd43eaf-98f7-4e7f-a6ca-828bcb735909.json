@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "2cd43eaf-98f7-4e7f-a6ca-828bcb735909",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/2cd43eaf-98f7-4e7f-a6ca-828bcb735909",
+ "signature": "Sbírka Východočeského",
+ "parish": "Sbírka Východočeského",
+ "records": {
+  "O": "1920"
+ },
+ "points": [
+  {
+   "scan": 33,
+   "type": "O",
+   "year": 1920,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ],
+ "scans": 108
+}
