@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "6913",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/6913",
+ "signature": "Kostelec nad Labem 05",
+ "parish": "Kostelec nad Labem",
+ "records": {
+  "N": "1720–1746",
+  "O": "1720–1746",
+  "Z": "1720–1746"
+ },
+ "points": [
+  {
+   "scan": 19,
+   "type": "N",
+   "year": 1722,
+   "by": "schranka"
+  },
+  {
+   "scan": 28,
+   "type": "N",
+   "year": 1723,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ],
+ "scans": 432
+}

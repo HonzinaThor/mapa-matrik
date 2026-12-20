@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "5388",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/5388",
+ "signature": "Dymokury 06",
+ "parish": "Dymokury",
+ "records": {
+  "N": "1873–1899"
+ },
+ "points": [
+  {
+   "scan": 96,
+   "type": "N",
+   "year": 1884,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ],
+ "scans": 244
+}

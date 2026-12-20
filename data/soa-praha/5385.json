@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "5385",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/5385",
+ "signature": "Dymokury 03",
+ "parish": "Dymokury",
+ "records": {
+  "O": "1784–1848"
+ },
+ "points": [
+  {
+   "scan": 24,
+   "type": "O",
+   "year": 1818,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ],
+ "scans": 95
+}

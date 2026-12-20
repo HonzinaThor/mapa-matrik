@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "6914",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/6914",
+ "signature": "Kostelec nad Labem 06",
+ "parish": "Kostelec nad Labem",
+ "records": {
+  "N": "1746–1770",
+  "O": "1746–1763",
+  "Z": "1746–1764"
+ },
+ "points": [
+  {
+   "scan": 76,
+   "type": "N",
+   "year": 1752,
+   "by": "schranka"
+  },
+  {
+   "scan": 187,
+   "type": "N",
+   "year": 1765,
+   "by": "schranka"
+  },
+  {
+   "scan": 245,
+   "type": "O",
+   "year": 1747,
+   "by": "schranka"
+  },
+  {
+   "scan": 248,
+   "type": "O",
+   "year": 1748,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ],
+ "scans": 427
+}

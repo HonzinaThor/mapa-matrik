@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "5275",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/5275",
+ "signature": "Drahobudice 09",
+ "parish": "Drahobudice",
+ "records": {
+  "Z": "1763–1818"
+ },
+ "points": [
+  {
+   "scan": 158,
+   "type": "Z",
+   "year": 1801,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ]
+}
