@@ -32,6 +32,13 @@
    "by": "pe-pan"
   },
   {
+   "scan": 505,
+   "type": "N",
+   "year": 1813,
+   "months": "III",
+   "by": "schranka"
+  },
+  {
    "scan": 510,
    "type": "N",
    "year": 1820,
@@ -61,6 +68,10 @@
   {
    "by": "bammalus",
    "date": "2026-12-17"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
   }
  ]
 }

@@ -101,10 +101,38 @@
    "by": "petriczech"
   },
   {
+   "scan": 237,
+   "type": "N",
+   "year": 1753,
+   "months": "XI",
+   "by": "schranka"
+  },
+  {
    "scan": 244,
    "type": "N",
    "year": 1754,
    "by": "vmachek"
+  },
+  {
+   "scan": 247,
+   "type": "N",
+   "year": 1754,
+   "months": "IX",
+   "by": "schranka"
+  },
+  {
+   "scan": 269,
+   "type": "N",
+   "year": 1755,
+   "months": "XII",
+   "by": "schranka"
+  },
+  {
+   "scan": 303,
+   "type": "N",
+   "year": 1758,
+   "months": "I",
+   "by": "schranka"
   },
   {
    "scan": 313,
@@ -142,6 +170,10 @@
   {
    "by": "bammalus",
    "date": "2026-12-17"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
   }
  ]
 }

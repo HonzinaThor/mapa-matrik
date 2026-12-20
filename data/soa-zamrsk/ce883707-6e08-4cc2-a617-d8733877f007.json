@@ -23,12 +23,30 @@
    "year": 1869,
    "months": "I",
    "by": "matriky-index"
+  },
+  {
+   "scan": 159,
+   "type": "Z",
+   "year": 1860,
+   "months": "XII",
+   "by": "schranka"
+  },
+  {
+   "scan": 162,
+   "type": "Z",
+   "year": 1867,
+   "months": "III",
+   "by": "schranka"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-12-11"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
   }
  ]
 }

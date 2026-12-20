@@ -19,11 +19,25 @@
    "by": "vmachek"
   },
   {
+   "scan": 32,
+   "type": "O",
+   "year": 1769,
+   "months": "I",
+   "by": "schranka"
+  },
+  {
    "scan": 33,
    "type": "O",
    "year": 1769,
    "months": "X",
    "by": "bammalus"
+  },
+  {
+   "scan": 39,
+   "type": "O",
+   "year": 1772,
+   "months": "XI",
+   "by": "schranka"
   },
   {
    "scan": 40,
@@ -59,6 +73,13 @@
    "year": 1778,
    "months": "I",
    "by": "bammalus"
+  },
+  {
+   "scan": 66,
+   "type": "O",
+   "year": 1779,
+   "months": "XI",
+   "by": "schranka"
   },
   {
    "scan": 86,
@@ -148,6 +169,10 @@
   {
    "by": "bammalus",
    "date": "2026-12-17"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
   }
  ]
 }

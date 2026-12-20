@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "12646",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/12646",
+ "signature": "Cetkovice, kniha 226 (tomus V), římskokatolická fara Cetkovice, zemřelí 1912–194",
+ "parish": "Cetkovice",
+ "records": {
+  "Z": "1913–1932"
+ },
+ "points": [
+  {
+   "scan": 53,
+   "type": "Z",
+   "year": 1913,
+   "months": "IX",
+   "by": "schranka"
+  },
+  {
+   "scan": 54,
+   "type": "Z",
+   "year": 1914,
+   "months": "II",
+   "by": "schranka"
+  },
+  {
+   "scan": 89,
+   "type": "Z",
+   "year": 1921,
+   "months": "X",
+   "by": "schranka"
+  },
+  {
+   "scan": 93,
+   "type": "Z",
+   "year": 1928,
+   "months": "VIII",
+   "by": "schranka"
+  },
+  {
+   "scan": 96,
+   "type": "Z",
+   "year": 1932,
+   "months": "IX",
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ]
+}

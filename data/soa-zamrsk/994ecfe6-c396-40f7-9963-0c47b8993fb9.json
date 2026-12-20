@@ -1,0 +1,42 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "994ecfe6-c396-40f7-9963-0c47b8993fb9",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/994ecfe6-c396-40f7-9963-0c47b8993fb9",
+ "signature": "167-10",
+ "parish": "Úpice",
+ "records": {
+  "O": "1787–1816",
+  "N": "1788"
+ },
+ "points": [
+  {
+   "scan": 4,
+   "type": "O",
+   "year": 1787,
+   "months": "X",
+   "by": "schranka"
+  },
+  {
+   "scan": 22,
+   "type": "O",
+   "year": 1816,
+   "months": "I",
+   "by": "schranka"
+  },
+  {
+   "scan": 43,
+   "type": "N",
+   "year": 1788,
+   "months": "XI",
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ]
+}
