@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "2172",
+ "url": "https://digi.ceskearchivy.cz/2172",
+ "signature": "Bernartice 8",
+ "parish": "Bernartice",
+ "records": {
+  "N": "1838–1847"
+ },
+ "points": [
+  {
+   "scan": 76,
+   "type": "N",
+   "year": 1841,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ]
+}

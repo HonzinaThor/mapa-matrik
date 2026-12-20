@@ -22,6 +22,18 @@
    "type": "N",
    "year": 1805,
    "by": "schranka"
+  },
+  {
+   "scan": 192,
+   "type": "N",
+   "year": 1823,
+   "by": "schranka"
+  },
+  {
+   "scan": 294,
+   "type": "N",
+   "year": 1823,
+   "by": "schranka"
   }
  ],
  "sources": [
@@ -32,6 +44,10 @@
   {
    "by": "schranka",
    "date": "2026-11-25"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
   }
  ]
 }

@@ -29,6 +29,12 @@
    "by": "schranka"
   },
   {
+   "scan": 26,
+   "type": "N",
+   "year": 1827,
+   "by": "schranka"
+  },
+  {
    "scan": 37,
    "type": "N",
    "year": 1830,
@@ -39,12 +45,22 @@
    "type": "N",
    "year": 1831,
    "by": "schranka"
+  },
+  {
+   "scan": 98,
+   "type": "N",
+   "year": 1824,
+   "by": "schranka"
   }
  ],
  "sources": [
   {
    "by": "schranka",
    "date": "2026-12-18"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
   }
  ],
  "places": [

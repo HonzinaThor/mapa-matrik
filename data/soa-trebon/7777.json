@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "7777",
+ "url": "https://digi.ceskearchivy.cz/7777",
+ "signature": "Šebířov 9",
+ "parish": "Šebířov",
+ "records": {
+  "N": "1854–1886"
+ },
+ "points": [
+  {
+   "scan": 107,
+   "type": "N",
+   "year": 1854,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ]
+}

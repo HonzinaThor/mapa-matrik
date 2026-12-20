@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "5643",
+ "url": "https://digi.ceskearchivy.cz/5643",
+ "signature": "Mladá Vožice 16",
+ "parish": "Mladá Vožice",
+ "records": {
+  "N": "1837–1861"
+ },
+ "points": [
+  {
+   "scan": 43,
+   "type": "N",
+   "year": 1848,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ]
+}

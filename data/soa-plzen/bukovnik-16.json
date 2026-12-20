@@ -12,6 +12,18 @@
  "scans": 85,
  "points": [
   {
+   "scan": 30,
+   "type": "O",
+   "year": 1793,
+   "by": "schranka"
+  },
+  {
+   "scan": 36,
+   "type": "O",
+   "year": 1814,
+   "by": "schranka"
+  },
+  {
    "scan": 43,
    "type": "O",
    "year": 1784,
@@ -33,6 +45,12 @@
    "by": "rudakvapil"
   },
   {
+   "scan": 58,
+   "type": "O",
+   "year": 1791,
+   "by": "schranka"
+  },
+  {
    "scan": 61,
    "type": "O",
    "year": 1797,
@@ -46,6 +64,10 @@
  "sources": [
   {
    "by": "rudakvapil",
+   "date": "2026-12-20"
+  },
+  {
+   "by": "schranka",
    "date": "2026-12-20"
   }
  ]

@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "ahmp",
+ "portal": "pragapublica",
+ "portal_id": "7B95A3D2E1E6454B956D81B3FB8BE22A",
+ "url": "https://katalog.ahmp.cz/pragapublica/permalink?xid=7B95A3D2E1E6454B956D81B3FB8BE22A",
+ "signature": "STD Z1 Stodůlky",
+ "parish": "STD Z1 Stodůlky",
+ "records": {
+  "Z": "1787–1828"
+ },
+ "points": [
+  {
+   "scan": 119,
+   "type": "Z",
+   "year": 1821,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ]
+}

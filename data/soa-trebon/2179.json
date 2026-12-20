@@ -11,17 +11,33 @@
  },
  "points": [
   {
+   "scan": 11,
+   "type": "O",
+   "year": 1838,
+   "by": "schranka"
+  },
+  {
    "scan": 14,
    "type": "O",
    "year": 1839,
    "months": "IV",
    "by": "matriky-index"
+  },
+  {
+   "scan": 25,
+   "type": "O",
+   "year": 1843,
+   "by": "schranka"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-11-15"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
   }
  ]
 }
