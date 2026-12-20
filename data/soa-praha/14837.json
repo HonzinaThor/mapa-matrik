@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "14837",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/14837",
+ "signature": "Kolín-čs 09",
+ "parish": "Kolín-čs",
+ "records": {
+  "N": "1920–1923"
+ },
+ "points": [
+  {
+   "scan": 94,
+   "type": "N",
+   "year": 1923,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ],
+ "scans": 103
+}

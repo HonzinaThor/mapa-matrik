@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "13771",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/13771",
+ "signature": "Kolín-čs 01",
+ "parish": "Kolín-čs",
+ "records": {
+  "O": "1920–1925"
+ },
+ "points": [
+  {
+   "scan": 12,
+   "type": "O",
+   "year": 1921,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ],
+ "scans": 102
+}

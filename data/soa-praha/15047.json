@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "15047",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/15047",
+ "signature": "Krečhoř 17",
+ "parish": "Krečhoř",
+ "records": {
+  "O": "1886–1949"
+ },
+ "points": [
+  {
+   "scan": 3,
+   "type": "O",
+   "year": 1886,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ]
+}

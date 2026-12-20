@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "13776",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/13776",
+ "signature": "Český Brod-oú 04",
+ "parish": "Český Brod-oú",
+ "records": {
+  "O": "1923–1929"
+ },
+ "points": [
+  {
+   "scan": 97,
+   "type": "O",
+   "year": 1925,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ],
+ "scans": 246
+}

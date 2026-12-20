@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "14327",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/14327",
+ "signature": "Kolín-čs 05",
+ "parish": "Kolín-čs",
+ "records": {
+  "Z": "1939–1943"
+ },
+ "points": [
+  {
+   "scan": 14,
+   "type": "Z",
+   "year": 1939,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ],
+ "scans": 86
+}

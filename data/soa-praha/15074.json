@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "15074",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/15074",
+ "signature": "Nová Ves 16",
+ "parish": "Nová Ves",
+ "records": {
+  "O": "1889–1949"
+ },
+ "points": [
+  {
+   "scan": 7,
+   "type": "O",
+   "year": 1891,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ],
+ "scans": 154
+}

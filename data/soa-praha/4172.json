@@ -1,0 +1,53 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "4172",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/4172",
+ "signature": "Brandýs nad Labem 02",
+ "parish": "Brandýs nad Labem",
+ "records": {
+  "N": "1716–1746",
+  "O": "1716–1746",
+  "Z": "1716–1746"
+ },
+ "points": [
+  {
+   "scan": 12,
+   "type": "N",
+   "year": 1716,
+   "by": "schranka"
+  },
+  {
+   "scan": 213,
+   "type": "N",
+   "year": 1738,
+   "by": "schranka"
+  },
+  {
+   "scan": 403,
+   "type": "O",
+   "year": 1737,
+   "by": "schranka"
+  },
+  {
+   "scan": 475,
+   "type": "Z",
+   "year": 1732,
+   "by": "schranka"
+  },
+  {
+   "scan": 483,
+   "type": "Z",
+   "year": 1733,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ],
+ "scans": 526
+}

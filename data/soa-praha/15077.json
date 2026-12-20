@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "15077",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/15077",
+ "signature": "Nová Ves 19",
+ "parish": "Nová Ves",
+ "records": {
+  "Z": "1928–1949"
+ },
+ "points": [
+  {
+   "scan": 21,
+   "type": "Z",
+   "year": 1939,
+   "by": "schranka"
+  },
+  {
+   "scan": 29,
+   "type": "Z",
+   "year": 1944,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ],
+ "scans": 60
+}

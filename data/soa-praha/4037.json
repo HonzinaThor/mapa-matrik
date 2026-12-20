@@ -1,0 +1,29 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "4037",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/4037",
+ "signature": "Bezno 14",
+ "parish": "Bezno",
+ "records": {
+  "N": "1801–1848",
+  "O": "1801–1848",
+  "Z": "1801–1848"
+ },
+ "points": [
+  {
+   "scan": 143,
+   "type": "N",
+   "year": 1846,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ],
+ "scans": 225
+}

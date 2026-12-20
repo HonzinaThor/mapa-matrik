@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "14326",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/14326",
+ "signature": "Kolín-čs 04",
+ "parish": "Kolín-čs",
+ "records": {
+  "O": "1925–1940"
+ },
+ "points": [
+  {
+   "scan": 272,
+   "type": "O",
+   "year": 1936,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ],
+ "scans": 367
+}

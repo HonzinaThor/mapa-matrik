@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "14699",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/14699",
+ "signature": "Semtěš-ev 19",
+ "parish": "Semtěš-ev",
+ "records": {
+  "Z": "1793–1829"
+ },
+ "points": [
+  {
+   "scan": 49,
+   "type": "Z",
+   "year": 1798,
+   "by": "schranka"
+  },
+  {
+   "scan": 49,
+   "type": "Z",
+   "year": 1801,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ],
+ "scans": 212
+}

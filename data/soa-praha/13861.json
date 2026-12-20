@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "13861",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/13861",
+ "signature": "Kolín-čs 03",
+ "parish": "Kolín-čs",
+ "records": {
+  "Z": "1928–1938"
+ },
+ "points": [
+  {
+   "scan": 97,
+   "type": "Z",
+   "year": 1935,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ],
+ "scans": 156
+}
