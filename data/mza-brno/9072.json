@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "9072",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/9072",
+ "signature": "Počenice 8227",
+ "parish": "Počenice",
+ "records": {
+  "N": "1855–1868"
+ },
+ "points": [
+  {
+   "scan": 18,
+   "type": "N",
+   "year": 1860,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ]
+}
