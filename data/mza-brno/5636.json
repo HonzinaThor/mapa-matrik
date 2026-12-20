@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "5636",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/5636",
+ "signature": "Jesenec 8969",
+ "parish": "Jesenec",
+ "records": {
+  "N": "1857–1870"
+ },
+ "points": [
+  {
+   "scan": 80,
+   "type": "N",
+   "year": 1861,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ]
+}
