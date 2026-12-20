@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "9710",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/9710",
+ "signature": "Starý Hrozenkov 11972",
+ "parish": "Starý Hrozenkov",
+ "records": {
+  "O": "1855–1880"
+ },
+ "points": [
+  {
+   "scan": 2,
+   "type": "O",
+   "year": 1855,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be85ecf8-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink/be85ecf8-f13c-102f-8255-0050568c0263",
+ "signature": "Frenštát Radhoštěm P IV",
+ "parish": "Frenštát Radhoštěm P IV",
+ "records": {
+  "O": "1792–1839"
+ },
+ "points": [
+  {
+   "scan": 68,
+   "type": "O",
+   "year": 1822,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ]
+}

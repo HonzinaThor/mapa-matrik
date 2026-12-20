@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "9705",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/9705",
+ "signature": "Starý Hrozenkov 11962",
+ "parish": "Starý Hrozenkov",
+ "records": {
+  "N": "1857–1880"
+ },
+ "points": [
+  {
+   "scan": 46,
+   "type": "N",
+   "year": 1867,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ]
+}
