@@ -1,0 +1,54 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3011",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3011",
+ "signature": "Cetkovice, kniha 223, římskokatolická fara Cetkovice, zemřelí 1784–1835 (německy",
+ "parish": "Cetkovice",
+ "records": {
+  "Z": "1789–1802"
+ },
+ "points": [
+  {
+   "scan": 56,
+   "type": "Z",
+   "year": 1789,
+   "months": "VII",
+   "by": "schranka"
+  },
+  {
+   "scan": 56,
+   "type": "Z",
+   "year": 1790,
+   "months": "I",
+   "by": "schranka"
+  },
+  {
+   "scan": 58,
+   "type": "Z",
+   "year": 1793,
+   "months": "V",
+   "by": "schranka"
+  },
+  {
+   "scan": 60,
+   "type": "Z",
+   "year": 1795,
+   "months": "V",
+   "by": "schranka"
+  },
+  {
+   "scan": 64,
+   "type": "Z",
+   "year": 1802,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3002",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3002",
+ "signature": "Cetkovice, kniha 217, římskokatolická fara Cetkovice, oddaní 1784–1835 (německy)",
+ "parish": "Cetkovice",
+ "records": {
+  "O": "1788–1810"
+ },
+ "points": [
+  {
+   "scan": 42,
+   "type": "O",
+   "year": 1788,
+   "months": "X",
+   "by": "schranka"
+  },
+  {
+   "scan": 51,
+   "type": "O",
+   "year": 1809,
+   "months": "I",
+   "by": "schranka"
+  },
+  {
+   "scan": 52,
+   "type": "O",
+   "year": 1810,
+   "months": "XI",
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ]
+}

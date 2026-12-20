@@ -1,0 +1,76 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "2993",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/2993",
+ "signature": "Cetkovice, kniha 211, římskokatolická fara Cetkovice, narození 1784–1835 (německ",
+ "parish": "Cetkovice",
+ "records": {
+  "N": "1784–1813"
+ },
+ "points": [
+  {
+   "scan": 92,
+   "type": "N",
+   "year": 1784,
+   "months": "XII",
+   "by": "schranka"
+  },
+  {
+   "scan": 94,
+   "type": "N",
+   "year": 1786,
+   "months": "X",
+   "by": "schranka"
+  },
+  {
+   "scan": 96,
+   "type": "N",
+   "year": 1789,
+   "months": "III",
+   "by": "schranka"
+  },
+  {
+   "scan": 98,
+   "type": "N",
+   "year": 1791,
+   "months": "VI",
+   "by": "schranka"
+  },
+  {
+   "scan": 101,
+   "type": "N",
+   "year": 1793,
+   "months": "VIII",
+   "by": "schranka"
+  },
+  {
+   "scan": 104,
+   "type": "N",
+   "year": 1796,
+   "months": "VII",
+   "by": "schranka"
+  },
+  {
+   "scan": 125,
+   "type": "N",
+   "year": 1812,
+   "months": "XI",
+   "by": "schranka"
+  },
+  {
+   "scan": 125,
+   "type": "N",
+   "year": 1813,
+   "months": "VII",
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ]
+}
