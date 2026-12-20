@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be85f482-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/vysledekDetail/be85f482-f13c-102f-8255-0050568c0263",
+ "signature": "Trojanovice P IV",
+ "parish": "Trojanovice P IV",
+ "records": {
+  "N": "1867–1877"
+ },
+ "points": [
+  {
+   "scan": 80,
+   "type": "N",
+   "year": 1871,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ]
+}
