@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "6982",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/6982",
+ "signature": "Kostelní Hlavno 02",
+ "parish": "Kostelní Hlavno",
+ "records": {
+  "N": "1785–1814"
+ },
+ "points": [
+  {
+   "scan": 155,
+   "type": "N",
+   "year": 1787,
+   "by": "schranka"
+  },
+  {
+   "scan": 164,
+   "type": "N",
+   "year": 1794,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ],
+ "scans": 190
+}

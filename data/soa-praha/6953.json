@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "6953",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/6953",
+ "signature": "Kostelec u Křížků 07",
+ "parish": "Kostelec u Křížků",
+ "records": {
+  "N": "1824–1838"
+ },
+ "points": [
+  {
+   "scan": 9,
+   "type": "N",
+   "year": 1825,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ],
+ "scans": 114
+}

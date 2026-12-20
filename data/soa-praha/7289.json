@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "7289",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/7289",
+ "signature": "Křečhoř 07",
+ "parish": "Křečhoř",
+ "records": {
+  "O": "1785–1840"
+ },
+ "points": [
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1798,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ]
+}

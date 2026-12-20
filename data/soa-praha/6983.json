@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "6983",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/6983",
+ "signature": "Kostelní Hlavno 03",
+ "parish": "Kostelní Hlavno",
+ "records": {
+  "N": "1815–1838"
+ },
+ "points": [
+  {
+   "scan": 125,
+   "type": "N",
+   "year": 1817,
+   "by": "schranka"
+  },
+  {
+   "scan": 137,
+   "type": "N",
+   "year": 1829,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ],
+ "scans": 153
+}

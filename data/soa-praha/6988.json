@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "6988",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/6988",
+ "signature": "Kostelní Hlavno 08",
+ "parish": "Kostelní Hlavno",
+ "records": {
+  "O": "1843–1860"
+ },
+ "points": [
+  {
+   "scan": 56,
+   "type": "O",
+   "year": 1849,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ],
+ "scans": 135
+}

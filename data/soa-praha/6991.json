@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "6991",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/6991",
+ "signature": "Kostelní Hlavno 11",
+ "parish": "Kostelní Hlavno",
+ "records": {
+  "Z": "1830–1860"
+ },
+ "points": [
+  {
+   "scan": 135,
+   "type": "Z",
+   "year": 1832,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ]
+}

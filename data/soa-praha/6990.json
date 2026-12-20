@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "6990",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/6990",
+ "signature": "Kostelní Hlavno 10",
+ "parish": "Kostelní Hlavno",
+ "records": {
+  "Z": "1785–1830"
+ },
+ "points": [
+  {
+   "scan": 126,
+   "type": "Z",
+   "year": 1816,
+   "by": "schranka"
+  },
+  {
+   "scan": 135,
+   "type": "Z",
+   "year": 1829,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ]
+}

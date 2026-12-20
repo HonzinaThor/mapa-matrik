@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "6931",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/6931",
+ "signature": "Kostelec nad Labem 23",
+ "parish": "Kostelec nad Labem",
+ "records": {
+  "Z": "1794–1811"
+ },
+ "points": [
+  {
+   "scan": 57,
+   "type": "Z",
+   "year": 1803,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ],
+ "scans": 121
+}

@@ -1,0 +1,50 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "7291",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/7291",
+ "signature": "Křečhoř 09",
+ "parish": "Křečhoř",
+ "records": {
+  "Z": "1784–1849"
+ },
+ "points": [
+  {
+   "scan": 5,
+   "type": "Z",
+   "year": 1790,
+   "by": "schranka"
+  },
+  {
+   "scan": 33,
+   "type": "Z",
+   "year": 1824,
+   "by": "schranka"
+  },
+  {
+   "scan": 36,
+   "type": "Z",
+   "year": 1827,
+   "by": "schranka"
+  },
+  {
+   "scan": 43,
+   "type": "Z",
+   "year": 1834,
+   "by": "schranka"
+  },
+  {
+   "scan": 45,
+   "type": "Z",
+   "year": 1836,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-20"
+  }
+ ]
+}
