@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "abertamy-09",
+ "url": "https://www.portafontium.eu/register/soap-pn/abertamy-09",
+ "signature": "Abertamy 09",
+ "parish": "Abertamy",
+ "records": {
+  "O": "1796–1850"
+ },
+ "points": [
+  {
+   "scan": 9,
+   "type": "O",
+   "year": 1796,
+   "by": "schranka"
+  },
+  {
+   "scan": 28,
+   "type": "O",
+   "year": 1824,
+   "by": "schranka"
+  },
+  {
+   "scan": 72,
+   "type": "O",
+   "year": 1850,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ],
+ "scans": 133
+}

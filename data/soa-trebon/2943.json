@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "2943",
+ "url": "https://digi.ceskearchivy.cz/2943/1",
+ "signature": "Český Rudolec 8",
+ "parish": "Český Rudolec",
+ "records": {
+  "N": "1805–1939",
+  "O": "1805–1939",
+  "Z": "1805–1939"
+ },
+ "points": [
+  {
+   "scan": 49,
+   "type": "N",
+   "year": 1879,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}

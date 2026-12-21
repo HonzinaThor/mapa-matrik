@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "7317",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/7317",
+ "signature": "Křečovice 08",
+ "parish": "Křečovice",
+ "records": {
+  "N": "1876–1892"
+ },
+ "points": [
+  {
+   "scan": 279,
+   "type": "N",
+   "year": 1889,
+   "by": "schranka"
+  },
+  {
+   "scan": 284,
+   "type": "N",
+   "year": 1892,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}

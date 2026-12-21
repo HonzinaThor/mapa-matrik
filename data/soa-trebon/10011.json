@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "10011",
+ "url": "https://digi.ceskearchivy.cz/10011/1",
+ "signature": "Hoštice",
+ "parish": "Hoštice",
+ "records": {
+  "N": "1865–1916"
+ },
+ "points": [
+  {
+   "scan": 39,
+   "type": "N",
+   "year": 1879,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}

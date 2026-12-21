@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "bozi-dar-15",
+ "url": "https://www.portafontium.eu/register/soap-pn/bozi-dar-15",
+ "signature": "Boží Dar 15",
+ "parish": "Boží Dar",
+ "records": {
+  "O": "1877–1930"
+ },
+ "points": [
+  {
+   "scan": 14,
+   "type": "O",
+   "year": 1877,
+   "by": "schranka"
+  },
+  {
+   "scan": 49,
+   "type": "O",
+   "year": 1907,
+   "by": "schranka"
+  },
+  {
+   "scan": 76,
+   "type": "O",
+   "year": 1930,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ],
+ "scans": 91
+}

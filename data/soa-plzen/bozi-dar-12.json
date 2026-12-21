@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "bozi-dar-12",
+ "url": "https://www.portafontium.eu/register/soap-pn/bozi-dar-12",
+ "signature": "Boží Dar 12",
+ "parish": "Boží Dar",
+ "records": {
+  "N": "1884–1905"
+ },
+ "points": [
+  {
+   "scan": 66,
+   "type": "N",
+   "year": 1884,
+   "by": "schranka"
+  },
+  {
+   "scan": 74,
+   "type": "N",
+   "year": 1886,
+   "by": "schranka"
+  },
+  {
+   "scan": 128,
+   "type": "N",
+   "year": 1905,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ],
+ "scans": 145
+}
