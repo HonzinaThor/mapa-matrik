@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "6078",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/6078",
+ "signature": "Jankov 02 – N 1740–1785",
+ "parish": "Jankov 02 – N 1740–1785",
+ "records": {
+  "N": "1769"
+ },
+ "points": [
+  {
+   "scan": 119,
+   "type": "N",
+   "year": 1769,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "9678",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/9678",
+ "signature": "Neustupov 20 – O 1825–1881 (po vsích; Neustupov pag. 1–65 (1833 = sn. 18",
+ "parish": "Neustupov 20 – O 1825–1881 (po vsích; Neustupov pag. 1–65 (1833 = sn.",
+ "records": {
+  "O": "1839"
+ },
+ "points": [
+  {
+   "scan": 81,
+   "type": "O",
+   "year": 1839,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}

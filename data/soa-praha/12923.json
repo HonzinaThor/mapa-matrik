@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12923",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12923",
+ "signature": "Postupice 03 – N 1717–1741 (chronologicky; 7–9/1725 = sn. 77",
+ "parish": "Postupice 03 – N 1717–1741 (chronologicky; 7–9/1725 = sn.",
+ "records": {
+  "N": "1725"
+ },
+ "points": [
+  {
+   "scan": 77,
+   "type": "N",
+   "year": 1725,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}

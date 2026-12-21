@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12920",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12920",
+ "signature": "Postupice 06 – N 1784 (14 sn.",
+ "parish": "Postupice 06 – N 1784 (14 sn.",
+ "records": {
+  "N": "1784"
+ },
+ "points": [
+  {
+   "scan": 12,
+   "type": "N",
+   "year": 1784,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}

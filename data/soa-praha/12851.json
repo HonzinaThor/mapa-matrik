@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12851",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12851",
+ "signature": "Šlapánov 11 – N 1845–1864 (po vsích; Podolí od sn. 4",
+ "parish": "Šlapánov 11 – N 1845–1864 (po vsích; Podolí od sn.",
+ "records": {
+  "N": "1852"
+ },
+ "points": [
+  {
+   "scan": 117,
+   "type": "N",
+   "year": 1852,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}

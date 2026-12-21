@@ -17,12 +17,22 @@
    "year": 1805,
    "months": "X",
    "by": "rudakvapil"
+  },
+  {
+   "scan": 65,
+   "type": "O",
+   "year": 1794,
+   "by": "schranka"
   }
  ],
  "sources": [
   {
    "by": "rudakvapil",
    "date": "2026-12-20"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
   }
  ]
 }

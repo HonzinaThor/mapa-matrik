@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "4359",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/4359",
+ "signature": "Březno 15 – O 1736–1772 (chronologicky",
+ "parish": "Březno 15 – O 1736–1772 (chronologicky",
+ "records": {
+  "O": "1743"
+ },
+ "points": [
+  {
+   "scan": 24,
+   "type": "O",
+   "year": 1743,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}

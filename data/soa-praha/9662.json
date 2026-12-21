@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "9662",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/9662",
+ "signature": "Neustupov 04 – N/O/Z 1763–1824 (N chronologicky celá fara: 11/1784–3/1785 = sn. 60 (pag. 58–59); O 1775–76 = sn. 120)",
+ "parish": "Neustupov 04 – N/O/Z 1763–1824 (N chronologicky celá fara: 11/1784–3/1785 = sn. 60 (pag. 58–59); O 1775–76 = sn. 120)",
+ "records": {
+  "N": "1774–1785",
+  "O": "1773"
+ },
+ "points": [
+  {
+   "scan": 38,
+   "type": "N",
+   "year": 1774,
+   "by": "schranka"
+  },
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1785,
+   "by": "schranka"
+  },
+  {
+   "scan": 117,
+   "type": "O",
+   "year": 1773,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}

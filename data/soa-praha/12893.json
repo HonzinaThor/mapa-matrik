@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12893",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12893",
+ "signature": "Postupice 33 – Z Bedřichovice",
+ "parish": "Postupice 33 – Z Bedřichovice",
+ "records": {
+  "Z": "1785"
+ },
+ "points": [
+  {
+   "scan": 4,
+   "type": "Z",
+   "year": 1785,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}

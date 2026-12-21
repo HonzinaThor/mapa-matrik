@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "9664",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/9664",
+ "signature": "Neustupov 06 – N/O/Z Bořetice 1787–1824 (33 sn.; N 1814–15 = sn. 12",
+ "parish": "Neustupov 06 – N/O/Z Bořetice 1787–1824 (33 sn.; N 1814–15 = sn.",
+ "records": {
+  "N": "1816"
+ },
+ "points": [
+  {
+   "scan": 13,
+   "type": "N",
+   "year": 1816,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}

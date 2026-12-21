@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "6081",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/6081",
+ "signature": "Jankov 05 – N/O/Z Jankovská Lhota 1784–1827 (N 1812 = sn. 28",
+ "parish": "Jankov 05 – N/O/Z Jankovská Lhota 1784–1827 (N 1812 = sn.",
+ "records": {
+  "N": "1817",
+  "O": "1803"
+ },
+ "points": [
+  {
+   "scan": 33,
+   "type": "N",
+   "year": 1817,
+   "by": "schranka"
+  },
+  {
+   "scan": 79,
+   "type": "O",
+   "year": 1803,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}

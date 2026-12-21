@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "13418",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/13418",
+ "signature": "Veliš 09 – Z 1838–1886 (po vsích; Bedřichovice pag. 388–393 = sn. 108–110 (1872–76)",
+ "parish": "Veliš 09 – Z 1838–1886 (po vsích; Bedřichovice pag. 388–393 = sn. 108–110 (1872–76)",
+ "records": {
+  "Z": "1843–1878"
+ },
+ "points": [
+  {
+   "scan": 95,
+   "type": "Z",
+   "year": 1843,
+   "by": "schranka"
+  },
+  {
+   "scan": 102,
+   "type": "Z",
+   "year": 1857,
+   "by": "schranka"
+  },
+  {
+   "scan": 108,
+   "type": "Z",
+   "year": 1872,
+   "by": "schranka"
+  },
+  {
+   "scan": 128,
+   "type": "Z",
+   "year": 1878,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}
