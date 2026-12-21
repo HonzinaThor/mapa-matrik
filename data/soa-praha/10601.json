@@ -11,11 +11,59 @@
  },
  "points": [
   {
+   "scan": 20,
+   "type": "N",
+   "year": 1746,
+   "by": "schranka"
+  },
+  {
+   "scan": 31,
+   "type": "N",
+   "year": 1748,
+   "by": "schranka"
+  },
+  {
+   "scan": 51,
+   "type": "N",
+   "year": 1756,
+   "by": "schranka"
+  },
+  {
    "scan": 70,
    "type": "N",
    "year": 1762,
    "months": "II",
    "by": "matriky-index"
+  },
+  {
+   "scan": 76,
+   "type": "N",
+   "year": 1764,
+   "by": "schranka"
+  },
+  {
+   "scan": 84,
+   "type": "N",
+   "year": 1767,
+   "by": "schranka"
+  },
+  {
+   "scan": 90,
+   "type": "N",
+   "year": 1769,
+   "by": "schranka"
+  },
+  {
+   "scan": 112,
+   "type": "N",
+   "year": 1777,
+   "by": "schranka"
+  },
+  {
+   "scan": 121,
+   "type": "N",
+   "year": 1781,
+   "by": "schranka"
   },
   {
    "scan": 129,
@@ -29,6 +77,10 @@
   {
    "by": "matriky-index",
    "date": "2026-11-24"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
   }
  ]
 }

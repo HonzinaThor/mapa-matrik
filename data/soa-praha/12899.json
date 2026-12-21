@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12899",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12899",
+ "signature": "Postupice 27 – O 1785–1823 (po vsích",
+ "parish": "Postupice 27 – O 1785–1823 (po vsích",
+ "records": {
+  "O": "1791"
+ },
+ "points": [
+  {
+   "scan": 18,
+   "type": "O",
+   "year": 1791,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}

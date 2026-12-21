@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "7868",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/7868",
+ "signature": "Vrchotovy Janovice 16 – rejstřík N/O/Z 1787–1906 (po písmenech; C = sn. 10–12",
+ "parish": "Vrchotovy Janovice 16 – rejstřík N/O/Z 1787–1906 (po písmenech; C = sn. 10–12",
+ "records": {
+  "N": "1812"
+ },
+ "points": [
+  {
+   "scan": 15,
+   "type": "N",
+   "year": 1812,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}

@@ -7,7 +7,7 @@
  "signature": "Benešov 14",
  "parish": "Benešov",
  "records": {
-  "O": "1695–1737"
+  "O": "1695–1750"
  },
  "scans": 282,
  "points": [
@@ -17,12 +17,40 @@
    "year": 1701,
    "months": "I",
    "by": "rudakvapil"
+  },
+  {
+   "scan": 37,
+   "type": "O",
+   "year": 1706,
+   "by": "schranka"
+  },
+  {
+   "scan": 97,
+   "type": "O",
+   "year": 1720,
+   "by": "schranka"
+  },
+  {
+   "scan": 106,
+   "type": "O",
+   "year": 1723,
+   "by": "schranka"
+  },
+  {
+   "scan": 133,
+   "type": "O",
+   "year": 1732,
+   "by": "schranka"
   }
  ],
  "sources": [
   {
    "by": "rudakvapil",
    "date": "2026-12-20"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
   }
  ]
 }

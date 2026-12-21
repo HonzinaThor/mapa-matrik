@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "3889",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/3889",
+ "signature": "Benešov 45 – N 1859–1873 (vsi",
+ "parish": "Benešov 45 – N 1859–1873 (vsi",
+ "records": {
+  "N": "1859"
+ },
+ "points": [
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1859,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}

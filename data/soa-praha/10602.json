@@ -7,9 +7,27 @@
  "signature": "Okrouhlice 02",
  "parish": "Okrouhlice",
  "records": {
-  "N": "1844"
+  "N": "1804–1844"
  },
  "points": [
+  {
+   "scan": 5,
+   "type": "N",
+   "year": 1806,
+   "by": "schranka"
+  },
+  {
+   "scan": 12,
+   "type": "N",
+   "year": 1831,
+   "by": "schranka"
+  },
+  {
+   "scan": 68,
+   "type": "N",
+   "year": 1804,
+   "by": "schranka"
+  },
   {
    "scan": 136,
    "type": "N",
