@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "11205",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/11205",
+ "signature": "Rožďalovice 20",
+ "parish": "Rožďalovice",
+ "records": {
+  "O": "1863–1890"
+ },
+ "points": [
+  {
+   "scan": 142,
+   "type": "O",
+   "year": 1880,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}

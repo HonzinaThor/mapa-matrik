@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "6602",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/6602",
+ "signature": "Kněžice 02",
+ "parish": "Kněžice",
+ "records": {
+  "N": "1767–1784"
+ },
+ "points": [
+  {
+   "scan": 59,
+   "type": "N",
+   "year": 1767,
+   "by": "schranka"
+  },
+  {
+   "scan": 165,
+   "type": "N",
+   "year": 1784,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}
