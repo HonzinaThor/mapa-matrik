@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "8238",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/8238",
+ "signature": "Lysá nad Labem 08",
+ "parish": "Lysá nad Labem",
+ "records": {
+  "N": "1796–1805"
+ },
+ "points": [
+  {
+   "scan": 109,
+   "type": "N",
+   "year": 1798,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}

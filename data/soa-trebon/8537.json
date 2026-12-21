@@ -1,0 +1,29 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "8537",
+ "url": "https://digi.ceskearchivy.cz/8537/1",
+ "signature": "Volfířov 6",
+ "parish": "Volfířov",
+ "records": {
+  "O": "1790–1873",
+  "N": "1790–1873",
+  "Z": "1790–1873"
+ },
+ "points": [
+  {
+   "scan": 29,
+   "type": "O",
+   "year": 1873,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ],
+ "scans": 140
+}
