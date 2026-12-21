@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "10268",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/10268",
+ "signature": "Nové Strašecí 09",
+ "parish": "Nové Strašecí",
+ "records": {
+  "N": "1838–1840"
+ },
+ "points": [
+  {
+   "scan": 59,
+   "type": "N",
+   "year": 1838,
+   "by": "schranka"
+  },
+  {
+   "scan": 77,
+   "type": "N",
+   "year": 1840,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}

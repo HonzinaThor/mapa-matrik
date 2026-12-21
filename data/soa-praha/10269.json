@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "10269",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/10269",
+ "signature": "Nové Strašecí 10",
+ "parish": "Nové Strašecí",
+ "records": {
+  "N": "1863"
+ },
+ "points": [
+  {
+   "scan": 129,
+   "type": "N",
+   "year": 1863,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}

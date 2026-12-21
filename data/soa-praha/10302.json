@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "10302",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/10302",
+ "signature": "Nové Strašecí 43",
+ "parish": "Nové Strašecí",
+ "records": {
+  "O": "1896"
+ },
+ "points": [
+  {
+   "scan": 77,
+   "type": "O",
+   "year": 1896,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}

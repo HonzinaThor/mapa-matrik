@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "2380",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/2380",
+ "signature": "Znojmo – sv. Mikuláš kn. 15022",
+ "parish": "Znojmo – sv. Mikuláš kn.",
+ "records": {
+  "N": "1901"
+ },
+ "points": [
+  {
+   "scan": 216,
+   "type": "N",
+   "year": 1901,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}

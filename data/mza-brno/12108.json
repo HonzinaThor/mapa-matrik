@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "12108",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/12108",
+ "signature": "Třebíč kn. 11202",
+ "parish": "Třebíč kn.",
+ "records": {
+  "O": "1928"
+ },
+ "points": [
+  {
+   "scan": 30,
+   "type": "O",
+   "year": 1928,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}
