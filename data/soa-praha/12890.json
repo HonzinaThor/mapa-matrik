@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12890",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12890",
+ "signature": "Postupice 36 – Z 1846–1853 (po vsích",
+ "parish": "Postupice 36 – Z 1846–1853 (po vsích",
+ "records": {
+  "Z": "1846"
+ },
+ "points": [
+  {
+   "scan": 73,
+   "type": "Z",
+   "year": 1846,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}

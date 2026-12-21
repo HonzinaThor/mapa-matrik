@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12891",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12891",
+ "signature": "Postupice 35 – Z 1824–1845 (po vsích; Milovanice pag. 228–233 = sn. 61–63)",
+ "parish": "Postupice 35 – Z 1824–1845 (po vsích; Milovanice pag. 228–233 = sn. 61–63)",
+ "records": {
+  "Z": "1833"
+ },
+ "points": [
+  {
+   "scan": 61,
+   "type": "Z",
+   "year": 1833,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12828",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12828",
+ "signature": "Šlapánov 22 – Z 1865–1909 (po vsích; Zvěstov od sn. ~3",
+ "parish": "Šlapánov 22 – Z 1865–1909 (po vsích; Zvěstov od sn. ~3",
+ "records": {
+  "Z": "1871–1891"
+ },
+ "points": [
+  {
+   "scan": 10,
+   "type": "Z",
+   "year": 1871,
+   "by": "schranka"
+  },
+  {
+   "scan": 24,
+   "type": "Z",
+   "year": 1891,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}

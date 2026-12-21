@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "4528",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/4528",
+ "signature": "Bystřice 12 – O 1813–1831 (po vsích; 1 snímek = 2 folia",
+ "parish": "Bystřice 12 – O 1813–1831 (po vsích; 1 snímek = 2 folia",
+ "records": {
+  "O": "1815"
+ },
+ "points": [
+  {
+   "scan": 47,
+   "type": "O",
+   "year": 1815,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}

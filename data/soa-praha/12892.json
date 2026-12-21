@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12892",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12892",
+ "signature": "Postupice 34 – Z 1785–1823 (87 sn.",
+ "parish": "Postupice 34 – Z 1785–1823 (87 sn.",
+ "records": {
+  "Z": "1807"
+ },
+ "points": [
+  {
+   "scan": 37,
+   "type": "Z",
+   "year": 1807,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "7865",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/7865",
+ "signature": "Vrchotovy Janovice 13 – Z 1852–1890 (tom IV",
+ "parish": "Vrchotovy Janovice 13 – Z 1852–1890 (tom IV",
+ "records": {
+  "Z": "1855–1883"
+ },
+ "points": [
+  {
+   "scan": 21,
+   "type": "Z",
+   "year": 1855,
+   "by": "schranka"
+  },
+  {
+   "scan": 130,
+   "type": "Z",
+   "year": 1883,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}

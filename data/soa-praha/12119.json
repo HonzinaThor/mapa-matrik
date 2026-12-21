@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12119",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12119",
+ "signature": "Popovice 18 – rejstřík Z 1785–1949 (127 sn.",
+ "parish": "Popovice 18 – rejstřík Z 1785–1949 (127 sn.",
+ "records": {
+  "Z": "1918–1926"
+ },
+ "points": [
+  {
+   "scan": 14,
+   "type": "Z",
+   "year": 1918,
+   "by": "schranka"
+  },
+  {
+   "scan": 15,
+   "type": "Z",
+   "year": 1926,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}

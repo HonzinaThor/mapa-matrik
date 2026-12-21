@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "4548",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/4548",
+ "signature": "Bystřice 32 – Z 1891–1912 (sv. XI",
+ "parish": "Bystřice 32 – Z 1891–1912 (sv. XI",
+ "records": {
+  "Z": "1905"
+ },
+ "points": [
+  {
+   "scan": 141,
+   "type": "Z",
+   "year": 1905,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}
