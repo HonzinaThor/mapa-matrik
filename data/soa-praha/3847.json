@@ -25,6 +25,18 @@
  },
  "points": [
   {
+   "scan": 48,
+   "type": "N",
+   "year": 1760,
+   "by": "schranka"
+  },
+  {
+   "scan": 93,
+   "type": "N",
+   "year": 1762,
+   "by": "schranka"
+  },
+  {
    "scan": 309,
    "type": "iN",
    "year": 1757,
@@ -82,6 +94,72 @@
    "by": "kosarlukascz"
   },
   {
+   "scan": 426,
+   "type": "O",
+   "year": 1771,
+   "by": "schranka"
+  },
+  {
+   "scan": 432,
+   "type": "O",
+   "year": 1773,
+   "by": "schranka"
+  },
+  {
+   "scan": 436,
+   "type": "O",
+   "year": 1775,
+   "by": "schranka"
+  },
+  {
+   "scan": 462,
+   "type": "O",
+   "year": 1782,
+   "by": "schranka"
+  },
+  {
+   "scan": 513,
+   "type": "Z",
+   "year": 1764,
+   "by": "schranka"
+  },
+  {
+   "scan": 546,
+   "type": "Z",
+   "year": 1767,
+   "by": "schranka"
+  },
+  {
+   "scan": 592,
+   "type": "Z",
+   "year": 1771,
+   "by": "schranka"
+  },
+  {
+   "scan": 618,
+   "type": "Z",
+   "year": 1774,
+   "by": "schranka"
+  },
+  {
+   "scan": 621,
+   "type": "Z",
+   "year": 1775,
+   "by": "schranka"
+  },
+  {
+   "scan": 623,
+   "type": "Z",
+   "year": 1775,
+   "by": "schranka"
+  },
+  {
+   "scan": 638,
+   "type": "Z",
+   "year": 1779,
+   "by": "schranka"
+  },
+  {
    "scan": 700,
    "type": "iZ",
    "year": 1762,
@@ -94,6 +172,10 @@
   {
    "by": "kosarlukascz",
    "date": "2026-11-28"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
   }
  ]
 }

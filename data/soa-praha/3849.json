@@ -17,6 +17,18 @@
    "by": "schranka"
   },
   {
+   "scan": 101,
+   "type": "N",
+   "year": 1830,
+   "by": "schranka"
+  },
+  {
+   "scan": 140,
+   "type": "N",
+   "year": 1829,
+   "by": "schranka"
+  },
+  {
    "scan": 142,
    "type": "N",
    "year": 1810,
@@ -29,6 +41,18 @@
    "year": 1812,
    "months": "VIII",
    "by": "matriky-index"
+  },
+  {
+   "scan": 160,
+   "type": "N",
+   "year": 1812,
+   "by": "schranka"
+  },
+  {
+   "scan": 171,
+   "type": "N",
+   "year": 1816,
+   "by": "schranka"
   }
  ],
  "sources": [

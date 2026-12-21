@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "11442",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/11442",
+ "signature": "Řitonice 03 – O 1796–1838 (106 snímků; po obcích: Domousnice 1815–1822 = p. 108–121 = sn. 41–47; Veselice ~sn. 60; Petko",
+ "parish": "Řitonice 03 – O 1796–1838 (106 snímků; po obcích: Domousnice 1815–1822 = p. 108–121 = sn. 41–47; Veselice ~sn. 60; Petko",
+ "records": {
+  "O": "1822"
+ },
+ "points": [
+  {
+   "scan": 47,
+   "type": "O",
+   "year": 1822,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}

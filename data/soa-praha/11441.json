@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "11441",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/11441",
+ "signature": "Řitonice 02 – N 1814–1853",
+ "parish": "Řitonice 02 – N 1814–1853",
+ "records": {
+  "N": "1825–1846"
+ },
+ "points": [
+  {
+   "scan": 34,
+   "type": "N",
+   "year": 1825,
+   "by": "schranka"
+  },
+  {
+   "scan": 94,
+   "type": "N",
+   "year": 1846,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}

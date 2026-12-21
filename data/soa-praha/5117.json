@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "5117",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/5117",
+ "signature": "Dolní Bousov 09 – N 1842–1875 (327 snímků; 1–4/1864 = pag. 410–417 = sn. 207–210)",
+ "parish": "Dolní Bousov 09 – N 1842–1875 (327 snímků; 1–4/1864 = pag. 410–417 = sn. 207–210)",
+ "records": {
+  "N": "1864"
+ },
+ "points": [
+  {
+   "scan": 208,
+   "type": "N",
+   "year": 1864,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}

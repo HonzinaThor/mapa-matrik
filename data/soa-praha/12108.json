@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12108",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12108",
+ "signature": "Popovice 07 – O 1831–1871 (Tom II",
+ "parish": "Popovice 07 – O 1831–1871 (Tom II",
+ "records": {
+  "O": "1844–1867"
+ },
+ "points": [
+  {
+   "scan": 99,
+   "type": "O",
+   "year": 1867,
+   "by": "schranka"
+  },
+  {
+   "scan": 139,
+   "type": "O",
+   "year": 1844,
+   "by": "schranka"
+  },
+  {
+   "scan": 169,
+   "type": "O",
+   "year": 1857,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}

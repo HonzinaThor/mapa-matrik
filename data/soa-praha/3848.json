@@ -7,9 +7,69 @@
  "signature": "Benešov 08",
  "parish": "Benešov",
  "records": {
-  "N": "1790–1805"
+  "N": "1774–1807"
  },
  "points": [
+  {
+   "scan": 16,
+   "type": "N",
+   "year": 1774,
+   "by": "schranka"
+  },
+  {
+   "scan": 19,
+   "type": "N",
+   "year": 1774,
+   "by": "schranka"
+  },
+  {
+   "scan": 29,
+   "type": "N",
+   "year": 1776,
+   "by": "schranka"
+  },
+  {
+   "scan": 47,
+   "type": "N",
+   "year": 1779,
+   "by": "schranka"
+  },
+  {
+   "scan": 53,
+   "type": "N",
+   "year": 1780,
+   "by": "schranka"
+  },
+  {
+   "scan": 54,
+   "type": "N",
+   "year": 1780,
+   "by": "schranka"
+  },
+  {
+   "scan": 59,
+   "type": "N",
+   "year": 1781,
+   "by": "schranka"
+  },
+  {
+   "scan": 63,
+   "type": "N",
+   "year": 1782,
+   "by": "schranka"
+  },
+  {
+   "scan": 72,
+   "type": "N",
+   "year": 1783,
+   "by": "schranka"
+  },
+  {
+   "scan": 210,
+   "type": "N",
+   "year": 1807,
+   "by": "schranka"
+  },
   {
    "scan": 234,
    "type": "N",
@@ -42,6 +102,24 @@
   },
   {
    "scan": 254,
+   "type": "N",
+   "year": 1805,
+   "by": "schranka"
+  },
+  {
+   "scan": 255,
+   "type": "N",
+   "year": 1788,
+   "by": "schranka"
+  },
+  {
+   "scan": 256,
+   "type": "N",
+   "year": 1791,
+   "by": "schranka"
+  },
+  {
+   "scan": 267,
    "type": "N",
    "year": 1805,
    "by": "schranka"

@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "11447",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/11447",
+ "signature": "Řitonice 08 – O 1839–1894 (178 snímků; po obcích",
+ "parish": "Řitonice 08 – O 1839–1894 (178 snímků; po obcích",
+ "records": {
+  "O": "1846"
+ },
+ "points": [
+  {
+   "scan": 60,
+   "type": "O",
+   "year": 1846,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}

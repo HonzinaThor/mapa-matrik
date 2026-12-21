@@ -1,0 +1,100 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "3861",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/3861",
+ "signature": "Benešov 21 – N/O/Z 1755–1791 (skupina vsí Chvojen",
+ "parish": "Benešov 21 – N/O/Z 1755–1791 (skupina vsí Chvojen",
+ "records": {
+  "N": "1762–1779",
+  "O": "1756–1790",
+  "Z": "1763–1775"
+ },
+ "points": [
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1762,
+   "by": "schranka"
+  },
+  {
+   "scan": 61,
+   "type": "N",
+   "year": 1765,
+   "by": "schranka"
+  },
+  {
+   "scan": 63,
+   "type": "N",
+   "year": 1765,
+   "by": "schranka"
+  },
+  {
+   "scan": 73,
+   "type": "N",
+   "year": 1767,
+   "by": "schranka"
+  },
+  {
+   "scan": 92,
+   "type": "N",
+   "year": 1770,
+   "by": "schranka"
+  },
+  {
+   "scan": 102,
+   "type": "N",
+   "year": 1774,
+   "by": "schranka"
+  },
+  {
+   "scan": 114,
+   "type": "N",
+   "year": 1779,
+   "by": "schranka"
+  },
+  {
+   "scan": 179,
+   "type": "O",
+   "year": 1756,
+   "by": "schranka"
+  },
+  {
+   "scan": 235,
+   "type": "O",
+   "year": 1790,
+   "by": "schranka"
+  },
+  {
+   "scan": 257,
+   "type": "Z",
+   "year": 1763,
+   "by": "schranka"
+  },
+  {
+   "scan": 275,
+   "type": "Z",
+   "year": 1769,
+   "by": "schranka"
+  },
+  {
+   "scan": 280,
+   "type": "Z",
+   "year": 1770,
+   "by": "schranka"
+  },
+  {
+   "scan": 290,
+   "type": "Z",
+   "year": 1775,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}

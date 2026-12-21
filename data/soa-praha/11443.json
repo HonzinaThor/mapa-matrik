@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "11443",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/11443",
+ "signature": "Řitonice 04 – Z 1796–1838 (134 snímků; po obcích",
+ "parish": "Řitonice 04 – Z 1796–1838 (134 snímků; po obcích",
+ "records": {
+  "Z": "1831"
+ },
+ "points": [
+  {
+   "scan": 61,
+   "type": "Z",
+   "year": 1831,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}

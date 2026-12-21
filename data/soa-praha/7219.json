@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "7219",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/7219",
+ "signature": "Krásná Hora nad Vltavou 03 – N 1807–1841 (197 snímků",
+ "parish": "Krásná Hora nad Vltavou 03 – N 1807–1841 (197 snímků",
+ "records": {
+  "N": "1823"
+ },
+ "points": [
+  {
+   "scan": 32,
+   "type": "N",
+   "year": 1823,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}
