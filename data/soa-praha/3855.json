@@ -7,11 +7,30 @@
  "signature": "Benešov 15",
  "parish": "Benešov",
  "records": {
-  "O": "1746"
+  "O": "1741–1746",
+  "Z": "1745"
  },
  "points": [
   {
+   "scan": 76,
+   "type": "Z",
+   "year": 1745,
+   "by": "schranka"
+  },
+  {
+   "scan": 243,
+   "type": "O",
+   "year": 1741,
+   "by": "schranka"
+  },
+  {
    "scan": 277,
+   "type": "O",
+   "year": 1746,
+   "by": "schranka"
+  },
+  {
+   "scan": 282,
    "type": "O",
    "year": 1746,
    "by": "schranka"

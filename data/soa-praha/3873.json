@@ -1,0 +1,50 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "3873",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/3873",
+ "signature": "Benešov 04 – N 1708–1718 (česky",
+ "parish": "Benešov 04 – N 1708–1718 (česky",
+ "records": {
+  "N": "1708–1717"
+ },
+ "points": [
+  {
+   "scan": 9,
+   "type": "N",
+   "year": 1708,
+   "by": "schranka"
+  },
+  {
+   "scan": 16,
+   "type": "N",
+   "year": 1709,
+   "by": "schranka"
+  },
+  {
+   "scan": 49,
+   "type": "N",
+   "year": 1712,
+   "by": "schranka"
+  },
+  {
+   "scan": 85,
+   "type": "N",
+   "year": 1715,
+   "by": "schranka"
+  },
+  {
+   "scan": 121,
+   "type": "N",
+   "year": 1717,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}

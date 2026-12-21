@@ -24,6 +24,12 @@
  },
  "points": [
   {
+   "scan": 161,
+   "type": "N",
+   "year": 1824,
+   "by": "schranka"
+  },
+  {
    "scan": 202,
    "type": "N",
    "place": "Průhonice",
@@ -60,6 +66,10 @@
   {
    "by": "schranka",
    "date": "2026-12-20"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
   }
  ]
 }

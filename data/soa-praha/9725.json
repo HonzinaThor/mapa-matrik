@@ -14,11 +14,23 @@
  "scans": 143,
  "points": [
   {
+   "scan": 25,
+   "type": "N",
+   "year": 1783,
+   "by": "schranka"
+  },
+  {
    "scan": 43,
    "type": "N",
    "year": 1792,
    "months": "VI",
    "by": "rudakvapil"
+  },
+  {
+   "scan": 80,
+   "type": "O",
+   "year": 1779,
+   "by": "schranka"
   },
   {
    "scan": 86,
@@ -46,6 +58,10 @@
   {
    "by": "rudakvapil",
    "date": "2026-12-20"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
   }
  ]
 }

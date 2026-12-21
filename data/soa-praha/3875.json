@@ -1,0 +1,56 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "3875",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/3875",
+ "signature": "Benešov 06 – N 1737–1757 (česky",
+ "parish": "Benešov 06 – N 1737–1757 (česky",
+ "records": {
+  "N": "1744–1753"
+ },
+ "points": [
+  {
+   "scan": 142,
+   "type": "N",
+   "year": 1744,
+   "by": "schranka"
+  },
+  {
+   "scan": 172,
+   "type": "N",
+   "year": 1745,
+   "by": "schranka"
+  },
+  {
+   "scan": 243,
+   "type": "N",
+   "year": 1748,
+   "by": "schranka"
+  },
+  {
+   "scan": 291,
+   "type": "N",
+   "year": 1750,
+   "by": "schranka"
+  },
+  {
+   "scan": 324,
+   "type": "N",
+   "year": 1752,
+   "by": "schranka"
+  },
+  {
+   "scan": 353,
+   "type": "N",
+   "year": 1753,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}

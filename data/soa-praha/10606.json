@@ -1,0 +1,56 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "10606",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/10606",
+ "signature": "Okrouhlice 06 – Z 1740–1805 (latinsky",
+ "parish": "Okrouhlice 06 – Z 1740–1805 (latinsky",
+ "records": {
+  "Z": "1756–1791"
+ },
+ "points": [
+  {
+   "scan": 29,
+   "type": "Z",
+   "year": 1756,
+   "by": "schranka"
+  },
+  {
+   "scan": 34,
+   "type": "Z",
+   "year": 1759,
+   "by": "schranka"
+  },
+  {
+   "scan": 35,
+   "type": "Z",
+   "year": 1761,
+   "by": "schranka"
+  },
+  {
+   "scan": 41,
+   "type": "Z",
+   "year": 1764,
+   "by": "schranka"
+  },
+  {
+   "scan": 74,
+   "type": "Z",
+   "year": 1786,
+   "by": "schranka"
+  },
+  {
+   "scan": 89,
+   "type": "Z",
+   "year": 1791,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}

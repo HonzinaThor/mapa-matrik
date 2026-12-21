@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "6011",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/6011",
+ "signature": "Chotýšany 03 – O 1785–1835 (česky",
+ "parish": "Chotýšany 03 – O 1785–1835 (česky",
+ "records": {
+  "O": "1798"
+ },
+ "points": [
+  {
+   "scan": 20,
+   "type": "O",
+   "year": 1798,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "7230",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/7230",
+ "signature": "Krásná Hora nad Vltavou 14 – Z 1807–1841 (chronologicky",
+ "parish": "Krásná Hora nad Vltavou 14 – Z 1807–1841 (chronologicky",
+ "records": {
+  "Z": "1814"
+ },
+ "points": [
+  {
+   "scan": 9,
+   "type": "Z",
+   "year": 1814,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}
