@@ -1,0 +1,56 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12110",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12110",
+ "signature": "Popovice 09 – Z 1831–1852 (Tom II",
+ "parish": "Popovice 09 – Z 1831–1852 (Tom II",
+ "records": {
+  "Z": "1836–1848"
+ },
+ "points": [
+  {
+   "scan": 73,
+   "type": "Z",
+   "year": 1841,
+   "by": "schranka"
+  },
+  {
+   "scan": 77,
+   "type": "Z",
+   "year": 1836,
+   "by": "schranka"
+  },
+  {
+   "scan": 79,
+   "type": "Z",
+   "year": 1847,
+   "by": "schranka"
+  },
+  {
+   "scan": 115,
+   "type": "Z",
+   "year": 1836,
+   "by": "schranka"
+  },
+  {
+   "scan": 118,
+   "type": "Z",
+   "year": 1843,
+   "by": "schranka"
+  },
+  {
+   "scan": 122,
+   "type": "Z",
+   "year": 1848,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}

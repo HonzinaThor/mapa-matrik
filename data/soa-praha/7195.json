@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "7195",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/7195",
+ "signature": "Kozmice 10 – Z 1785–1826 (po vsích; Kácova Lhota fol. 22v–23 (1790–99) = sn. 24",
+ "parish": "Kozmice 10 – Z 1785–1826 (po vsích; Kácova Lhota fol. 22v–23 (1790–99) = sn.",
+ "records": {
+  "Z": "1803"
+ },
+ "points": [
+  {
+   "scan": 25,
+   "type": "Z",
+   "year": 1803,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}

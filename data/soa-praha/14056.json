@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "14056",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/14056",
+ "signature": "Dolní Bousov 16 – Z 1852–1939",
+ "parish": "Dolní Bousov 16 – Z 1852–1939",
+ "records": {
+  "Z": "1867–1903"
+ },
+ "points": [
+  {
+   "scan": 61,
+   "type": "Z",
+   "year": 1867,
+   "by": "schranka"
+  },
+  {
+   "scan": 166,
+   "type": "Z",
+   "year": 1888,
+   "by": "schranka"
+  },
+  {
+   "scan": 250,
+   "type": "Z",
+   "year": 1903,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}

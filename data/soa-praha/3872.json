@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "3872",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/3872",
+ "signature": "Benešov 03 – N od 1652",
+ "parish": "Benešov 03 – N od",
+ "records": {
+  "O": "1659",
+  "N": "1665–1666"
+ },
+ "points": [
+  {
+   "scan": 150,
+   "type": "N",
+   "year": 1665,
+   "by": "schranka"
+  },
+  {
+   "scan": 157,
+   "type": "N",
+   "year": 1666,
+   "by": "schranka"
+  },
+  {
+   "scan": 195,
+   "type": "O",
+   "year": 1659,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}

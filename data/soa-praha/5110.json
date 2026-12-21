@@ -38,12 +38,22 @@
    "year": 1798,
    "months": "II",
    "by": "rudakvapil"
+  },
+  {
+   "scan": 198,
+   "type": "N",
+   "year": 1799,
+   "by": "schranka"
   }
  ],
  "sources": [
   {
    "by": "rudakvapil",
    "date": "2026-12-20"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
   }
  ]
 }

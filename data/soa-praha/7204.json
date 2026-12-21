@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "7204",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/7204",
+ "signature": "Kozmice 18 – Z 1852–1885 (Tom IV",
+ "parish": "Kozmice 18 – Z 1852–1885 (Tom IV",
+ "records": {
+  "Z": "1858"
+ },
+ "points": [
+  {
+   "scan": 28,
+   "type": "Z",
+   "year": 1858,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}

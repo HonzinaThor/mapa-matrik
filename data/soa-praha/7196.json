@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "7196",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/7196",
+ "signature": "Kozmice 11 – Z 1827–1851 (Tom III",
+ "parish": "Kozmice 11 – Z 1827–1851 (Tom III",
+ "records": {
+  "Z": "1830–1849"
+ },
+ "points": [
+  {
+   "scan": 12,
+   "type": "Z",
+   "year": 1830,
+   "by": "schranka"
+  },
+  {
+   "scan": 16,
+   "type": "Z",
+   "year": 1849,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}

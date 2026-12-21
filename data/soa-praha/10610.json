@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "10610",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/10610",
+ "signature": "Okrouhlice 10 – Z 1846–1892 (po vsích; Věřice fol. 20–31",
+ "parish": "Okrouhlice 10 – Z 1846–1892 (po vsích; Věřice fol. 20–31",
+ "records": {
+  "Z": "1859–1873"
+ },
+ "points": [
+  {
+   "scan": 25,
+   "type": "Z",
+   "year": 1859,
+   "by": "schranka"
+  },
+  {
+   "scan": 26,
+   "type": "Z",
+   "year": 1862,
+   "by": "schranka"
+  },
+  {
+   "scan": 29,
+   "type": "Z",
+   "year": 1873,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}
