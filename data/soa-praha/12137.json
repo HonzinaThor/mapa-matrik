@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12137",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12137",
+ "signature": "Poříčí nad Sázavou 05 (sign. E) – N 1700–1742 (fol. 1–173",
+ "parish": "Poříčí nad Sázavou 05 (sign. E) – N 1700–1742 (fol. 1–173",
+ "records": {
+  "N": "1713",
+  "O": "1734"
+ },
+ "points": [
+  {
+   "scan": 80,
+   "type": "N",
+   "year": 1713,
+   "by": "schranka"
+  },
+  {
+   "scan": 227,
+   "type": "O",
+   "year": 1734,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}

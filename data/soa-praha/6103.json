@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "6103",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/6103",
+ "signature": "Jankov 27 (XXI.) – Z 1858–1896 (česky",
+ "parish": "Jankov 27 (XXI.) – Z 1858–1896 (česky",
+ "records": {
+  "Z": "1869"
+ },
+ "points": [
+  {
+   "scan": 72,
+   "type": "Z",
+   "year": 1869,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}

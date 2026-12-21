@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "3865",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/3865",
+ "signature": "Benešov 25 – Z 1838–1852",
+ "parish": "Benešov 25 – Z 1838–1852",
+ "records": {
+  "Z": "1848–1850"
+ },
+ "points": [
+  {
+   "scan": 28,
+   "type": "Z",
+   "year": 1848,
+   "by": "schranka"
+  },
+  {
+   "scan": 30,
+   "type": "Z",
+   "year": 1850,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}

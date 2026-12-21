@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12139",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12139",
+ "signature": "Poříčí nad Sázavou 07 (sign. G) – N 1768–1785 (fol. 1–81)",
+ "parish": "Poříčí nad Sázavou 07 (sign. G) – N 1768–1785 (fol. 1–81)",
+ "records": {
+  "N": "1781",
+  "O": "1773"
+ },
+ "points": [
+  {
+   "scan": 57,
+   "type": "N",
+   "year": 1781,
+   "by": "schranka"
+  },
+  {
+   "scan": 145,
+   "type": "O",
+   "year": 1773,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}

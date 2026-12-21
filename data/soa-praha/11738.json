@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "11738",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/11738",
+ "signature": "Počepice 07 – N/O/Z Krásná Hora 1678–1733 (česky; O 1684–87 = sn. 70",
+ "parish": "Počepice 07 – N/O/Z Krásná Hora 1678–1733 (česky; O 1684–87 = sn.",
+ "records": {
+  "Z": "1715",
+  "O": "1695"
+ },
+ "points": [
+  {
+   "scan": 73,
+   "type": "O",
+   "year": 1695,
+   "by": "schranka"
+  },
+  {
+   "scan": 99,
+   "type": "Z",
+   "year": 1715,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}

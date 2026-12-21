@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "6014",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/6014",
+ "signature": "Chotýšany 06 – Z 1827–1897 (česky",
+ "parish": "Chotýšany 06 – Z 1827–1897 (česky",
+ "records": {
+  "Z": "1837–1891"
+ },
+ "points": [
+  {
+   "scan": 97,
+   "type": "Z",
+   "year": 1837,
+   "by": "schranka"
+  },
+  {
+   "scan": 119,
+   "type": "Z",
+   "year": 1862,
+   "by": "schranka"
+  },
+  {
+   "scan": 134,
+   "type": "Z",
+   "year": 1879,
+   "by": "schranka"
+  },
+  {
+   "scan": 143,
+   "type": "Z",
+   "year": 1891,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}

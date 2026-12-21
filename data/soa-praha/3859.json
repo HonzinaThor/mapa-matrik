@@ -16,12 +16,34 @@
    "year": 1849,
    "months": "V",
    "by": "matriky-index"
+  },
+  {
+   "scan": 337,
+   "type": "Z",
+   "year": 1839,
+   "by": "schranka"
+  },
+  {
+   "scan": 340,
+   "type": "Z",
+   "year": 1843,
+   "by": "schranka"
+  },
+  {
+   "scan": 343,
+   "type": "Z",
+   "year": 1847,
+   "by": "schranka"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-11-24"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
   }
  ]
 }

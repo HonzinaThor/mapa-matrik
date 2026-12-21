@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "7859",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/7859",
+ "signature": "Vrchotovy Janovice 09 (II. B) – Z 1789–1815 po vsích; Radotín fol. 100–102 = sn. 95–97; rejstřík Z v Vrchotovy Janovice",
+ "parish": "Vrchotovy Janovice 09 (II. B) – Z 1789–1815 po vsích; Radotín fol. 100–102 = sn. 95–97; rejstřík Z v Vrchotovy Janovice",
+ "records": {
+  "Z": "1810"
+ },
+ "points": [
+  {
+   "scan": 97,
+   "type": "Z",
+   "year": 1810,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}
