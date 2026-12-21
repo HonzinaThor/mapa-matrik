@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12147",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12147",
+ "signature": "Poříčí nad Sázavou 15",
+ "parish": "Poříčí nad Sázavou",
+ "records": {
+  "O": "1803–1879"
+ },
+ "points": [
+  {
+   "scan": 151,
+   "type": "O",
+   "year": 1812,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}

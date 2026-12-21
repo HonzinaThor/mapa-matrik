@@ -1,0 +1,51 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "3868",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/3868",
+ "signature": "Benešov",
+ "parish": "Benešov",
+ "records": {
+  "O": "1791–1827",
+  "N": "1802–1810"
+ },
+ "points": [
+  {
+   "scan": 80,
+   "type": "N",
+   "year": 1802,
+   "by": "schranka"
+  },
+  {
+   "scan": 160,
+   "type": "N",
+   "year": 1810,
+   "by": "schranka"
+  },
+  {
+   "scan": 303,
+   "type": "O",
+   "year": 1791,
+   "by": "schranka"
+  },
+  {
+   "scan": 310,
+   "type": "O",
+   "year": 1806,
+   "by": "schranka"
+  },
+  {
+   "scan": 337,
+   "type": "O",
+   "year": 1827,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}

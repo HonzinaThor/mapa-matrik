@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "5834",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/5834",
+ "signature": "Chleby 04",
+ "parish": "Chleby",
+ "records": {
+  "N": "1806–1826"
+ },
+ "points": [
+  {
+   "scan": 305,
+   "type": "N",
+   "year": 1821,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}

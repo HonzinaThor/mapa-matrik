@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "5833",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/5833",
+ "signature": "Chleby 03",
+ "parish": "Chleby",
+ "records": {
+  "N": "1785–1805"
+ },
+ "points": [
+  {
+   "scan": 193,
+   "type": "N",
+   "year": 1802,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}

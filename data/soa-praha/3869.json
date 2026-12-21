@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "3869",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/3869",
+ "signature": "Benešov 29",
+ "parish": "Benešov",
+ "records": {
+  "N": "1828–1858"
+ },
+ "points": [
+  {
+   "scan": 52,
+   "type": "N",
+   "year": 1829,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}
