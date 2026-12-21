@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12261",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12261",
+ "signature": "Smečno 09",
+ "parish": "Smečno",
+ "records": {
+  "N": "1784"
+ },
+ "points": [
+  {
+   "scan": 79,
+   "type": "N",
+   "year": 1784,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}

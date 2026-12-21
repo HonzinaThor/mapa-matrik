@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12516",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12516",
+ "signature": "Stochov 01",
+ "parish": "Stochov",
+ "records": {
+  "N": "1788–1820"
+ },
+ "points": [
+  {
+   "scan": 71,
+   "type": "N",
+   "year": 1788,
+   "by": "schranka"
+  },
+  {
+   "scan": 72,
+   "type": "N",
+   "year": 1789,
+   "by": "schranka"
+  },
+  {
+   "scan": 106,
+   "type": "N",
+   "year": 1820,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "zvikovec-02",
+ "url": "https://www.portafontium.eu/register/soap-pn/zvikovec-02",
+ "signature": "Zvíkovec 02",
+ "parish": "Zvíkovec",
+ "records": {
+  "N": "1803–1806"
+ },
+ "points": [
+  {
+   "scan": 247,
+   "type": "N",
+   "year": 1803,
+   "by": "schranka"
+  },
+  {
+   "scan": 247,
+   "type": "N",
+   "year": 1806,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ],
+ "scans": 348
+}

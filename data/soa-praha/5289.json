@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "5289",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/5289",
+ "signature": "Družec 08",
+ "parish": "Družec",
+ "records": {
+  "N": "1812–1816"
+ },
+ "points": [
+  {
+   "scan": 53,
+   "type": "N",
+   "year": 1812,
+   "by": "schranka"
+  },
+  {
+   "scan": 57,
+   "type": "N",
+   "year": 1816,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "5286",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/5286",
+ "signature": "Družec 05",
+ "parish": "Družec",
+ "records": {
+  "N": "1778–1780"
+ },
+ "points": [
+  {
+   "scan": 120,
+   "type": "N",
+   "year": 1778,
+   "by": "schranka"
+  },
+  {
+   "scan": 126,
+   "type": "N",
+   "year": 1780,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}

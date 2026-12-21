@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "8299",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/8299",
+ "signature": "Malíkovice 07",
+ "parish": "Malíkovice",
+ "records": {
+  "O": "1868"
+ },
+ "points": [
+  {
+   "scan": 15,
+   "type": "O",
+   "year": 1868,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}
