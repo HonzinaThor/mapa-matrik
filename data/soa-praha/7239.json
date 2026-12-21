@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "7239",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/7239",
+ "signature": "Krásná Hora nad Vltavou 23 – Z 1851–1874 (po obcích; Krásná Hora str. ~30 = sn. 31",
+ "parish": "Krásná Hora nad Vltavou 23 – Z 1851–1874 (po obcích; Krásná Hora str. ~30 = sn.",
+ "records": {
+  "Z": "1852"
+ },
+ "points": [
+  {
+   "scan": 60,
+   "type": "Z",
+   "year": 1852,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}

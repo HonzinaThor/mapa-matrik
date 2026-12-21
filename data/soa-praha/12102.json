@@ -1,0 +1,56 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12102",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12102",
+ "signature": "Popovice 01 – N 1785–1831 (po vsích; Kondratice sn. 68–70",
+ "parish": "Popovice 01 – N 1785–1831 (po vsích; Kondratice sn. 68–70",
+ "records": {
+  "N": "1786–1823"
+ },
+ "points": [
+  {
+   "scan": 69,
+   "type": "N",
+   "year": 1795,
+   "by": "schranka"
+  },
+  {
+   "scan": 70,
+   "type": "N",
+   "year": 1806,
+   "by": "schranka"
+  },
+  {
+   "scan": 98,
+   "type": "N",
+   "year": 1819,
+   "by": "schranka"
+  },
+  {
+   "scan": 153,
+   "type": "N",
+   "year": 1786,
+   "by": "schranka"
+  },
+  {
+   "scan": 180,
+   "type": "N",
+   "year": 1794,
+   "by": "schranka"
+  },
+  {
+   "scan": 194,
+   "type": "N",
+   "year": 1823,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12105",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12105",
+ "signature": "Popovice 04 – N 1821–1857 (Kamenná Lhota",
+ "parish": "Popovice 04 – N 1821–1857 (Kamenná Lhota",
+ "records": {
+  "N": "1847"
+ },
+ "points": [
+  {
+   "scan": 64,
+   "type": "N",
+   "year": 1847,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "5248",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/5248",
+ "signature": "Domašín 04 – O 1755–1837 (po vsích; Znosim pag. 6–7 = sn. 90 (1808–12)",
+ "parish": "Domašín 04 – O 1755–1837 (po vsích; Znosim pag. 6–7 = sn. 90 (1808–12)",
+ "records": {
+  "O": "1800–1831"
+ },
+ "points": [
+  {
+   "scan": 89,
+   "type": "O",
+   "year": 1800,
+   "by": "schranka"
+  },
+  {
+   "scan": 94,
+   "type": "O",
+   "year": 1831,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}

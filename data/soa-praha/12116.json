@@ -1,0 +1,50 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12116",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12116",
+ "signature": "Popovice 15 – Z 1873–1909 (Tom IV",
+ "parish": "Popovice 15 – Z 1873–1909 (Tom IV",
+ "records": {
+  "Z": "1880–1906"
+ },
+ "points": [
+  {
+   "scan": 46,
+   "type": "Z",
+   "year": 1880,
+   "by": "schranka"
+  },
+  {
+   "scan": 61,
+   "type": "Z",
+   "year": 1882,
+   "by": "schranka"
+  },
+  {
+   "scan": 138,
+   "type": "Z",
+   "year": 1891,
+   "by": "schranka"
+  },
+  {
+   "scan": 214,
+   "type": "Z",
+   "year": 1903,
+   "by": "schranka"
+  },
+  {
+   "scan": 230,
+   "type": "Z",
+   "year": 1906,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}

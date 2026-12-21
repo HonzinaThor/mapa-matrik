@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "5245",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/5245",
+ "signature": "Domašín 01 – N 1755–1819 (po vsích; Znosim 1802–04 = pag. 14–15 = sn. 183",
+ "parish": "Domašín 01 – N 1755–1819 (po vsích; Znosim 1802–04 = pag. 14–15 = sn.",
+ "records": {
+  "N": "1780–1804"
+ },
+ "points": [
+  {
+   "scan": 47,
+   "type": "N",
+   "year": 1780,
+   "by": "schranka"
+  },
+  {
+   "scan": 176,
+   "type": "N",
+   "year": 1784,
+   "by": "schranka"
+  },
+  {
+   "scan": 183,
+   "type": "N",
+   "year": 1803,
+   "by": "schranka"
+  },
+  {
+   "scan": 183,
+   "type": "N",
+   "year": 1804,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}

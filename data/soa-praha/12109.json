@@ -31,12 +31,40 @@
    "year": 1810,
    "months": "I",
    "by": "rudakvapil"
+  },
+  {
+   "scan": 82,
+   "type": "Z",
+   "year": 1790,
+   "by": "schranka"
+  },
+  {
+   "scan": 83,
+   "type": "Z",
+   "year": 1828,
+   "by": "schranka"
+  },
+  {
+   "scan": 91,
+   "type": "Z",
+   "year": 1812,
+   "by": "schranka"
+  },
+  {
+   "scan": 105,
+   "type": "Z",
+   "year": 1822,
+   "by": "schranka"
   }
  ],
  "sources": [
   {
    "by": "rudakvapil",
    "date": "2026-12-20"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
   }
  ]
 }
