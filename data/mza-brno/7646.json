@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "7646",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/7646",
+ "signature": "kniha č. 6711 (id 7646)",
+ "parish": "kniha č. 6711 (id 7646)",
+ "records": {
+  "N": "1850–1883"
+ },
+ "points": [
+  {
+   "scan": 106,
+   "type": "N",
+   "year": 1874,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ],
+ "scans": 386
+}

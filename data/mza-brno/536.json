@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "536",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/536",
+ "signature": "kniha č. 6717 (id 536)",
+ "parish": "kniha č. 6717 (id 536)",
+ "records": {
+  "O": "1869–1919"
+ },
+ "points": [
+  {
+   "scan": 76,
+   "type": "O",
+   "year": 1895,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ],
+ "scans": 375
+}
