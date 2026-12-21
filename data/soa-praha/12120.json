@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12120",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12120",
+ "signature": "Popovice 19 – O 1884–1923 (chronologicky)",
+ "parish": "Popovice 19 – O 1884–1923 (chronologicky)",
+ "records": {
+  "O": "1884–1919"
+ },
+ "points": [
+  {
+   "scan": 2,
+   "type": "O",
+   "year": 1884,
+   "by": "schranka"
+  },
+  {
+   "scan": 177,
+   "type": "O",
+   "year": 1919,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}

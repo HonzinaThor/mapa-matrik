@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "4543",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/4543",
+ "signature": "Bystřice 27 – O 1866–1892 (po vsích",
+ "parish": "Bystřice 27 – O 1866–1892 (po vsích",
+ "records": {
+  "O": "1867"
+ },
+ "points": [
+  {
+   "scan": 154,
+   "type": "O",
+   "year": 1867,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}

@@ -1,0 +1,94 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "3862",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/3862",
+ "signature": "Benešov 22 – N 1790–1831",
+ "parish": "Benešov 22 – N 1790–1831",
+ "records": {
+  "N": "1794–1823",
+  "O": "1799–1814",
+  "Z": "1797–1827"
+ },
+ "points": [
+  {
+   "scan": 72,
+   "type": "N",
+   "year": 1814,
+   "by": "schranka"
+  },
+  {
+   "scan": 85,
+   "type": "N",
+   "year": 1823,
+   "by": "schranka"
+  },
+  {
+   "scan": 98,
+   "type": "N",
+   "year": 1794,
+   "by": "schranka"
+  },
+  {
+   "scan": 111,
+   "type": "N",
+   "year": 1801,
+   "by": "schranka"
+  },
+  {
+   "scan": 218,
+   "type": "O",
+   "year": 1814,
+   "by": "schranka"
+  },
+  {
+   "scan": 225,
+   "type": "O",
+   "year": 1799,
+   "by": "schranka"
+  },
+  {
+   "scan": 225,
+   "type": "O",
+   "year": 1803,
+   "by": "schranka"
+  },
+  {
+   "scan": 303,
+   "type": "Z",
+   "year": 1827,
+   "by": "schranka"
+  },
+  {
+   "scan": 310,
+   "type": "Z",
+   "year": 1797,
+   "by": "schranka"
+  },
+  {
+   "scan": 312,
+   "type": "Z",
+   "year": 1800,
+   "by": "schranka"
+  },
+  {
+   "scan": 315,
+   "type": "Z",
+   "year": 1806,
+   "by": "schranka"
+  },
+  {
+   "scan": 321,
+   "type": "Z",
+   "year": 1814,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}

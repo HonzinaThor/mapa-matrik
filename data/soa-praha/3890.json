@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "3890",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/3890",
+ "signature": "Benešov 46 – N 1874–1888 (Tom XVII",
+ "parish": "Benešov 46 – N 1874–1888 (Tom XVII",
+ "records": {
+  "N": "1885–1886"
+ },
+ "points": [
+  {
+   "scan": 98,
+   "type": "N",
+   "year": 1885,
+   "by": "schranka"
+  },
+  {
+   "scan": 98,
+   "type": "N",
+   "year": 1886,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}

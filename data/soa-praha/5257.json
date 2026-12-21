@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "5257",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/5257",
+ "signature": "Domašín 13 – N 1847–1892 + index (chronologicky; strana ≈ snímek − 2)",
+ "parish": "Domašín 13 – N 1847–1892 + index (chronologicky; strana ≈ snímek − 2)",
+ "records": {
+  "N": "1884"
+ },
+ "points": [
+  {
+   "scan": 106,
+   "type": "N",
+   "year": 1884,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}

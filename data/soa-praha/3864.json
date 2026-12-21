@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "3864",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/3864",
+ "signature": "Benešov 24 – O 1838–1852 (po vsích: Jarkovice sn. 10–12",
+ "parish": "Benešov 24 – O 1838–1852 (po vsích: Jarkovice sn. 10–12",
+ "records": {
+  "O": "1838"
+ },
+ "points": [
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1838,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}

@@ -7,13 +7,25 @@
  "signature": "Okrouhlice 09",
  "parish": "Okrouhlice",
  "records": {
-  "O": "1873"
+  "O": "1852–1876"
  },
  "points": [
+  {
+   "scan": 37,
+   "type": "O",
+   "year": 1852,
+   "by": "schranka"
+  },
   {
    "scan": 114,
    "type": "O",
    "year": 1873,
+   "by": "schranka"
+  },
+  {
+   "scan": 129,
+   "type": "O",
+   "year": 1876,
    "by": "schranka"
   }
  ],

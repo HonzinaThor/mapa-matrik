@@ -1,0 +1,98 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "3899",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/3899",
+ "signature": "Benešov 55 – Z 1874–1927 (vesnice",
+ "parish": "Benešov 55 – Z 1874–1927 (vesnice",
+ "records": {
+  "Z": "1879–1921"
+ },
+ "points": [
+  {
+   "scan": 19,
+   "type": "Z",
+   "year": 1902,
+   "by": "schranka"
+  },
+  {
+   "scan": 72,
+   "type": "Z",
+   "year": 1881,
+   "by": "schranka"
+  },
+  {
+   "scan": 73,
+   "type": "Z",
+   "year": 1883,
+   "by": "schranka"
+  },
+  {
+   "scan": 78,
+   "type": "Z",
+   "year": 1895,
+   "by": "schranka"
+  },
+  {
+   "scan": 133,
+   "type": "Z",
+   "year": 1897,
+   "by": "schranka"
+  },
+  {
+   "scan": 181,
+   "type": "Z",
+   "year": 1879,
+   "by": "schranka"
+  },
+  {
+   "scan": 221,
+   "type": "Z",
+   "year": 1904,
+   "by": "schranka"
+  },
+  {
+   "scan": 233,
+   "type": "Z",
+   "year": 1909,
+   "by": "schranka"
+  },
+  {
+   "scan": 240,
+   "type": "Z",
+   "year": 1912,
+   "by": "schranka"
+  },
+  {
+   "scan": 242,
+   "type": "Z",
+   "year": 1913,
+   "by": "schranka"
+  },
+  {
+   "scan": 260,
+   "type": "Z",
+   "year": 1918,
+   "by": "schranka"
+  },
+  {
+   "scan": 261,
+   "type": "Z",
+   "year": 1919,
+   "by": "schranka"
+  },
+  {
+   "scan": 273,
+   "type": "Z",
+   "year": 1921,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}
