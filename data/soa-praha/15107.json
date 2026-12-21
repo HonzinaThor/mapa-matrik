@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "15107",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/15107",
+ "signature": "Tuřany 18",
+ "parish": "Tuřany",
+ "records": {
+  "O": "1893"
+ },
+ "points": [
+  {
+   "scan": 298,
+   "type": "O",
+   "year": 1893,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}

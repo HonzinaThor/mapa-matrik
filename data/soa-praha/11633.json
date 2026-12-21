@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "11633",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/11633",
+ "signature": "Tuřany 13",
+ "parish": "Tuřany",
+ "records": {
+  "N": "1896"
+ },
+ "points": [
+  {
+   "scan": 163,
+   "type": "N",
+   "year": 1896,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12221",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12221",
+ "signature": "Smečno 47",
+ "parish": "Smečno",
+ "records": {
+  "O": "1860–1861"
+ },
+ "points": [
+  {
+   "scan": 16,
+   "type": "O",
+   "year": 1860,
+   "by": "schranka"
+  },
+  {
+   "scan": 18,
+   "type": "O",
+   "year": 1861,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}

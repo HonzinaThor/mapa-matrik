@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12228",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12228",
+ "signature": "Smečno 40",
+ "parish": "Smečno",
+ "records": {
+  "N": "1866"
+ },
+ "points": [
+  {
+   "scan": 58,
+   "type": "N",
+   "year": 1866,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}

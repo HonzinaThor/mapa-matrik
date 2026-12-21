@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "7764",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/7764",
+ "signature": "Střížov kn. 6964",
+ "parish": "Střížov kn.",
+ "records": {
+  "O": "1886–1893"
+ },
+ "points": [
+  {
+   "scan": 82,
+   "type": "O",
+   "year": 1886,
+   "by": "schranka"
+  },
+  {
+   "scan": 83,
+   "type": "O",
+   "year": 1893,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}

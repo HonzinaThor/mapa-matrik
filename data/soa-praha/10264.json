@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "10264",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/10264",
+ "signature": "Nové Strašecí 05",
+ "parish": "Nové Strašecí",
+ "records": {
+  "O": "1775–1782"
+ },
+ "points": [
+  {
+   "scan": 51,
+   "type": "O",
+   "year": 1775,
+   "by": "schranka"
+  },
+  {
+   "scan": 61,
+   "type": "O",
+   "year": 1782,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "13775",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/13775",
+ "signature": "Slaný-čs 01",
+ "parish": "Slaný-čs",
+ "records": {
+  "O": "1923"
+ },
+ "points": [
+  {
+   "scan": 15,
+   "type": "O",
+   "year": 1923,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}

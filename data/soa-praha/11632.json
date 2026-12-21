@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "11632",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/11632",
+ "signature": "Tuřany 12",
+ "parish": "Tuřany",
+ "records": {
+  "N": "1874"
+ },
+ "points": [
+  {
+   "scan": 32,
+   "type": "N",
+   "year": 1874,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}
