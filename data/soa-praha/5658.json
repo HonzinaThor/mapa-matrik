@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "5658",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/5658",
+ "signature": "Hostouň 12",
+ "parish": "Hostouň",
+ "records": {
+  "O": "1843"
+ },
+ "points": [
+  {
+   "scan": 88,
+   "type": "O",
+   "year": 1843,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}

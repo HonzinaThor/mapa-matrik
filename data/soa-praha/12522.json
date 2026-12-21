@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12522",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12522",
+ "signature": "Stochov 06",
+ "parish": "Stochov",
+ "records": {
+  "Z": "1843"
+ },
+ "points": [
+  {
+   "scan": 101,
+   "type": "Z",
+   "year": 1843,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}
