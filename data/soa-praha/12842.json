@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12842",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12842",
+ "signature": "Šlapánov 21 – O 1865–1902 (po vsích; Zvěstov 1866 = sn. 5",
+ "parish": "Šlapánov 21 – O 1865–1902 (po vsích; Zvěstov 1866 = sn.",
+ "records": {
+  "O": "1870"
+ },
+ "points": [
+  {
+   "scan": 9,
+   "type": "O",
+   "year": 1870,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}

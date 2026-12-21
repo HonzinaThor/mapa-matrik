@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "4349",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/4349",
+ "signature": "Březno 05 – N 1788–1796 (po vsích; Domousnice pag. 259–278 = sn. 100–109",
+ "parish": "Březno 05 – N 1788–1796 (po vsích; Domousnice pag. 259–278 = sn. 100–109",
+ "records": {
+  "N": "1791"
+ },
+ "points": [
+  {
+   "scan": 103,
+   "type": "N",
+   "year": 1791,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}

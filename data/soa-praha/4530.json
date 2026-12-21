@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "4530",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/4530",
+ "signature": "Bystřice 14 – O 1843–1852 (po vsích; Opřetice str. 43–47: 1843–45 = sn. 44",
+ "parish": "Bystřice 14 – O 1843–1852 (po vsích; Opřetice str. 43–47: 1843–45 = sn.",
+ "records": {
+  "O": "1845"
+ },
+ "points": [
+  {
+   "scan": 44,
+   "type": "O",
+   "year": 1845,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}

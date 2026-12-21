@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "7186",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/7186",
+ "signature": "Kozmice 01 – N O Z 1750–1785/86 (chronologicky; fol. 46–47 = sn. 50",
+ "parish": "Kozmice 01 – N O Z 1750–1785/86 (chronologicky; fol. 46–47 = sn.",
+ "records": {
+  "N": "1775–1776",
+  "O": "1773"
+ },
+ "points": [
+  {
+   "scan": 49,
+   "type": "N",
+   "year": 1775,
+   "by": "schranka"
+  },
+  {
+   "scan": 51,
+   "type": "N",
+   "year": 1776,
+   "by": "schranka"
+  },
+  {
+   "scan": 103,
+   "type": "O",
+   "year": 1773,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}

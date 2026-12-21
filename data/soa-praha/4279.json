@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "4279",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/4279",
+ "signature": "Březno 02 – N 1731–1779 (chronologicky",
+ "parish": "Březno 02 – N 1731–1779 (chronologicky",
+ "records": {
+  "N": "1747–1761"
+ },
+ "points": [
+  {
+   "scan": 136,
+   "type": "N",
+   "year": 1747,
+   "by": "schranka"
+  },
+  {
+   "scan": 154,
+   "type": "N",
+   "year": 1751,
+   "by": "schranka"
+  },
+  {
+   "scan": 230,
+   "type": "N",
+   "year": 1761,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}

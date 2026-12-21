@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "4361",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/4361",
+ "signature": "Březno 17 – O 1789–1842 (po vsích; 1789–96 každá ves vlastní oddíl: Březno pag. 1–6 = sn. 4–6",
+ "parish": "Březno 17 – O 1789–1842 (po vsích; 1789–96 každá ves vlastní oddíl: Březno pag. 1–6 = sn. 4–6",
+ "records": {
+  "O": "1789"
+ },
+ "points": [
+  {
+   "scan": 70,
+   "type": "O",
+   "year": 1789,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}

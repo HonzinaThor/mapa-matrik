@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "13413",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/13413",
+ "signature": "Veliš 14 – O 1883–1928 (chronologicky; 2/1893 = sn. 30",
+ "parish": "Veliš 14 – O 1883–1928 (chronologicky; 2/1893 = sn.",
+ "records": {
+  "O": "1900"
+ },
+ "points": [
+  {
+   "scan": 57,
+   "type": "O",
+   "year": 1900,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}

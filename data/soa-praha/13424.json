@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "13424",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/13424",
+ "signature": "Veliš 02 – N 1807–1845 (po vsích; Veliš pag. 1–67 ≈ sn. 1–70",
+ "parish": "Veliš 02 – N 1807–1845 (po vsích; Veliš pag. 1–67 ≈ sn. 1–70",
+ "records": {
+  "N": "1811–1843"
+ },
+ "points": [
+  {
+   "scan": 158,
+   "type": "N",
+   "year": 1814,
+   "by": "schranka"
+  },
+  {
+   "scan": 197,
+   "type": "N",
+   "year": 1811,
+   "by": "schranka"
+  },
+  {
+   "scan": 207,
+   "type": "N",
+   "year": 1843,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}
