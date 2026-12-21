@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12248",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12248",
+ "signature": "Smečno (id 12248)",
+ "parish": "Smečno (id 12248)",
+ "records": {
+  "N": "1814–1824"
+ },
+ "points": [
+  {
+   "scan": 29,
+   "type": "N",
+   "year": 1814,
+   "by": "schranka"
+  },
+  {
+   "scan": 39,
+   "type": "N",
+   "year": 1824,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}

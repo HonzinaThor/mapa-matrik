@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "10615",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/10615",
+ "signature": "Okrouhlice 15",
+ "parish": "Okrouhlice",
+ "records": {
+  "O": "1894"
+ },
+ "points": [
+  {
+   "scan": 54,
+   "type": "O",
+   "year": 1894,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}

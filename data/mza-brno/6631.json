@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6631",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6631",
+ "signature": "Přibyslavice kn. 10785",
+ "parish": "Přibyslavice kn.",
+ "records": {
+  "N": "1808"
+ },
+ "points": [
+  {
+   "scan": 126,
+   "type": "N",
+   "year": 1808,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}

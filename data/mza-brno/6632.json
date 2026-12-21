@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6632",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6632",
+ "signature": "Přibyslavice kn. 10786",
+ "parish": "Přibyslavice kn.",
+ "records": {
+  "N": "1837"
+ },
+ "points": [
+  {
+   "scan": 105,
+   "type": "N",
+   "year": 1837,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}

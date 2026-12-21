@@ -11,6 +11,18 @@
  },
  "points": [
   {
+   "scan": 106,
+   "type": "N",
+   "year": 1803,
+   "by": "schranka"
+  },
+  {
+   "scan": 134,
+   "type": "N",
+   "year": 1804,
+   "by": "schranka"
+  },
+  {
    "scan": 176,
    "type": "N",
    "year": 1796
@@ -25,6 +37,10 @@
   {
    "by": "michal-source",
    "date": "2026-12-02"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
   }
  ]
 }

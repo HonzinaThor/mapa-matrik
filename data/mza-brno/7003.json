@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "7003",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/7003",
+ "signature": "Třebíč-zámek (Podklášteří) kn. 11040",
+ "parish": "Třebíč-zámek (Podklášteří) kn.",
+ "records": {
+  "O": "1830–1851"
+ },
+ "points": [
+  {
+   "scan": 33,
+   "type": "O",
+   "year": 1851,
+   "by": "schranka"
+  },
+  {
+   "scan": 55,
+   "type": "O",
+   "year": 1830,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}
