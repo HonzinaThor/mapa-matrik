@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "9703",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/9703",
+ "signature": "Soběhrdy-ev 05 („II.“)",
+ "parish": "Soběhrdy-ev 05 („II.“)",
+ "records": {
+  "O": "1784"
+ },
+ "points": [
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1784,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}

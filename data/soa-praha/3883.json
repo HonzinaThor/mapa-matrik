@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "3883",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/3883",
+ "signature": "Benešov 39",
+ "parish": "Benešov",
+ "records": {
+  "N": "1869"
+ },
+ "points": [
+  {
+   "scan": 174,
+   "type": "N",
+   "year": 1869,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}
