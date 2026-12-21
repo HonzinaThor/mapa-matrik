@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12995",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12995",
+ "signature": "Týnec nad Sázavou 15",
+ "parish": "Týnec nad Sázavou",
+ "records": {
+  "N": "1871–1889"
+ },
+ "points": [
+  {
+   "scan": 3,
+   "type": "N",
+   "year": 1871,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}

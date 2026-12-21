@@ -7,9 +7,21 @@
  "signature": "Křečovice 05",
  "parish": "Křečovice",
  "records": {
-  "O": "1796"
+  "O": "1784–1826"
  },
  "points": [
+  {
+   "scan": 4,
+   "type": "O",
+   "year": 1802,
+   "by": "schranka"
+  },
+  {
+   "scan": 4,
+   "type": "O",
+   "year": 1793,
+   "by": "schranka"
+  },
   {
    "scan": 19,
    "type": "O",
@@ -21,6 +33,10 @@
   {
    "by": "schranka",
    "date": "2026-12-18"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
   }
  ]
 }

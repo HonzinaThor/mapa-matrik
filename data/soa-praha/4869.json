@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "4869",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/4869",
+ "signature": "Činěves 09",
+ "parish": "Činěves",
+ "records": {
+  "N": "1842–1858"
+ },
+ "points": [
+  {
+   "scan": 44,
+   "type": "N",
+   "year": 1853,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ],
+ "scans": 62
+}

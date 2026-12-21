@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "13388",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/13388",
+ "signature": "Václavice 01",
+ "parish": "Václavice",
+ "records": {
+  "N": "1842–1863"
+ },
+ "points": [
+  {
+   "scan": 181,
+   "type": "N",
+   "year": 1860,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}

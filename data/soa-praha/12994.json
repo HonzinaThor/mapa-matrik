@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12994",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12994",
+ "signature": "Týnec nad Sázavou 16",
+ "parish": "Týnec nad Sázavou",
+ "records": {
+  "O": "1862–1894"
+ },
+ "points": [
+  {
+   "scan": 211,
+   "type": "O",
+   "year": 1890,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}
