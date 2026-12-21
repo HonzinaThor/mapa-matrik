@@ -124,6 +124,12 @@
    "by": "kosarlukascz"
   },
   {
+   "scan": 45,
+   "type": "O",
+   "year": 1806,
+   "by": "schranka"
+  },
+  {
    "scan": 46,
    "type": "O",
    "place": "Chříč",
@@ -315,6 +321,10 @@
   {
    "by": "agentperi1492-cell",
    "date": "2026-12-17"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
   }
  ]
 }

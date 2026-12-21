@@ -99,6 +99,12 @@
    "by": "kosarlukascz"
   },
   {
+   "scan": 40,
+   "type": "N",
+   "year": 1786,
+   "by": "schranka"
+  },
+  {
    "scan": 51,
    "type": "N",
    "place": "Chříč",
@@ -124,6 +130,12 @@
    "months": "VII",
    "page": "53",
    "by": "kosarlukascz"
+  },
+  {
+   "scan": 82,
+   "type": "N",
+   "year": 1813,
+   "by": "schranka"
   },
   {
    "scan": 114,
@@ -176,6 +188,10 @@
   {
    "by": "kosarlukascz",
    "date": "2026-11-28"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
   }
  ]
 }

@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12334",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12334",
+ "signature": "Srbeč 11",
+ "parish": "Srbeč",
+ "records": {
+  "O": "1877",
+  "N": "1857"
+ },
+ "points": [
+  {
+   "scan": 27,
+   "type": "O",
+   "year": 1877,
+   "by": "schranka"
+  },
+  {
+   "scan": 43,
+   "type": "N",
+   "year": 1857,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}

@@ -418,6 +418,12 @@
    "by": "kosarlukascz"
   },
   {
+   "scan": 125,
+   "type": "O",
+   "year": 1774,
+   "by": "schranka"
+  },
+  {
    "scan": 130,
    "type": "O",
    "year": 1777,
@@ -818,6 +824,10 @@
   {
    "by": "agentperi1492-cell",
    "date": "2026-12-17"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
   }
  ]
 }

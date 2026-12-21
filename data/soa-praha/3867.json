@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "3867",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/3867",
+ "signature": "Benešov 27",
+ "parish": "Benešov",
+ "records": {
+  "N": "1777"
+ },
+ "points": [
+  {
+   "scan": 141,
+   "type": "N",
+   "year": 1777,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}

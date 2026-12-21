@@ -245,6 +245,12 @@
    "by": "ondrnovy"
   },
   {
+   "scan": 139,
+   "type": "O",
+   "year": 1878,
+   "by": "schranka"
+  },
+  {
    "scan": 143,
    "type": "O",
    "year": 1878,
@@ -411,6 +417,10 @@
   {
    "by": "matriky-index",
    "date": "2026-11-15"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
   }
  ]
 }

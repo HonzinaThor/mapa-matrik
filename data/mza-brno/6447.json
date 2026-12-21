@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6447",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6447",
+ "signature": "Kněžice kn. 10516",
+ "parish": "Kněžice kn.",
+ "records": {
+  "N": "1822"
+ },
+ "points": [
+  {
+   "scan": 16,
+   "type": "N",
+   "year": 1822,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}

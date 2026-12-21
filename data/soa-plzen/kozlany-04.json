@@ -222,6 +222,12 @@
    "by": "ondrnovy"
   },
   {
+   "scan": 126,
+   "type": "N",
+   "year": 1748,
+   "by": "schranka"
+  },
+  {
    "scan": 127,
    "type": "N",
    "year": 1748,
@@ -754,6 +760,10 @@
   {
    "by": "ondrnovy",
    "date": "2026-12-16"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
   }
  ]
 }

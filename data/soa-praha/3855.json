@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "3855",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/3855",
+ "signature": "Benešov 15",
+ "parish": "Benešov",
+ "records": {
+  "O": "1746"
+ },
+ "points": [
+  {
+   "scan": 277,
+   "type": "O",
+   "year": 1746,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-21"
+  }
+ ]
+}
