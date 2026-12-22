@@ -16,12 +16,22 @@
    "year": 1827,
    "months": "XI",
    "by": "matriky-index"
+  },
+  {
+   "scan": 77,
+   "type": "N",
+   "year": 1830,
+   "by": "schranka"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-12-11"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
   }
  ]
 }

@@ -12,6 +12,12 @@
  "scans": 144,
  "points": [
   {
+   "scan": 52,
+   "type": "O",
+   "year": 1820,
+   "by": "schranka"
+  },
+  {
    "scan": 112,
    "type": "O",
    "year": 1799,
@@ -30,6 +36,10 @@
   {
    "by": "rudakvapil",
    "date": "2026-12-20"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
   }
  ]
 }
