@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "8856",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/8856",
+ "signature": "7824",
+ "parish": "Koryčany",
+ "records": {
+  "N": "1760–1829"
+ },
+ "points": [
+  {
+   "scan": 297,
+   "type": "N",
+   "year": 1825,
+   "months": "III",
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
+  }
+ ],
+ "scans": 376
+}

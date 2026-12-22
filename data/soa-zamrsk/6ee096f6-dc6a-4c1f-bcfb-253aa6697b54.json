@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "6ee096f6-dc6a-4c1f-bcfb-253aa6697b54",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/6ee096f6-dc6a-4c1f-bcfb-253aa6697b54",
+ "signature": "20-8035",
+ "parish": "Červený Kostelec",
+ "records": {
+  "O": "1878–1928"
+ },
+ "points": [
+  {
+   "scan": 61,
+   "type": "O",
+   "year": 1895,
+   "months": "V",
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
+  }
+ ],
+ "scans": 162,
+ "places": [
+  "Horní Radechová"
+ ],
+ "place_codes": {
+  "Horní Radechová": 43877
+ }
+}

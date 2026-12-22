@@ -1,0 +1,83 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "4f7b2300-c5a9-45be-8f04-503a115f70e2",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/4f7b2300-c5a9-45be-8f04-503a115f70e2",
+ "signature": "20-4086",
+ "parish": "Červený Kostelec",
+ "records": {
+  "N": "1843–1876"
+ },
+ "points": [
+  {
+   "scan": 21,
+   "type": "N",
+   "year": 1857,
+   "months": "IX",
+   "by": "schranka"
+  },
+  {
+   "scan": 22,
+   "type": "N",
+   "year": 1859,
+   "months": "I",
+   "by": "schranka"
+  },
+  {
+   "scan": 26,
+   "type": "N",
+   "year": 1861,
+   "months": "VI",
+   "by": "schranka"
+  },
+  {
+   "scan": 29,
+   "type": "N",
+   "year": 1863,
+   "months": "XII",
+   "by": "schranka"
+  },
+  {
+   "scan": 42,
+   "type": "N",
+   "year": 1870,
+   "months": "VI",
+   "by": "schranka"
+  },
+  {
+   "scan": 48,
+   "type": "N",
+   "year": 1872,
+   "months": "VII",
+   "by": "schranka"
+  },
+  {
+   "scan": 53,
+   "type": "N",
+   "year": 1874,
+   "months": "VI",
+   "by": "schranka"
+  },
+  {
+   "scan": 61,
+   "type": "N",
+   "year": 1876,
+   "months": "XI",
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
+  }
+ ],
+ "scans": 62,
+ "places": [
+  "Zábrodí"
+ ],
+ "place_codes": {
+  "Zábrodí": 189367
+ }
+}

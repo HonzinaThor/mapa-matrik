@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "10878",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/10878",
+ "signature": "12418",
+ "parish": "Brankovice",
+ "records": {
+  "O": "1844–1938"
+ },
+ "points": [
+  {
+   "scan": 2,
+   "type": "O",
+   "year": 1844,
+   "months": "VI",
+   "by": "schranka"
+  },
+  {
+   "scan": 55,
+   "type": "O",
+   "year": 1873,
+   "months": "VII",
+   "by": "schranka"
+  },
+  {
+   "scan": 191,
+   "type": "O",
+   "year": 1938,
+   "months": "IV",
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
+  }
+ ],
+ "scans": 219,
+ "places": [
+  "Brankovice"
+ ],
+ "place_codes": {
+  "Brankovice": 9393
+ }
+}

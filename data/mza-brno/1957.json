@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "1957",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/1957",
+ "signature": "13133",
+ "parish": "Slavkov u Brna",
+ "records": {
+  "N": "1849–1890"
+ },
+ "points": [
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1854,
+   "months": "VIII",
+   "by": "schranka"
+  },
+  {
+   "scan": 49,
+   "type": "N",
+   "year": 1863,
+   "months": "V",
+   "by": "schranka"
+  },
+  {
+   "scan": 143,
+   "type": "N",
+   "year": 1882,
+   "months": "VI",
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
+  }
+ ],
+ "scans": 187,
+ "places": [
+  "Němčany"
+ ],
+ "place_codes": {
+  "Němčany": 102903
+ }
+}

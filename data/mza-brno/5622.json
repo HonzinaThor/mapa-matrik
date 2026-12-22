@@ -1,0 +1,211 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "5622",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/5622",
+ "signature": "15610",
+ "parish": "Horní Bobrová",
+ "records": {
+  "N": "1776–1852",
+  "O": "1775–1803",
+  "Z": "1805–1852"
+ },
+ "points": [
+  {
+   "scan": 3,
+   "type": "N",
+   "year": 1776,
+   "months": "V",
+   "by": "schranka"
+  },
+  {
+   "scan": 3,
+   "type": "N",
+   "year": 1777,
+   "months": "XI",
+   "by": "schranka"
+  },
+  {
+   "scan": 4,
+   "type": "N",
+   "year": 1779,
+   "months": "V",
+   "by": "schranka"
+  },
+  {
+   "scan": 6,
+   "type": "N",
+   "year": 1784,
+   "months": "III",
+   "by": "schranka"
+  },
+  {
+   "scan": 18,
+   "type": "N",
+   "year": 1803,
+   "months": "III",
+   "by": "schranka"
+  },
+  {
+   "scan": 19,
+   "type": "N",
+   "year": 1804,
+   "months": "X",
+   "by": "schranka"
+  },
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1806,
+   "months": "IX",
+   "by": "schranka"
+  },
+  {
+   "scan": 22,
+   "type": "N",
+   "year": 1809,
+   "months": "III",
+   "by": "schranka"
+  },
+  {
+   "scan": 24,
+   "type": "N",
+   "year": 1811,
+   "months": "XI",
+   "by": "schranka"
+  },
+  {
+   "scan": 27,
+   "type": "N",
+   "year": 1815,
+   "months": "III",
+   "by": "schranka"
+  },
+  {
+   "scan": 28,
+   "type": "N",
+   "year": 1817,
+   "months": "VI",
+   "by": "schranka"
+  },
+  {
+   "scan": 31,
+   "type": "N",
+   "year": 1821,
+   "months": "III",
+   "by": "schranka"
+  },
+  {
+   "scan": 33,
+   "type": "N",
+   "year": 1823,
+   "months": "III",
+   "by": "schranka"
+  },
+  {
+   "scan": 54,
+   "type": "O",
+   "year": 1775,
+   "months": "VII",
+   "by": "schranka"
+  },
+  {
+   "scan": 59,
+   "type": "O",
+   "year": 1803,
+   "months": "II",
+   "by": "schranka"
+  },
+  {
+   "scan": 95,
+   "type": "Z",
+   "year": 1805,
+   "months": "X",
+   "by": "schranka"
+  },
+  {
+   "scan": 98,
+   "type": "Z",
+   "year": 1810,
+   "months": "III",
+   "by": "schranka"
+  },
+  {
+   "scan": 99,
+   "type": "Z",
+   "year": 1812,
+   "months": "XI",
+   "by": "schranka"
+  },
+  {
+   "scan": 102,
+   "type": "Z",
+   "year": 1820,
+   "months": "I",
+   "by": "schranka"
+  },
+  {
+   "scan": 104,
+   "type": "Z",
+   "year": 1822,
+   "months": "V",
+   "by": "schranka"
+  },
+  {
+   "scan": 104,
+   "type": "Z",
+   "year": 1823,
+   "months": "III",
+   "by": "schranka"
+  },
+  {
+   "scan": 113,
+   "type": "Z",
+   "year": 1840,
+   "months": "X",
+   "by": "schranka"
+  },
+  {
+   "scan": 115,
+   "type": "Z",
+   "year": 1844,
+   "months": "V",
+   "by": "schranka"
+  },
+  {
+   "scan": 118,
+   "type": "Z",
+   "year": 1852,
+   "months": "IV",
+   "by": "schranka"
+  },
+  {
+   "scan": 122,
+   "type": "N",
+   "year": 1842,
+   "months": "X",
+   "by": "schranka"
+  },
+  {
+   "scan": 131,
+   "type": "N",
+   "year": 1852,
+   "months": "V",
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
+  }
+ ],
+ "scans": 133,
+ "places": [
+  "Dlouhé"
+ ],
+ "place_codes": {
+  "Dlouhé": 26611
+ }
+}

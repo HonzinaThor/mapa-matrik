@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "10185",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/10185",
+ "signature": "12423",
+ "parish": "Brankovice",
+ "records": {
+  "Z": "1842–1935"
+ },
+ "points": [
+  {
+   "scan": 39,
+   "type": "Z",
+   "year": 1869,
+   "months": "X",
+   "by": "schranka"
+  },
+  {
+   "scan": 94,
+   "type": "Z",
+   "year": 1897,
+   "months": "III",
+   "by": "schranka"
+  },
+  {
+   "scan": 138,
+   "type": "Z",
+   "year": 1913,
+   "months": "IX",
+   "by": "schranka"
+  },
+  {
+   "scan": 176,
+   "type": "Z",
+   "year": 1932,
+   "months": "IX",
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
+  }
+ ],
+ "scans": 184,
+ "places": [
+  "Brankovice"
+ ],
+ "place_codes": {
+  "Brankovice": 9393
+ }
+}

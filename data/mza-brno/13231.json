@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "13231",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/13231",
+ "signature": "13147",
+ "parish": "Slavkov u Brna",
+ "records": {
+  "O": "1861–1949"
+ },
+ "points": [
+  {
+   "scan": 34,
+   "type": "O",
+   "year": 1883,
+   "months": "IV",
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
+  }
+ ],
+ "scans": 176,
+ "places": [
+  "Němčany"
+ ],
+ "place_codes": {
+  "Němčany": 102903
+ }
+}
