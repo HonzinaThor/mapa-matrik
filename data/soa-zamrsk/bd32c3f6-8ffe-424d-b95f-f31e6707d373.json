@@ -27,11 +27,47 @@
    "by": "pe-pan"
   },
   {
+   "scan": 19,
+   "type": "O",
+   "year": 1818,
+   "by": "schranka"
+  },
+  {
+   "scan": 20,
+   "type": "O",
+   "year": 1820,
+   "by": "schranka"
+  },
+  {
    "scan": 27,
    "type": "O",
    "year": 1831,
    "months": "I",
    "by": "pe-pan"
+  },
+  {
+   "scan": 80,
+   "type": "N",
+   "year": 1818,
+   "by": "schranka"
+  },
+  {
+   "scan": 87,
+   "type": "N",
+   "year": 1821,
+   "by": "schranka"
+  },
+  {
+   "scan": 91,
+   "type": "N",
+   "year": 1824,
+   "by": "schranka"
+  },
+  {
+   "scan": 99,
+   "type": "N",
+   "year": 1827,
+   "by": "schranka"
   },
   {
    "scan": 109,
@@ -52,6 +88,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-11"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
   }
  ]
 }

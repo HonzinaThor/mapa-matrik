@@ -12,6 +12,12 @@
  "scans": 50,
  "points": [
   {
+   "scan": 8,
+   "type": "N",
+   "year": 1788,
+   "by": "schranka"
+  },
+  {
    "scan": 11,
    "type": "N",
    "year": 1791,
@@ -24,12 +30,22 @@
    "year": 1796,
    "months": "III",
    "by": "rudakvapil"
+  },
+  {
+   "scan": 22,
+   "type": "N",
+   "year": 1797,
+   "by": "schranka"
   }
  ],
  "sources": [
   {
    "by": "rudakvapil",
    "date": "2026-12-20"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
   }
  ]
 }
