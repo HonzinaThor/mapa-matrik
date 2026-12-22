@@ -1,0 +1,57 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "13223",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/13223",
+ "signature": "Pšovka 09",
+ "parish": "Pšovka",
+ "records": {
+  "N": "1820–1840"
+ },
+ "points": [
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1820,
+   "by": "schranka"
+  },
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1822,
+   "by": "schranka"
+  },
+  {
+   "scan": 36,
+   "type": "N",
+   "year": 1824,
+   "by": "schranka"
+  },
+  {
+   "scan": 45,
+   "type": "N",
+   "year": 1826,
+   "by": "schranka"
+  },
+  {
+   "scan": 59,
+   "type": "N",
+   "year": 1828,
+   "by": "schranka"
+  },
+  {
+   "scan": 100,
+   "type": "N",
+   "year": 1833,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
+  }
+ ],
+ "scans": 166
+}

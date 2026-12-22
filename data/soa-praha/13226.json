@@ -1,0 +1,51 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "13226",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/13226",
+ "signature": "Pšovka 06",
+ "parish": "Pšovka",
+ "records": {
+  "N": "1616–1792"
+ },
+ "points": [
+  {
+   "scan": 198,
+   "type": "N",
+   "year": 1786,
+   "by": "schranka"
+  },
+  {
+   "scan": 204,
+   "type": "N",
+   "year": 1789,
+   "by": "schranka"
+  },
+  {
+   "scan": 209,
+   "type": "N",
+   "year": 1791,
+   "by": "schranka"
+  },
+  {
+   "scan": 212,
+   "type": "N",
+   "year": 1792,
+   "by": "schranka"
+  },
+  {
+   "scan": 215,
+   "type": "N",
+   "year": 1792,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
+  }
+ ],
+ "scans": 219
+}

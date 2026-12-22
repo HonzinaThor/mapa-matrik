@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "8434",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/8434",
+ "signature": "Mělník 14",
+ "parish": "Mělník",
+ "records": {
+  "N": "1825–1833"
+ },
+ "points": [
+  {
+   "scan": 90,
+   "type": "N",
+   "year": 1829,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
+  }
+ ],
+ "scans": 239
+}

@@ -1,0 +1,117 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "6563",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/6563",
+ "signature": "Kmetiněves 26",
+ "parish": "Kmetiněves",
+ "records": {
+  "N": "1853–1876"
+ },
+ "points": [
+  {
+   "scan": 3,
+   "type": "N",
+   "year": 1853,
+   "by": "schranka"
+  },
+  {
+   "scan": 9,
+   "type": "N",
+   "year": 1854,
+   "by": "schranka"
+  },
+  {
+   "scan": 13,
+   "type": "N",
+   "year": 1856,
+   "by": "schranka"
+  },
+  {
+   "scan": 18,
+   "type": "N",
+   "year": 1857,
+   "by": "schranka"
+  },
+  {
+   "scan": 23,
+   "type": "N",
+   "year": 1858,
+   "by": "schranka"
+  },
+  {
+   "scan": 28,
+   "type": "N",
+   "year": 1859,
+   "by": "schranka"
+  },
+  {
+   "scan": 33,
+   "type": "N",
+   "year": 1861,
+   "by": "schranka"
+  },
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1863,
+   "by": "schranka"
+  },
+  {
+   "scan": 45,
+   "type": "N",
+   "year": 1864,
+   "by": "schranka"
+  },
+  {
+   "scan": 50,
+   "type": "N",
+   "year": 1865,
+   "by": "schranka"
+  },
+  {
+   "scan": 56,
+   "type": "N",
+   "year": 1866,
+   "by": "schranka"
+  },
+  {
+   "scan": 59,
+   "type": "N",
+   "year": 1868,
+   "by": "schranka"
+  },
+  {
+   "scan": 63,
+   "type": "N",
+   "year": 1868,
+   "by": "schranka"
+  },
+  {
+   "scan": 68,
+   "type": "N",
+   "year": 1870,
+   "by": "schranka"
+  },
+  {
+   "scan": 74,
+   "type": "N",
+   "year": 1871,
+   "by": "schranka"
+  },
+  {
+   "scan": 82,
+   "type": "N",
+   "year": 1872,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
+  }
+ ],
+ "scans": 120
+}

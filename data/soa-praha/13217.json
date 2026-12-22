@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "13217",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/13217",
+ "signature": "Pšovka 15",
+ "parish": "Pšovka",
+ "records": {
+  "O": "1793–1841"
+ },
+ "points": [
+  {
+   "scan": 136,
+   "type": "O",
+   "year": 1820,
+   "by": "schranka"
+  },
+  {
+   "scan": 162,
+   "type": "O",
+   "year": 1833,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
+  }
+ ],
+ "scans": 195
+}
