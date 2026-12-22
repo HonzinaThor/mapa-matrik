@@ -1,0 +1,43 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6836",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6836",
+ "signature": "Obyčtov, kn. 15972, N 1820–1846",
+ "parish": "Obyčtov",
+ "records": {
+  "N": "1820–1846"
+ },
+ "points": [
+  {
+   "scan": 50,
+   "type": "N",
+   "year": 1823,
+   "year_to": 1824,
+   "page": "102–103",
+   "place": "Ostrov nad Oslavou",
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
+  }
+ ],
+ "places": [
+  "Obyčtov",
+  "Hodíškov",
+  "Ostrov nad Oslavou",
+  "Sazomín",
+  "Suky"
+ ],
+ "place_codes": {
+  "Obyčtov": 108847,
+  "Hodíškov": 40282,
+  "Ostrov nad Oslavou": 116009,
+  "Sazomín": 177156,
+  "Suky": 116017
+ }
+}

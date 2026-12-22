@@ -41,6 +41,13 @@
    "year": 1877,
    "months": "X",
    "by": "kosarlukascz"
+  },
+  {
+   "scan": 152,
+   "type": "N",
+   "year": 1877,
+   "place": "Budeč",
+   "by": "schranka"
   }
  ],
  "sources": [
@@ -51,6 +58,10 @@
   {
    "by": "matriky-index",
    "date": "2026-11-29"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
   }
  ]
 }

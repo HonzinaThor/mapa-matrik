@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6827",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6827",
+ "signature": "Nové Veselí, kn. 15961, Z 1747–1784",
+ "parish": "Nové Veselí",
+ "records": {
+  "Z": "1747–1784"
+ },
+ "points": [
+  {
+   "scan": 87,
+   "type": "Z",
+   "year": 1779,
+   "months": "II–VI",
+   "page": "172–173",
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
+  }
+ ],
+ "places": [
+  "Nové Veselí"
+ ],
+ "place_codes": {
+  "Nové Veselí": 106836
+ }
+}

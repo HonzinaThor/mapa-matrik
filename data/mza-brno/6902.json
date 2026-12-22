@@ -1,0 +1,50 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6902",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6902",
+ "signature": "Ostrov nad Oslavou, kn. 16064, O 1836–1873",
+ "parish": "Ostrov nad Oslavou",
+ "records": {
+  "O": "1836–1873"
+ },
+ "points": [
+  {
+   "scan": 12,
+   "type": "O",
+   "year": 1848,
+   "year_to": 1851,
+   "months": "X–II",
+   "page": "22–23",
+   "by": "schranka"
+  },
+  {
+   "scan": 13,
+   "type": "O",
+   "year": 1851,
+   "year_to": 1852,
+   "page": "24–25",
+   "by": "schranka"
+  },
+  {
+   "scan": 29,
+   "type": "O",
+   "year": 1870,
+   "note": "pravá strana",
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
+  }
+ ],
+ "places": [
+  "Ostrov nad Oslavou"
+ ],
+ "place_codes": {
+  "Ostrov nad Oslavou": 116009
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6828",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6828",
+ "signature": "Nové Veselí, kn. 15962, Z 1784–1848",
+ "parish": "Nové Veselí",
+ "records": {
+  "Z": "1784–1848"
+ },
+ "points": [
+  {
+   "scan": 113,
+   "type": "Z",
+   "year": 1821,
+   "year_to": 1823,
+   "place": "Březí",
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
+  }
+ ],
+ "places": [
+  "Nové Veselí",
+  "Březí",
+  "Budeč",
+  "Kotlasy",
+  "Vatín",
+  "Újezd",
+  "Matějov"
+ ],
+ "place_codes": {
+  "Nové Veselí": 106836,
+  "Březí": 13919,
+  "Budeč": 15229,
+  "Kotlasy": 71064,
+  "Vatín": 177164,
+  "Újezd": 173720,
+  "Matějov": 92291
+ }
+}

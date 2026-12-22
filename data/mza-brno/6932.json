@@ -11,6 +11,63 @@
  },
  "points": [
   {
+   "scan": 47,
+   "type": "O",
+   "year": 1838,
+   "page": "18–19",
+   "place": "Řečice",
+   "by": "schranka"
+  },
+  {
+   "scan": 51,
+   "type": "O",
+   "year": 1843,
+   "place": "Řečice",
+   "by": "schranka"
+  },
+  {
+   "scan": 52,
+   "type": "O",
+   "year": 1844,
+   "year_to": 1845,
+   "page": "28–29",
+   "place": "Řečice",
+   "by": "schranka"
+  },
+  {
+   "scan": 53,
+   "type": "O",
+   "year": 1845,
+   "year_to": 1846,
+   "place": "Řečice",
+   "by": "schranka"
+  },
+  {
+   "scan": 54,
+   "type": "O",
+   "year": 1846,
+   "year_to": 1847,
+   "place": "Řečice",
+   "by": "schranka"
+  },
+  {
+   "scan": 55,
+   "type": "O",
+   "year": 1848,
+   "year_to": 1849,
+   "place": "Řečice",
+   "by": "schranka"
+  },
+  {
+   "scan": 56,
+   "type": "O",
+   "year": 1849,
+   "year_to": 1850,
+   "page": "36–37",
+   "place": "Řečice",
+   "by": "schranka"
+  },
+  {
    "scan": 66,
    "type": "O",
    "year": 1861,
@@ -21,6 +78,10 @@
   {
    "by": "schranka",
    "date": "2026-12-01"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
   }
  ],
  "scans": 74

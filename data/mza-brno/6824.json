@@ -1,0 +1,85 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6824",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6824",
+ "signature": "Nové Veselí, kn. 15958, O 1784–1874",
+ "parish": "Nové Veselí",
+ "records": {
+  "O": "1784–1874"
+ },
+ "points": [
+  {
+   "scan": 98,
+   "type": "O",
+   "year": 1797,
+   "year_to": 1798,
+   "place": "Březí",
+   "note": "pravá strana",
+   "by": "schranka"
+  },
+  {
+   "scan": 104,
+   "type": "O",
+   "year": 1824,
+   "year_to": 1825,
+   "place": "Březí",
+   "note": "pravá strana",
+   "by": "schranka"
+  },
+  {
+   "scan": 115,
+   "type": "O",
+   "year": 1844,
+   "year_to": 1846,
+   "place": "Březí",
+   "by": "schranka"
+  },
+  {
+   "scan": 121,
+   "type": "O",
+   "year": 1862,
+   "year_to": 1863,
+   "page": "196–197",
+   "place": "Březí",
+   "by": "schranka"
+  },
+  {
+   "scan": 152,
+   "type": "O",
+   "year": 1800,
+   "year_to": 1811,
+   "place": "Kotlasy",
+   "by": "schranka"
+  },
+  {
+   "scan": 203,
+   "type": "O",
+   "year": 1818,
+   "year_to": 1819,
+   "place": "Vatín",
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
+  }
+ ],
+ "places": [
+  "Nové Veselí",
+  "Březí",
+  "Budeč",
+  "Kotlasy",
+  "Vatín"
+ ],
+ "place_codes": {
+  "Nové Veselí": 106836,
+  "Březí": 13919,
+  "Budeč": 15229,
+  "Kotlasy": 71064,
+  "Vatín": 177164
+ }
+}

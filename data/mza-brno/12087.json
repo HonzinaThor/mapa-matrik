@@ -1,0 +1,104 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "12087",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/12087",
+ "signature": "Nové Veselí, kn. 15977, N, O, Z 1882–1923",
+ "parish": "Nové Veselí",
+ "records": {
+  "O": "1882–1923",
+  "N": "1882–1923",
+  "Z": "1882–1923"
+ },
+ "points": [
+  {
+   "scan": 12,
+   "type": "O",
+   "year": 1903,
+   "by": "schranka"
+  },
+  {
+   "scan": 21,
+   "type": "O",
+   "year": 1916,
+   "year_to": 1918,
+   "by": "schranka"
+  },
+  {
+   "scan": 22,
+   "type": "O",
+   "year": 1919,
+   "year_to": 1920,
+   "by": "schranka"
+  },
+  {
+   "scan": 36,
+   "type": "N",
+   "year": 1890,
+   "by": "schranka"
+  },
+  {
+   "scan": 67,
+   "type": "N",
+   "year": 1912,
+   "by": "schranka"
+  },
+  {
+   "scan": 70,
+   "type": "N",
+   "year": 1914,
+   "by": "schranka"
+  },
+  {
+   "scan": 82,
+   "type": "Z",
+   "year": 1883,
+   "year_to": 1885,
+   "by": "schranka"
+  },
+  {
+   "scan": 88,
+   "type": "Z",
+   "year": 1895,
+   "year_to": 1896,
+   "page": "14–15",
+   "by": "schranka"
+  },
+  {
+   "scan": 94,
+   "type": "Z",
+   "year": 1908,
+   "year_to": 1909,
+   "by": "schranka"
+  },
+  {
+   "scan": 102,
+   "type": "Z",
+   "year": 1916,
+   "year_to": 1918,
+   "page": "42–43",
+   "by": "schranka"
+  },
+  {
+   "scan": 103,
+   "type": "Z",
+   "year": 1918,
+   "year_to": 1921,
+   "page": "44–45",
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
+  }
+ ],
+ "places": [
+  "Vatín"
+ ],
+ "place_codes": {
+  "Vatín": 177164
+ }
+}

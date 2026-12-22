@@ -15,12 +15,32 @@
    "type": "N",
    "year": 1849,
    "by": "schranka"
+  },
+  {
+   "scan": 91,
+   "type": "N",
+   "year": 1851,
+   "page": "80–81",
+   "place": "Řečice",
+   "by": "schranka"
+  },
+  {
+   "scan": 100,
+   "type": "N",
+   "year": 1855,
+   "page": "98–99",
+   "place": "Řečice",
+   "by": "schranka"
   }
  ],
  "sources": [
   {
    "by": "schranka",
    "date": "2026-12-01"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
   }
  ],
  "scans": 104
