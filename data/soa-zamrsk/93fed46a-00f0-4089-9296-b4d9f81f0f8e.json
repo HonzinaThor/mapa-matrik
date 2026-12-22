@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "93fed46a-00f0-4089-9296-b4d9f81f0f8e",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/93fed46a-00f0-4089-9296-b4d9f81f0f8e",
+ "signature": "20-8662",
+ "parish": "Červený Kostelec",
+ "records": {},
+ "points": [
+  {
+   "scan": 14,
+   "type": "iN",
+   "year": 1902,
+   "by": "schranka"
+  },
+  {
+   "scan": 112,
+   "type": "iN",
+   "year": 1902,
+   "by": "schranka"
+  },
+  {
+   "scan": 112,
+   "type": "iN",
+   "year": 1904,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
+  }
+ ],
+ "scans": 161
+}

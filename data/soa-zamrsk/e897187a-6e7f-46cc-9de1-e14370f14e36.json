@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "e897187a-6e7f-46cc-9de1-e14370f14e36",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/e897187a-6e7f-46cc-9de1-e14370f14e36",
+ "signature": "20-33",
+ "parish": "Červený Kostelec",
+ "records": {
+  "N": "1843–1860"
+ },
+ "points": [
+  {
+   "scan": 5,
+   "type": "N",
+   "year": 1843,
+   "months": "I",
+   "by": "schranka"
+  },
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1843,
+   "months": "X",
+   "by": "schranka"
+  },
+  {
+   "scan": 15,
+   "type": "N",
+   "year": 1845,
+   "months": "IX",
+   "by": "schranka"
+  },
+  {
+   "scan": 23,
+   "type": "N",
+   "year": 1847,
+   "months": "X",
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
+  }
+ ],
+ "scans": 88,
+ "places": [
+  "Horní Radechová"
+ ],
+ "place_codes": {
+  "Horní Radechová": 43877
+ }
+}

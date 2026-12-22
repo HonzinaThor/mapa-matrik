@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "df945bc2-5de7-4f5d-956c-77385ab67273",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/df945bc2-5de7-4f5d-956c-77385ab67273",
+ "signature": "53-28",
+ "parish": "Hronov",
+ "records": {
+  "N": "1838–1863"
+ },
+ "points": [
+  {
+   "scan": 37,
+   "type": "N",
+   "year": 1844,
+   "months": "II",
+   "by": "schranka"
+  },
+  {
+   "scan": 49,
+   "type": "N",
+   "year": 1846,
+   "months": "I",
+   "by": "schranka"
+  },
+  {
+   "scan": 55,
+   "type": "N",
+   "year": 1847,
+   "months": "VI",
+   "by": "schranka"
+  },
+  {
+   "scan": 67,
+   "type": "N",
+   "year": 1849,
+   "months": "IX",
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
+  }
+ ],
+ "scans": 162,
+ "places": [
+  "Velký Dřevíč"
+ ],
+ "place_codes": {
+  "Velký Dřevíč": 48402
+ }
+}

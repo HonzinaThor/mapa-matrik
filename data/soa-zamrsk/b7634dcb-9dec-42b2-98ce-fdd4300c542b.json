@@ -16,12 +16,43 @@
    "year": 1833,
    "months": "X",
    "by": "matriky-index"
+  },
+  {
+   "scan": 32,
+   "type": "Z",
+   "year": 1844,
+   "months": "III",
+   "by": "schranka"
+  },
+  {
+   "scan": 36,
+   "type": "Z",
+   "year": 1846,
+   "months": "XI",
+   "by": "schranka"
+  },
+  {
+   "scan": 42,
+   "type": "Z",
+   "year": 1849,
+   "months": "XI",
+   "by": "schranka"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-12-11"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
   }
- ]
+ ],
+ "places": [
+  "Velký Dřevíč"
+ ],
+ "place_codes": {
+  "Velký Dřevíč": 48402
+ }
 }

@@ -7,14 +7,126 @@
  "signature": "20-4072",
  "parish": "Červený Kostelec",
  "records": {
-  "N": "1884"
+  "N": "1877–1900"
  },
  "points": [
+  {
+   "scan": 5,
+   "type": "N",
+   "year": 1877,
+   "months": "I",
+   "by": "schranka"
+  },
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1878,
+   "months": "V",
+   "by": "schranka"
+  },
+  {
+   "scan": 28,
+   "type": "N",
+   "year": 1879,
+   "months": "IV",
+   "by": "schranka"
+  },
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1880,
+   "months": "IX",
+   "by": "schranka"
+  },
+  {
+   "scan": 44,
+   "type": "N",
+   "year": 1881,
+   "months": "II",
+   "by": "schranka"
+  },
+  {
+   "scan": 72,
+   "type": "N",
+   "year": 1883,
+   "months": "VII",
+   "by": "schranka"
+  },
+  {
+   "scan": 74,
+   "type": "N",
+   "year": 1883,
+   "months": "X",
+   "by": "schranka"
+  },
   {
    "scan": 80,
    "type": "N",
    "year": 1884,
    "months": "VI",
+   "by": "schranka"
+  },
+  {
+   "scan": 94,
+   "type": "N",
+   "year": 1885,
+   "months": "VIII",
+   "by": "schranka"
+  },
+  {
+   "scan": 97,
+   "type": "N",
+   "year": 1885,
+   "months": "XI",
+   "by": "schranka"
+  },
+  {
+   "scan": 141,
+   "type": "N",
+   "year": 1890,
+   "months": "I",
+   "by": "schranka"
+  },
+  {
+   "scan": 155,
+   "type": "N",
+   "year": 1891,
+   "months": "X",
+   "by": "schranka"
+  },
+  {
+   "scan": 175,
+   "type": "N",
+   "year": 1893,
+   "months": "VII",
+   "by": "schranka"
+  },
+  {
+   "scan": 193,
+   "type": "N",
+   "year": 1895,
+   "months": "VI",
+   "by": "schranka"
+  },
+  {
+   "scan": 209,
+   "type": "N",
+   "year": 1896,
+   "months": "IX",
+   "by": "schranka"
+  },
+  {
+   "scan": 231,
+   "type": "N",
+   "year": 1898,
+   "months": "VI",
+   "by": "schranka"
+  },
+  {
+   "scan": 253,
+   "type": "N",
+   "year": 1900,
+   "months": "VII",
    "by": "schranka"
   }
  ],
@@ -22,6 +134,16 @@
   {
    "by": "schranka",
    "date": "2026-12-20"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
   }
- ]
+ ],
+ "places": [
+  "Horní Radechová"
+ ],
+ "place_codes": {
+  "Horní Radechová": 43877
+ }
 }

@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "917ccdd4-0b57-4ea9-883e-0560a430d87a",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/917ccdd4-0b57-4ea9-883e-0560a430d87a",
+ "signature": "20-4096",
+ "parish": "Červený Kostelec",
+ "records": {
+  "O": "1843–1877"
+ },
+ "points": [
+  {
+   "scan": 7,
+   "type": "O",
+   "year": 1856,
+   "months": "XI",
+   "by": "schranka"
+  },
+  {
+   "scan": 7,
+   "type": "O",
+   "year": 1857,
+   "months": "II",
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
+  }
+ ],
+ "scans": 14,
+ "places": [
+  "Mstětín"
+ ],
+ "place_codes": {
+  "Mstětín": 21130
+ }
+}

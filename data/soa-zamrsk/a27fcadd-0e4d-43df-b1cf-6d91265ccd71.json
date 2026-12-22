@@ -1,0 +1,105 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "a27fcadd-0e4d-43df-b1cf-6d91265ccd71",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/a27fcadd-0e4d-43df-b1cf-6d91265ccd71",
+ "signature": "20-38",
+ "parish": "Červený Kostelec",
+ "records": {
+  "N": "1821–1833",
+  "Z": "1830–1833"
+ },
+ "points": [
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1821,
+   "months": "VII",
+   "by": "schranka"
+  },
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1826,
+   "months": "II",
+   "by": "schranka"
+  },
+  {
+   "scan": 11,
+   "type": "N",
+   "year": 1827,
+   "months": "XI",
+   "by": "schranka"
+  },
+  {
+   "scan": 11,
+   "type": "N",
+   "year": 1828,
+   "months": "I",
+   "by": "schranka"
+  },
+  {
+   "scan": 12,
+   "type": "N",
+   "year": 1829,
+   "months": "X",
+   "by": "schranka"
+  },
+  {
+   "scan": 13,
+   "type": "N",
+   "year": 1831,
+   "months": "III",
+   "by": "schranka"
+  },
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1833,
+   "months": "I",
+   "by": "schranka"
+  },
+  {
+   "scan": 15,
+   "type": "N",
+   "year": 1833,
+   "months": "III",
+   "by": "schranka"
+  },
+  {
+   "scan": 22,
+   "type": "Z",
+   "year": 1830,
+   "months": "II",
+   "by": "schranka"
+  },
+  {
+   "scan": 23,
+   "type": "Z",
+   "year": 1833,
+   "months": "XI",
+   "by": "schranka"
+  },
+  {
+   "scan": 23,
+   "type": "Z",
+   "year": 1832,
+   "months": "I",
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
+  }
+ ],
+ "scans": 24,
+ "places": [
+  "Zábrodí"
+ ],
+ "place_codes": {
+  "Zábrodí": 189367
+ }
+}

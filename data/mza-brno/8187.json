@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "8187",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/8187",
+ "signature": "17367",
+ "parish": "Brno – Zemská porodnice",
+ "records": {
+  "N": "1877–1886"
+ },
+ "points": [
+  {
+   "scan": 280,
+   "type": "N",
+   "year": 1885,
+   "months": "XI",
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
+  }
+ ]
+}

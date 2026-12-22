@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "7980",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/7980",
+ "signature": "17100",
+ "parish": "Brno – sv. Maří Magdaléna",
+ "records": {
+  "O": "1905–1913"
+ },
+ "points": [
+  {
+   "scan": 137,
+   "type": "O",
+   "year": 1909,
+   "months": "V",
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
+  }
+ ]
+}
