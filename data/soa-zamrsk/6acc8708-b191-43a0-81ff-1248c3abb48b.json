@@ -7,15 +7,51 @@
  "signature": "Sbírka matrik Východočeského kraje",
  "parish": "Sbírka matrik Východočeského kraje",
  "records": {
-  "N": "1821",
-  "O": "1796–1810",
-  "Z": "1805–1842"
+  "N": "1810–1826",
+  "O": "1796–1850",
+  "Z": "1800–1842"
  },
  "points": [
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1810,
+   "by": "schranka"
+  },
+  {
+   "scan": 19,
+   "type": "N",
+   "year": 1813,
+   "by": "schranka"
+  },
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1816,
+   "by": "schranka"
+  },
+  {
+   "scan": 22,
+   "type": "N",
+   "year": 1818,
+   "by": "schranka"
+  },
   {
    "scan": 24,
    "type": "N",
    "year": 1821,
+   "by": "schranka"
+  },
+  {
+   "scan": 27,
+   "type": "N",
+   "year": 1823,
+   "by": "schranka"
+  },
+  {
+   "scan": 28,
+   "type": "N",
+   "year": 1826,
    "by": "schranka"
   },
   {
@@ -31,6 +67,24 @@
    "by": "schranka"
   },
   {
+   "scan": 87,
+   "type": "O",
+   "year": 1846,
+   "by": "schranka"
+  },
+  {
+   "scan": 90,
+   "type": "O",
+   "year": 1850,
+   "by": "schranka"
+  },
+  {
+   "scan": 111,
+   "type": "Z",
+   "year": 1800,
+   "by": "schranka"
+  },
+  {
    "scan": 113,
    "type": "Z",
    "year": 1808,
@@ -40,6 +94,12 @@
    "scan": 113,
    "type": "Z",
    "year": 1805,
+   "by": "schranka"
+  },
+  {
+   "scan": 117,
+   "type": "Z",
+   "year": 1821,
    "by": "schranka"
   },
   {
@@ -59,6 +119,10 @@
   {
    "by": "schranka",
    "date": "2026-12-21"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
   }
  ],
  "scans": 148

@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6545",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6545",
+ "signature": "Kniha 10721",
+ "parish": "Kniha",
+ "records": {
+  "N": "1839–1865"
+ },
+ "points": [
+  {
+   "scan": 77,
+   "type": "N",
+   "year": 1852,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
+  }
+ ]
+}

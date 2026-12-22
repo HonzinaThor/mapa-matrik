@@ -7,9 +7,15 @@
  "signature": "20-21",
  "parish": "Červený Kostelec",
  "records": {
-  "O": "1794–1806"
+  "O": "1785–1806"
  },
  "points": [
+  {
+   "scan": 80,
+   "type": "O",
+   "year": 1785,
+   "by": "schranka"
+  },
   {
    "scan": 83,
    "type": "O",
@@ -29,6 +35,10 @@
   {
    "by": "schranka",
    "date": "2026-12-20"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
   }
  ]
 }
