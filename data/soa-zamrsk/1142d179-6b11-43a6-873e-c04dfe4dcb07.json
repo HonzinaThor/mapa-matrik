@@ -70,6 +70,48 @@
  "district": "Náchod",
  "points": [
   {
+   "scan": 18,
+   "type": "N",
+   "year": 1712,
+   "by": "schranka"
+  },
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1714,
+   "by": "schranka"
+  },
+  {
+   "scan": 62,
+   "type": "N",
+   "year": 1718,
+   "by": "schranka"
+  },
+  {
+   "scan": 65,
+   "type": "N",
+   "year": 1718,
+   "by": "schranka"
+  },
+  {
+   "scan": 69,
+   "type": "N",
+   "year": 1718,
+   "by": "schranka"
+  },
+  {
+   "scan": 79,
+   "type": "N",
+   "year": 1719,
+   "by": "schranka"
+  },
+  {
+   "scan": 83,
+   "type": "N",
+   "year": 1720,
+   "by": "schranka"
+  },
+  {
    "scan": 85,
    "type": "N",
    "year": 1720,
@@ -99,6 +141,12 @@
    "months": "XI–XII",
    "page": "238–239",
    "by": "kosarlukascz"
+  },
+  {
+   "scan": 126,
+   "type": "N",
+   "year": 1724,
+   "by": "schranka"
   },
   {
    "scan": 128,
@@ -141,10 +189,46 @@
    "by": "kosarlukascz"
   },
   {
+   "scan": 161,
+   "type": "N",
+   "year": 1726,
+   "by": "schranka"
+  },
+  {
+   "scan": 163,
+   "type": "N",
+   "year": 1726,
+   "by": "schranka"
+  },
+  {
+   "scan": 209,
+   "type": "N",
+   "year": 1729,
+   "by": "schranka"
+  },
+  {
+   "scan": 224,
+   "type": "O",
+   "year": 1714,
+   "by": "schranka"
+  },
+  {
    "scan": 249,
    "type": "O",
    "year": 1721,
    "months": "VII",
+   "by": "schranka"
+  },
+  {
+   "scan": 275,
+   "type": "O",
+   "year": 1726,
+   "by": "schranka"
+  },
+  {
+   "scan": 285,
+   "type": "O",
+   "year": 1728,
    "by": "schranka"
   }
  ],
@@ -156,6 +240,10 @@
   {
    "by": "schranka",
    "date": "2026-12-20"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
   }
  ]
 }

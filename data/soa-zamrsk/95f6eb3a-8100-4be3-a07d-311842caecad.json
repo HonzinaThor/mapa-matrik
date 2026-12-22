@@ -12,6 +12,96 @@
  },
  "points": [
   {
+   "scan": 24,
+   "type": "N",
+   "year": 1731,
+   "by": "schranka"
+  },
+  {
+   "scan": 152,
+   "type": "N",
+   "year": 1740,
+   "by": "schranka"
+  },
+  {
+   "scan": 188,
+   "type": "N",
+   "year": 1745,
+   "by": "schranka"
+  },
+  {
+   "scan": 220,
+   "type": "N",
+   "year": 1749,
+   "by": "schranka"
+  },
+  {
+   "scan": 223,
+   "type": "N",
+   "year": 1750,
+   "by": "schranka"
+  },
+  {
+   "scan": 226,
+   "type": "N",
+   "year": 1750,
+   "by": "schranka"
+  },
+  {
+   "scan": 229,
+   "type": "N",
+   "year": 1750,
+   "by": "schranka"
+  },
+  {
+   "scan": 236,
+   "type": "N",
+   "year": 1751,
+   "by": "schranka"
+  },
+  {
+   "scan": 237,
+   "type": "N",
+   "year": 1751,
+   "by": "schranka"
+  },
+  {
+   "scan": 250,
+   "type": "N",
+   "year": 1752,
+   "by": "schranka"
+  },
+  {
+   "scan": 264,
+   "type": "N",
+   "year": 1753,
+   "by": "schranka"
+  },
+  {
+   "scan": 272,
+   "type": "N",
+   "year": 1754,
+   "by": "schranka"
+  },
+  {
+   "scan": 279,
+   "type": "N",
+   "year": 1754,
+   "by": "schranka"
+  },
+  {
+   "scan": 288,
+   "type": "O",
+   "year": 1731,
+   "by": "schranka"
+  },
+  {
+   "scan": 300,
+   "type": "O",
+   "year": 1732,
+   "by": "schranka"
+  },
+  {
    "scan": 325,
    "type": "O",
    "year": 1739,
@@ -35,16 +125,56 @@
    "by": "vmachek"
   },
   {
+   "scan": 333,
+   "type": "O",
+   "year": 1742,
+   "by": "schranka"
+  },
+  {
+   "scan": 338,
+   "type": "O",
+   "year": 1744,
+   "by": "schranka"
+  },
+  {
    "scan": 340,
    "type": "O",
    "year": 1744,
    "by": "vmachek"
+  },
+  {
+   "scan": 348,
+   "type": "O",
+   "year": 1749,
+   "by": "schranka"
+  },
+  {
+   "scan": 352,
+   "type": "O",
+   "year": 1750,
+   "by": "schranka"
+  },
+  {
+   "scan": 365,
+   "type": "O",
+   "year": 1753,
+   "by": "schranka"
+  },
+  {
+   "scan": 372,
+   "type": "O",
+   "year": 1754,
+   "by": "schranka"
   }
  ],
  "sources": [
   {
    "by": "vmachek",
    "date": "2026-11-11"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
   }
  ]
 }

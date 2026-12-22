@@ -1,0 +1,136 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "f895f8aa-2abe-4ebb-8520-fd9ad10ac8f0",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/f895f8aa-2abe-4ebb-8520-fd9ad10ac8f0",
+ "signature": "Sbírka matrik Východočeského kraje",
+ "parish": "Sbírka matrik Východočeského kraje",
+ "records": {
+  "N": "1755–1781",
+  "O": "1770–1781"
+ },
+ "points": [
+  {
+   "scan": 16,
+   "type": "N",
+   "year": 1755,
+   "by": "schranka"
+  },
+  {
+   "scan": 24,
+   "type": "N",
+   "year": 1756,
+   "by": "schranka"
+  },
+  {
+   "scan": 54,
+   "type": "N",
+   "year": 1758,
+   "by": "schranka"
+  },
+  {
+   "scan": 70,
+   "type": "N",
+   "year": 1760,
+   "by": "schranka"
+  },
+  {
+   "scan": 102,
+   "type": "N",
+   "year": 1763,
+   "by": "schranka"
+  },
+  {
+   "scan": 119,
+   "type": "N",
+   "year": 1765,
+   "by": "schranka"
+  },
+  {
+   "scan": 165,
+   "type": "N",
+   "year": 1769,
+   "by": "schranka"
+  },
+  {
+   "scan": 293,
+   "type": "N",
+   "year": 1778,
+   "by": "schranka"
+  },
+  {
+   "scan": 308,
+   "type": "N",
+   "year": 1780,
+   "by": "schranka"
+  },
+  {
+   "scan": 325,
+   "type": "N",
+   "year": 1781,
+   "by": "schranka"
+  },
+  {
+   "scan": 437,
+   "type": "O",
+   "year": 1770,
+   "by": "schranka"
+  },
+  {
+   "scan": 450,
+   "type": "O",
+   "year": 1773,
+   "by": "schranka"
+  },
+  {
+   "scan": 452,
+   "type": "O",
+   "year": 1774,
+   "by": "schranka"
+  },
+  {
+   "scan": 457,
+   "type": "O",
+   "year": 1775,
+   "by": "schranka"
+  },
+  {
+   "scan": 463,
+   "type": "O",
+   "year": 1776,
+   "by": "schranka"
+  },
+  {
+   "scan": 473,
+   "type": "O",
+   "year": 1778,
+   "by": "schranka"
+  },
+  {
+   "scan": 478,
+   "type": "O",
+   "year": 1779,
+   "by": "schranka"
+  },
+  {
+   "scan": 482,
+   "type": "O",
+   "year": 1780,
+   "by": "schranka"
+  },
+  {
+   "scan": 485,
+   "type": "O",
+   "year": 1781,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
+  }
+ ],
+ "scans": 496
+}

@@ -110,6 +110,12 @@
  "district": "Náchod",
  "points": [
   {
+   "scan": 41,
+   "type": "N",
+   "year": 1645,
+   "by": "schranka"
+  },
+  {
    "scan": 60,
    "type": "N",
    "year": 1648,
@@ -305,6 +311,12 @@
    "by": "kosarlukascz"
   },
   {
+   "scan": 259,
+   "type": "N",
+   "year": 1660,
+   "by": "schranka"
+  },
+  {
    "scan": 261,
    "type": "N",
    "year": 1661,
@@ -337,6 +349,10 @@
   {
    "by": "schranka",
    "date": "2026-12-20"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
   }
  ]
 }

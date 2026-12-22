@@ -116,6 +116,30 @@
    "by": "kosarlukascz"
   },
   {
+   "scan": 14,
+   "type": "O",
+   "year": 1667,
+   "by": "schranka"
+  },
+  {
+   "scan": 20,
+   "type": "O",
+   "year": 1670,
+   "by": "schranka"
+  },
+  {
+   "scan": 33,
+   "type": "O",
+   "year": 1677,
+   "by": "schranka"
+  },
+  {
+   "scan": 34,
+   "type": "O",
+   "year": 1677,
+   "by": "schranka"
+  },
+  {
    "scan": 43,
    "type": "O",
    "year": 1681,
@@ -194,6 +218,36 @@
    "by": "kosarlukascz"
   },
   {
+   "scan": 76,
+   "type": "O",
+   "year": 1702,
+   "by": "schranka"
+  },
+  {
+   "scan": 81,
+   "type": "O",
+   "year": 1705,
+   "by": "schranka"
+  },
+  {
+   "scan": 82,
+   "type": "O",
+   "year": 1705,
+   "by": "schranka"
+  },
+  {
+   "scan": 86,
+   "type": "O",
+   "year": 1707,
+   "by": "schranka"
+  },
+  {
+   "scan": 89,
+   "type": "O",
+   "year": 1709,
+   "by": "schranka"
+  },
+  {
    "scan": 98,
    "type": "N",
    "year": 1664,
@@ -240,10 +294,58 @@
    "by": "schranka"
   },
   {
+   "scan": 181,
+   "type": "N",
+   "year": 1675,
+   "by": "schranka"
+  },
+  {
+   "scan": 199,
+   "type": "N",
+   "year": 1678,
+   "by": "schranka"
+  },
+  {
+   "scan": 231,
+   "type": "N",
+   "year": 1682,
+   "by": "schranka"
+  },
+  {
+   "scan": 233,
+   "type": "N",
+   "year": 1683,
+   "by": "schranka"
+  },
+  {
    "scan": 255,
    "type": "N",
    "page": "327–328",
    "by": "kosarlukascz"
+  },
+  {
+   "scan": 255,
+   "type": "N",
+   "year": 1687,
+   "by": "schranka"
+  },
+  {
+   "scan": 258,
+   "type": "N",
+   "year": 1687,
+   "by": "schranka"
+  },
+  {
+   "scan": 266,
+   "type": "N",
+   "year": 1689,
+   "by": "schranka"
+  },
+  {
+   "scan": 269,
+   "type": "N",
+   "year": 1689,
+   "by": "schranka"
   },
   {
    "scan": 297,
@@ -293,6 +395,12 @@
    "by": "kosarlukascz"
   },
   {
+   "scan": 334,
+   "type": "N",
+   "year": 1700,
+   "by": "schranka"
+  },
+  {
    "scan": 340,
    "type": "N",
    "year": 1702,
@@ -323,6 +431,24 @@
    "months": "X",
    "page": "517–518",
    "by": "kosarlukascz"
+  },
+  {
+   "scan": 376,
+   "type": "N",
+   "year": 1707,
+   "by": "schranka"
+  },
+  {
+   "scan": 393,
+   "type": "N",
+   "year": 1709,
+   "by": "schranka"
+  },
+  {
+   "scan": 398,
+   "type": "N",
+   "year": 1709,
+   "by": "schranka"
   }
  ],
  "sources": [
@@ -337,6 +463,10 @@
   {
    "by": "schranka",
    "date": "2026-12-20"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
   }
  ]
 }
