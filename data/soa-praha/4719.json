@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "4719",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/4719",
+ "signature": "Čelákovice 05 – N 1705–1717",
+ "parish": "Čelákovice 05 – N 1705–1717",
+ "records": {
+  "N": "1715–1716",
+  "O": "1709"
+ },
+ "points": [
+  {
+   "scan": 71,
+   "type": "N",
+   "year": 1715,
+   "by": "schranka"
+  },
+  {
+   "scan": 75,
+   "type": "N",
+   "year": 1716,
+   "by": "schranka"
+  },
+  {
+   "scan": 94,
+   "type": "O",
+   "year": 1709,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
+  }
+ ]
+}

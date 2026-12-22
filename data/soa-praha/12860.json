@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12860",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12860",
+ "signature": "Šlapánov 02 – N 1732–49",
+ "parish": "Šlapánov 02 – N 1732–49",
+ "records": {
+  "O": "1745"
+ },
+ "points": [
+  {
+   "scan": 78,
+   "type": "O",
+   "year": 1745,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
+  }
+ ]
+}

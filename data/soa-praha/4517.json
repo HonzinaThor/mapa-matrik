@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "4517",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/4517",
+ "signature": "Bystřice 01 – N 1688–1724",
+ "parish": "Bystřice 01 – N 1688–1724",
+ "records": {
+  "N": "1717–1719"
+ },
+ "points": [
+  {
+   "scan": 89,
+   "type": "N",
+   "year": 1717,
+   "by": "schranka"
+  },
+  {
+   "scan": 93,
+   "type": "N",
+   "year": 1717,
+   "by": "schranka"
+  },
+  {
+   "scan": 106,
+   "type": "N",
+   "year": 1719,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
+  }
+ ]
+}

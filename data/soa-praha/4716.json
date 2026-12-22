@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "4716",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/4716",
+ "signature": "Čelákovice 02 – N/O/Z 1664–1683 (v rejstříku Čelákovice 21 značeno II-2); křty: str. ≈ 2 × (snímek − 4)",
+ "parish": "Čelákovice 02 – N/O/Z 1664–1683 (v rejstříku Čelákovice 21 značeno II-2); křty: str. ≈ 2 × (snímek − 4)",
+ "records": {
+  "N": "1669–1673"
+ },
+ "points": [
+  {
+   "scan": 28,
+   "type": "N",
+   "year": 1669,
+   "by": "schranka"
+  },
+  {
+   "scan": 52,
+   "type": "N",
+   "year": 1673,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "4278",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/4278",
+ "signature": "Březno 01 – N 1710–1730 (chronologicky; stránkováno",
+ "parish": "Březno 01 – N 1710–1730 (chronologicky; stránkováno",
+ "records": {
+  "N": "1720"
+ },
+ "points": [
+  {
+   "scan": 65,
+   "type": "N",
+   "year": 1720,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
+  }
+ ]
+}

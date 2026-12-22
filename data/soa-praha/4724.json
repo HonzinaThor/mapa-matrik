@@ -7,9 +7,16 @@
  "signature": "Čelákovice 10, N 1756–1784, O, Z",
  "parish": "Čelákovice",
  "records": {
-  "O": "1756–1784"
+  "O": "1756–1784",
+  "N": "1757"
  },
  "points": [
+  {
+   "scan": 6,
+   "type": "N",
+   "year": 1757,
+   "by": "schranka"
+  },
   {
    "scan": 56,
    "type": "O",
@@ -22,6 +29,10 @@
   {
    "by": "matriky-index",
    "date": "2026-11-20"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
   }
  ]
 }

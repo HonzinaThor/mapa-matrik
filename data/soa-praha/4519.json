@@ -8,7 +8,8 @@
  "signature": "Bystřice 03",
  "parish": "Bystřice",
  "records": {
-  "O": "1750–1770"
+  "O": "1750–1770",
+  "N": "1751–1762"
  },
  "places": [
   "Bystřice",
@@ -23,6 +24,30 @@
   "volume": "soa-praha/4539"
  },
  "points": [
+  {
+   "scan": 27,
+   "type": "N",
+   "year": 1751,
+   "by": "schranka"
+  },
+  {
+   "scan": 98,
+   "type": "N",
+   "year": 1755,
+   "by": "schranka"
+  },
+  {
+   "scan": 142,
+   "type": "N",
+   "year": 1758,
+   "by": "schranka"
+  },
+  {
+   "scan": 184,
+   "type": "N",
+   "year": 1762,
+   "by": "schranka"
+  },
   {
    "scan": 319,
    "type": "O",
@@ -56,6 +81,10 @@
   {
    "by": "matriky-index",
    "date": "2026-11-30"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
   }
  ]
 }

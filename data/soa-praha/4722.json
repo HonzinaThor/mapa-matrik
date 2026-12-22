@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "4722",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/4722",
+ "signature": "Čelákovice 08 – N/O/Z 1736–1780 (v rejstříku Čelákovice 21 značeno II-8); křty str. 1–492 (sn. ~8–258)",
+ "parish": "Čelákovice 08 – N/O/Z 1736–1780 (v rejstříku Čelákovice 21 značeno II-8); křty str. 1–492 (sn. ~8–258)",
+ "records": {
+  "O": "1736–1780"
+ },
+ "points": [
+  {
+   "scan": 263,
+   "type": "O",
+   "year": 1737,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
+  }
+ ]
+}

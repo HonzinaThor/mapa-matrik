@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "9661",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/9661",
+ "signature": "Neustupov 03 – N/O/Z 1727–1762 + rejstřík 1665–1767 (N chronologicky celá fara",
+ "parish": "Neustupov 03 – N/O/Z 1727–1762 + rejstřík 1665–1767 (N chronologicky celá fara",
+ "records": {
+  "N": "1747"
+ },
+ "points": [
+  {
+   "scan": 50,
+   "type": "N",
+   "year": 1747,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
+  }
+ ]
+}

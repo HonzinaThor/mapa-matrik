@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12859",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12859",
+ "signature": "Šlapánov 03 – N 1750–10/1770 (str. 1–120)",
+ "parish": "Šlapánov 03 – N 1750–10/1770 (str. 1–120)",
+ "records": {
+  "N": "1750"
+ },
+ "points": [
+  {
+   "scan": 6,
+   "type": "N",
+   "year": 1750,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
+  }
+ ]
+}

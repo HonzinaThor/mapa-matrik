@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "4518",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/4518",
+ "signature": "Bystřice 02 – N/O/Z 1725–1749 (česky",
+ "parish": "Bystřice 02 – N/O/Z 1725–1749 (česky",
+ "records": {
+  "N": "1743–1744",
+  "O": "1743"
+ },
+ "points": [
+  {
+   "scan": 269,
+   "type": "N",
+   "year": 1743,
+   "by": "schranka"
+  },
+  {
+   "scan": 287,
+   "type": "N",
+   "year": 1744,
+   "by": "schranka"
+  },
+  {
+   "scan": 465,
+   "type": "O",
+   "year": 1743,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
+  }
+ ]
+}
