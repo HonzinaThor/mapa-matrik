@@ -63,6 +63,12 @@
    "year": 1754,
    "months": "XI",
    "by": "matriky-index"
+  },
+  {
+   "scan": 247,
+   "type": "N",
+   "year": 1756,
+   "by": "schranka"
   }
  ],
  "sources": [
@@ -77,6 +83,10 @@
   {
    "by": "rudakvapil",
    "date": "2026-12-20"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
   }
  ]
 }

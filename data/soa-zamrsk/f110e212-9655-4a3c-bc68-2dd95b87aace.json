@@ -12,6 +12,24 @@
  "scans": 317,
  "points": [
   {
+   "scan": 80,
+   "type": "N",
+   "year": 1765,
+   "by": "schranka"
+  },
+  {
+   "scan": 91,
+   "type": "N",
+   "year": 1766,
+   "by": "schranka"
+  },
+  {
+   "scan": 107,
+   "type": "N",
+   "year": 1767,
+   "by": "schranka"
+  },
+  {
    "scan": 108,
    "type": "N",
    "page": "208",
@@ -35,6 +53,12 @@
    "type": "N",
    "page": "228",
    "by": "vmachek"
+  },
+  {
+   "scan": 134,
+   "type": "N",
+   "year": 1768,
+   "by": "schranka"
   },
   {
    "scan": 213,
@@ -77,6 +101,10 @@
   {
    "by": "rudakvapil",
    "date": "2026-12-20"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
   }
  ]
 }

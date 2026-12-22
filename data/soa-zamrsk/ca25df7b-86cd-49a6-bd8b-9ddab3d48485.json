@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "ca25df7b-86cd-49a6-bd8b-9ddab3d48485",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/ca25df7b-86cd-49a6-bd8b-9ddab3d48485",
+ "signature": "Sbírka matrik Východočeského kraje",
+ "parish": "Sbírka matrik Východočeského kraje",
+ "records": {
+  "O": "1838"
+ },
+ "points": [
+  {
+   "scan": 34,
+   "type": "O",
+   "year": 1838,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
+  }
+ ],
+ "scans": 54
+}
