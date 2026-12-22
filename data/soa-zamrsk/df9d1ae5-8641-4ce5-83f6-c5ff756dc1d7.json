@@ -47,6 +47,27 @@
    "year": 1799,
    "months": "X",
    "by": "bammalus"
+  },
+  {
+   "scan": 91,
+   "type": "N",
+   "year": 1796,
+   "months": "VI",
+   "by": "schranka"
+  },
+  {
+   "scan": 95,
+   "type": "N",
+   "year": 1798,
+   "months": "IX",
+   "by": "schranka"
+  },
+  {
+   "scan": 97,
+   "type": "N",
+   "year": 1800,
+   "months": "V",
+   "by": "schranka"
   }
  ],
  "sources": [
@@ -61,6 +82,10 @@
   {
    "by": "schranka",
    "date": "2026-12-20"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
   }
  ]
 }

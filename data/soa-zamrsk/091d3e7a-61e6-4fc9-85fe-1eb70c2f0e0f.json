@@ -20,6 +20,20 @@
    "by": "vmachek"
   },
   {
+   "scan": 16,
+   "type": "N",
+   "year": 1710,
+   "months": "X",
+   "by": "schranka"
+  },
+  {
+   "scan": 29,
+   "type": "N",
+   "year": 1712,
+   "months": "XII",
+   "by": "schranka"
+  },
+  {
    "scan": 37,
    "type": "N",
    "year": 1714,
@@ -86,6 +100,13 @@
    "by": "bammalus"
   },
   {
+   "scan": 144,
+   "type": "O",
+   "year": 1709,
+   "months": "I",
+   "by": "schranka"
+  },
+  {
    "scan": 153,
    "type": "O",
    "year": 1714,
@@ -111,6 +132,13 @@
    "year": 1740,
    "months": "I",
    "by": "matriky-index"
+  },
+  {
+   "scan": 208,
+   "type": "O",
+   "year": 1739,
+   "months": "XI",
+   "by": "schranka"
   },
   {
    "scan": 211,

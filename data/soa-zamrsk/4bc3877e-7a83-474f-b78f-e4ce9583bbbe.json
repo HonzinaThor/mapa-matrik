@@ -21,6 +21,20 @@
    "by": "vmachek"
   },
   {
+   "scan": 12,
+   "type": "N",
+   "year": 1791,
+   "months": "I",
+   "by": "schranka"
+  },
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1792,
+   "months": "XII",
+   "by": "schranka"
+  },
+  {
    "scan": 15,
    "type": "N",
    "year": 1793,
@@ -33,6 +47,69 @@
    "year": 1795,
    "months": "I",
    "by": "matriky-index"
+  },
+  {
+   "scan": 19,
+   "type": "N",
+   "year": 1796,
+   "months": "V",
+   "by": "schranka"
+  },
+  {
+   "scan": 22,
+   "type": "N",
+   "year": 1798,
+   "months": "VIII",
+   "by": "schranka"
+  },
+  {
+   "scan": 26,
+   "type": "N",
+   "year": 1800,
+   "months": "X",
+   "by": "schranka"
+  },
+  {
+   "scan": 29,
+   "type": "N",
+   "year": 1803,
+   "months": "VIII",
+   "by": "schranka"
+  },
+  {
+   "scan": 33,
+   "type": "N",
+   "year": 1806,
+   "months": "V",
+   "by": "schranka"
+  },
+  {
+   "scan": 35,
+   "type": "N",
+   "year": 1808,
+   "months": "X",
+   "by": "schranka"
+  },
+  {
+   "scan": 38,
+   "type": "N",
+   "year": 1810,
+   "months": "XII",
+   "by": "schranka"
+  },
+  {
+   "scan": 41,
+   "type": "N",
+   "year": 1813,
+   "months": "III",
+   "by": "schranka"
+  },
+  {
+   "scan": 42,
+   "type": "N",
+   "year": 1814,
+   "months": "VI",
+   "by": "schranka"
   },
   {
    "scan": 44,
@@ -64,6 +141,13 @@
    "by": "vmachek"
   },
   {
+   "scan": 47,
+   "type": "Z",
+   "year": 1793,
+   "months": "IX",
+   "by": "schranka"
+  },
+  {
    "scan": 48,
    "type": "Z",
    "year": 1793,
@@ -77,6 +161,13 @@
    "year": 1794,
    "months": "VI",
    "by": "matriky-index"
+  },
+  {
+   "scan": 48,
+   "type": "Z",
+   "year": 1795,
+   "months": "XI",
+   "by": "schranka"
   },
   {
    "scan": 51,
@@ -125,6 +216,13 @@
    "year": 1811,
    "year_to": 1813,
    "by": "vmachek"
+  },
+  {
+   "scan": 57,
+   "type": "Z",
+   "year": 1813,
+   "months": "III",
+   "by": "schranka"
   },
   {
    "scan": 58,
@@ -179,6 +277,16 @@
   {
    "by": "matriky-index",
    "date": "2026-12-11"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
   }
- ]
+ ],
+ "places": [
+  "Horní Radechová"
+ ],
+ "place_codes": {
+  "Horní Radechová": 43877
+ }
 }
