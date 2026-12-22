@@ -1,0 +1,108 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be87cab4-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be87cab4-f13c-102f-8255-0050568c0263",
+ "signature": "VM XIII 1",
+ "parish": "Zubří",
+ "records": {
+  "N": "1785–1806",
+  "O": "1785–1806",
+  "Z": "1785–1806"
+ },
+ "points": [
+  {
+   "scan": 12,
+   "type": "N",
+   "year": 1789,
+   "months": "VI–VIII",
+   "by": "schranka"
+  },
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1789,
+   "year_to": 1790,
+   "months": "XII–IV",
+   "by": "schranka"
+  },
+  {
+   "scan": 15,
+   "type": "N",
+   "year": 1790,
+   "months": "IV–VIII",
+   "by": "schranka"
+  },
+  {
+   "scan": 16,
+   "type": "N",
+   "year": 1790,
+   "months": "VIII–XII",
+   "by": "schranka"
+  },
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1791,
+   "months": "I–IV",
+   "by": "schranka"
+  },
+  {
+   "scan": 18,
+   "type": "N",
+   "year": 1791,
+   "months": "V–IX",
+   "by": "schranka"
+  },
+  {
+   "scan": 25,
+   "type": "N",
+   "year": 1793,
+   "year_to": 1794,
+   "months": "XII–II",
+   "by": "schranka"
+  },
+  {
+   "scan": 126,
+   "type": "O",
+   "year": 1785,
+   "year_to": 1786,
+   "months": "IX–II",
+   "by": "schranka"
+  },
+  {
+   "scan": 127,
+   "type": "O",
+   "year": 1786,
+   "year_to": 1787,
+   "by": "schranka"
+  },
+  {
+   "scan": 128,
+   "type": "O",
+   "year": 1788,
+   "year_to": 1789,
+   "by": "schranka"
+  },
+  {
+   "scan": 129,
+   "type": "O",
+   "year": 1789,
+   "year_to": 1790,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
+  }
+ ],
+ "places": [
+  "Zubří"
+ ],
+ "place_codes": {
+  "Zubří": 193780
+ }
+}

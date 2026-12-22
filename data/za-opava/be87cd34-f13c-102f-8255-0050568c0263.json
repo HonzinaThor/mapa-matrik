@@ -1,0 +1,101 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be87cd34-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be87cd34-f13c-102f-8255-0050568c0263",
+ "signature": "VM XIII 6",
+ "parish": "Zubří",
+ "records": {
+  "Z": "1807–1865"
+ },
+ "points": [
+  {
+   "scan": 5,
+   "type": "Z",
+   "year": 1808,
+   "months": "III–VIII",
+   "page": "8–9",
+   "by": "schranka"
+  },
+  {
+   "scan": 7,
+   "type": "Z",
+   "year": 1809,
+   "year_to": 1810,
+   "page": "12–13",
+   "by": "schranka"
+  },
+  {
+   "scan": 12,
+   "type": "Z",
+   "year": 1812,
+   "page": "22–23",
+   "by": "schranka"
+  },
+  {
+   "scan": 20,
+   "type": "Z",
+   "year": 1815,
+   "year_to": 1816,
+   "page": "38–39",
+   "by": "schranka"
+  },
+  {
+   "scan": 63,
+   "type": "Z",
+   "year": 1835,
+   "by": "schranka"
+  },
+  {
+   "scan": 65,
+   "type": "Z",
+   "year": 1836,
+   "months": "IX–X",
+   "page": "128–129",
+   "by": "schranka"
+  },
+  {
+   "scan": 72,
+   "type": "Z",
+   "year": 1839,
+   "page": "142–143",
+   "by": "schranka"
+  },
+  {
+   "scan": 82,
+   "type": "Z",
+   "year": 1843,
+   "months": "III–IV",
+   "page": "162–163",
+   "by": "schranka"
+  },
+  {
+   "scan": 100,
+   "type": "Z",
+   "year": 1848,
+   "months": "II–IV",
+   "page": "198–199",
+   "by": "schranka"
+  },
+  {
+   "scan": 108,
+   "type": "Z",
+   "year": 1850,
+   "page": "214–215",
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
+  }
+ ],
+ "places": [
+  "Zubří"
+ ],
+ "place_codes": {
+  "Zubří": 193780
+ }
+}

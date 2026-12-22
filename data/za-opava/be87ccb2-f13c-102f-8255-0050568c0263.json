@@ -1,0 +1,54 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be87ccb2-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be87ccb2-f13c-102f-8255-0050568c0263",
+ "signature": "VM XIII 5",
+ "parish": "Zubří",
+ "records": {
+  "O": "1807–1868"
+ },
+ "points": [
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1810,
+   "page": "8–9",
+   "by": "schranka"
+  },
+  {
+   "scan": 33,
+   "type": "O",
+   "year": 1832,
+   "page": "64–65",
+   "by": "schranka"
+  },
+  {
+   "scan": 35,
+   "type": "O",
+   "year": 1834,
+   "page": "68–69",
+   "by": "schranka"
+  },
+  {
+   "scan": 102,
+   "type": "O",
+   "year": 1858,
+   "page": "201–202",
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
+  }
+ ],
+ "places": [
+  "Zubří"
+ ],
+ "place_codes": {
+  "Zubří": 193780
+ }
+}

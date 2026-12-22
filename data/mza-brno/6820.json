@@ -13,6 +13,39 @@
  "scans": 173,
  "points": [
   {
+   "scan": 3,
+   "type": "N",
+   "year": 1747,
+   "months": "VII",
+   "by": "schranka"
+  },
+  {
+   "scan": 22,
+   "type": "N",
+   "year": 1750,
+   "by": "schranka"
+  },
+  {
+   "scan": 24,
+   "type": "N",
+   "year": 1750,
+   "year_to": 1751,
+   "by": "schranka"
+  },
+  {
+   "scan": 29,
+   "type": "N",
+   "year": 1752,
+   "by": "schranka"
+  },
+  {
+   "scan": 41,
+   "type": "N",
+   "year": 1754,
+   "months": "V",
+   "by": "schranka"
+  },
+  {
    "scan": 76,
    "type": "N",
    "year": 1760,
@@ -35,6 +68,46 @@
    "months": "XI",
    "page": "152",
    "by": "michalbilka-source"
+  },
+  {
+   "scan": 125,
+   "type": "N",
+   "year": 1772,
+   "by": "schranka"
+  },
+  {
+   "scan": 128,
+   "type": "N",
+   "year": 1773,
+   "months": "IV–VII",
+   "by": "schranka"
+  },
+  {
+   "scan": 136,
+   "type": "N",
+   "year": 1774,
+   "months": "XI–XII",
+   "by": "schranka"
+  },
+  {
+   "scan": 141,
+   "type": "N",
+   "year": 1775,
+   "year_to": 1776,
+   "by": "schranka"
+  },
+  {
+   "scan": 155,
+   "type": "N",
+   "year": 1779,
+   "by": "schranka"
+  },
+  {
+   "scan": 164,
+   "type": "N",
+   "year": 1782,
+   "months": "I–IV",
+   "by": "schranka"
   }
  ],
  "sources": [
@@ -45,6 +118,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
   }
  ]
 }

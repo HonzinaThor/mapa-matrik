@@ -18,6 +18,115 @@
  },
  "points": [
   {
+   "scan": 33,
+   "type": "Z",
+   "year": 1834,
+   "year_to": 1836,
+   "months": "XI–II",
+   "by": "schranka"
+  },
+  {
+   "scan": 35,
+   "type": "Z",
+   "year": 1837,
+   "by": "schranka"
+  },
+  {
+   "scan": 36,
+   "type": "Z",
+   "year": 1838,
+   "year_to": 1839,
+   "page": "70–71",
+   "by": "schranka"
+  },
+  {
+   "scan": 41,
+   "type": "Z",
+   "year": 1843,
+   "year_to": 1844,
+   "months": "XI–VIII",
+   "by": "schranka"
+  },
+  {
+   "scan": 66,
+   "type": "Z",
+   "year": 1863,
+   "year_to": 1864,
+   "page": "129–130",
+   "by": "schranka"
+  },
+  {
+   "scan": 67,
+   "type": "Z",
+   "year": 1864,
+   "year_to": 1865,
+   "months": "VI–I",
+   "page": "131–132",
+   "by": "schranka"
+  },
+  {
+   "scan": 68,
+   "type": "Z",
+   "year": 1865,
+   "months": "I–VIII",
+   "page": "133–134",
+   "by": "schranka"
+  },
+  {
+   "scan": 69,
+   "type": "Z",
+   "year": 1865,
+   "year_to": 1866,
+   "months": "VIII–III",
+   "page": "135–136",
+   "by": "schranka"
+  },
+  {
+   "scan": 70,
+   "type": "Z",
+   "year": 1866,
+   "months": "III–VIII",
+   "page": "137–138",
+   "by": "schranka"
+  },
+  {
+   "scan": 71,
+   "type": "Z",
+   "year": 1866,
+   "months": "VIII–X",
+   "page": "139–140",
+   "by": "schranka"
+  },
+  {
+   "scan": 75,
+   "type": "Z",
+   "year": 1868,
+   "year_to": 1869,
+   "by": "schranka"
+  },
+  {
+   "scan": 76,
+   "type": "Z",
+   "year": 1869,
+   "year_to": 1870,
+   "page": "149–150",
+   "by": "schranka"
+  },
+  {
+   "scan": 77,
+   "type": "Z",
+   "year": 1870,
+   "year_to": 1871,
+   "by": "schranka"
+  },
+  {
+   "scan": 85,
+   "type": "Z",
+   "year": 1875,
+   "year_to": 1876,
+   "by": "schranka"
+  },
+  {
    "scan": 94,
    "type": "Z",
    "year": 1880,
@@ -38,6 +147,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
   }
  ]
 }

@@ -18,6 +18,13 @@
  },
  "points": [
   {
+   "scan": 60,
+   "type": "O",
+   "year": 1900,
+   "page": "60",
+   "by": "schranka"
+  },
+  {
    "scan": 195,
    "type": "O",
    "year": 1920,
@@ -29,6 +36,10 @@
   {
    "by": "O-Palda",
    "date": "2026-12-20"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
   }
  ]
 }

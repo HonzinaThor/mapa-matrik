@@ -18,10 +18,31 @@
  },
  "points": [
   {
+   "scan": 4,
+   "type": "O",
+   "year": 1805,
+   "year_to": 1806,
+   "page": "6–7",
+   "by": "schranka"
+  },
+  {
+   "scan": 16,
+   "type": "O",
+   "year": 1840,
+   "by": "schranka"
+  },
+  {
    "scan": 33,
    "type": "O",
    "year": 1859,
    "by": "O-Palda"
+  },
+  {
+   "scan": 49,
+   "type": "O",
+   "year": 1869,
+   "page": "95–96",
+   "by": "schranka"
   },
   {
    "scan": 55,
@@ -34,6 +55,10 @@
   {
    "by": "O-Palda",
    "date": "2026-12-20"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
   }
  ]
 }

@@ -1,0 +1,45 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "13413",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/13413",
+ "signature": "Bohdalov, kn. 15388, Z 1895–1949",
+ "parish": "Bohdalov",
+ "records": {
+  "Z": "1895–1949"
+ },
+ "points": [
+  {
+   "scan": 8,
+   "type": "Z",
+   "year": 1897,
+   "by": "schranka"
+  },
+  {
+   "scan": 11,
+   "type": "Z",
+   "year": 1898,
+   "year_to": 1899,
+   "by": "schranka"
+  },
+  {
+   "scan": 13,
+   "type": "Z",
+   "year": 1900,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
+  }
+ ],
+ "places": [
+  "Bohdalov"
+ ],
+ "place_codes": {
+  "Bohdalov": 6084
+ }
+}
