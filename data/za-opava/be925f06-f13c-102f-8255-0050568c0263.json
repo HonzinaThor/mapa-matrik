@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be925f06-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be925f06-f13c-102f-8255-0050568c0263",
+ "signature": "VB XI 9",
+ "parish": "Lazníky",
+ "records": {
+  "Z": "1835–1869"
+ },
+ "points": [
+  {
+   "scan": 92,
+   "type": "Z",
+   "year": 1841,
+   "by": "schranka"
+  },
+  {
+   "scan": 93,
+   "type": "Z",
+   "year": 1845,
+   "by": "schranka"
+  },
+  {
+   "scan": 94,
+   "type": "Z",
+   "year": 1848,
+   "by": "schranka"
+  },
+  {
+   "scan": 119,
+   "type": "Z",
+   "year": 1867,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
+  }
+ ]
+}

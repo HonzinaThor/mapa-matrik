@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be956912-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be956912-f13c-102f-8255-0050568c0263",
+ "signature": "L V 10",
+ "parish": "Hlinsko u Lipníka",
+ "records": {
+  "O": "1784–1866"
+ },
+ "points": [
+  {
+   "scan": 3,
+   "type": "O",
+   "year": 1789,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
+  }
+ ]
+}

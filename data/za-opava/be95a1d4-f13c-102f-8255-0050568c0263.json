@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be95a1d4-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be95a1d4-f13c-102f-8255-0050568c0263",
+ "signature": "L I 12",
+ "parish": "Lipník nad Bečvou",
+ "records": {
+  "N": "1855–1867"
+ },
+ "points": [
+  {
+   "scan": 232,
+   "type": "N",
+   "year": 1867,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
+  }
+ ]
+}
