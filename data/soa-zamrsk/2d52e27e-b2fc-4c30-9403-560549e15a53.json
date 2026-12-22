@@ -7,7 +7,7 @@
  "signature": "167-32",
  "parish": "Úpice",
  "records": {
-  "Z": "1768"
+  "Z": "1768–1772"
  },
  "points": [
   {
@@ -16,12 +16,28 @@
    "year": 1768,
    "months": "VI",
    "by": "schranka"
+  },
+  {
+   "scan": 47,
+   "type": "Z",
+   "year": 1772,
+   "by": "schranka"
+  },
+  {
+   "scan": 48,
+   "type": "Z",
+   "year": 1772,
+   "by": "schranka"
   }
  ],
  "sources": [
   {
    "by": "schranka",
    "date": "2026-12-20"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
   }
  ]
 }

@@ -8,9 +8,22 @@
  "parish": "Úpice",
  "records": {
   "O": "1681–1687",
-  "N": "1690–1692"
+  "N": "1688–1692"
  },
  "points": [
+  {
+   "scan": 12,
+   "type": "N",
+   "year": 1670,
+   "months": "II",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 154,
+   "type": "N",
+   "year": 1688,
+   "by": "schranka"
+  },
   {
    "scan": 164,
    "type": "N",
@@ -38,13 +51,6 @@
    "year": 1687,
    "months": "XI",
    "by": "schranka"
-  },
-  {
-   "scan": 12,
-   "type": "N",
-   "year": 1670,
-   "months": "II",
-   "by": "rudakvapil"
   }
  ],
  "sources": [
@@ -55,6 +61,10 @@
   {
    "by": "rudakvapil",
    "date": "2026-12-20"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
   }
  ]
 }

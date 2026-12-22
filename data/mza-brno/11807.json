@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "11807",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/11807",
+ "signature": "Kniha 10473",
+ "parish": "Kniha",
+ "records": {
+  "O": "1844–1945"
+ },
+ "points": [
+  {
+   "scan": 117,
+   "type": "O",
+   "year": 1852,
+   "by": "schranka"
+  },
+  {
+   "scan": 184,
+   "type": "O",
+   "year": 1877,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
+  }
+ ]
+}

@@ -7,21 +7,20 @@
  "signature": "167-4",
  "parish": "Úpice",
  "records": {
-  "N": "1733–1739"
+  "N": "1721–1739"
  },
  "points": [
+  {
+   "scan": 65,
+   "type": "N",
+   "year": 1721,
+   "by": "schranka"
+  },
   {
    "scan": 156,
    "type": "N",
    "year": 1733,
    "months": "II",
-   "by": "schranka"
-  },
-  {
-   "scan": 218,
-   "type": "N",
-   "year": 1739,
-   "months": "III",
    "by": "schranka"
   },
   {
@@ -37,6 +36,13 @@
    "year": 1736,
    "months": "IV",
    "by": "rudakvapil"
+  },
+  {
+   "scan": 218,
+   "type": "N",
+   "year": 1739,
+   "months": "III",
+   "by": "schranka"
   }
  ],
  "sources": [
@@ -47,6 +53,10 @@
   {
    "by": "rudakvapil",
    "date": "2026-12-20"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
   }
  ]
 }

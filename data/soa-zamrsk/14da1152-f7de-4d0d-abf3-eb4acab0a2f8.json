@@ -37,6 +37,12 @@
    "by": "bammalus"
   },
   {
+   "scan": 184,
+   "type": "N",
+   "year": 1748,
+   "by": "schranka"
+  },
+  {
    "scan": 185,
    "type": "N",
    "year": 1748,
@@ -185,6 +191,10 @@
   {
    "by": "rudakvapil",
    "date": "2026-12-20"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
   }
  ]
 }

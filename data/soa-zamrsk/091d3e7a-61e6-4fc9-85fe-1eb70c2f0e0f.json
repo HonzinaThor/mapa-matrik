@@ -126,6 +126,12 @@
    "by": "matriky-index"
   },
   {
+   "scan": 219,
+   "type": "O",
+   "year": 1744,
+   "by": "schranka"
+  },
+  {
    "scan": 230,
    "type": "O",
    "page": "450",
@@ -148,6 +154,10 @@
   {
    "by": "bammalus",
    "date": "2026-12-17"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
   }
  ]
 }

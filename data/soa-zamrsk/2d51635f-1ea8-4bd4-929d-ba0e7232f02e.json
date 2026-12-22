@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "2d51635f-1ea8-4bd4-929d-ba0e7232f02e",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/2d51635f-1ea8-4bd4-929d-ba0e7232f02e",
+ "signature": "Sbírka matrik Východočeského kraje",
+ "parish": "Sbírka matrik Východočeského kraje",
+ "records": {
+  "Z": "1911"
+ },
+ "points": [
+  {
+   "scan": 141,
+   "type": "Z",
+   "year": 1911,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
+  }
+ ],
+ "scans": 200
+}

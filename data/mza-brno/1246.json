@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "1246",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/1246",
+ "signature": "Kniha 13696",
+ "parish": "Kniha",
+ "records": {
+  "N": "1850–1868"
+ },
+ "points": [
+  {
+   "scan": 119,
+   "type": "N",
+   "year": 1852,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
+  }
+ ]
+}
