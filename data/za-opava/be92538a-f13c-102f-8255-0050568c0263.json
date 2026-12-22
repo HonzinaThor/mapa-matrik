@@ -1,0 +1,98 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be92538a-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be92538a-f13c-102f-8255-0050568c0263",
+ "signature": "VB XIII 3",
+ "parish": "Tršice",
+ "records": {
+  "N": "1784–1807"
+ },
+ "points": [
+  {
+   "scan": 3,
+   "type": "N",
+   "year": 1784,
+   "by": "schranka"
+  },
+  {
+   "scan": 3,
+   "type": "N",
+   "year": 1785,
+   "by": "schranka"
+  },
+  {
+   "scan": 7,
+   "type": "N",
+   "year": 1787,
+   "by": "schranka"
+  },
+  {
+   "scan": 9,
+   "type": "N",
+   "year": 1788,
+   "by": "schranka"
+  },
+  {
+   "scan": 11,
+   "type": "N",
+   "year": 1789,
+   "by": "schranka"
+  },
+  {
+   "scan": 12,
+   "type": "N",
+   "year": 1790,
+   "by": "schranka"
+  },
+  {
+   "scan": 15,
+   "type": "N",
+   "year": 1792,
+   "by": "schranka"
+  },
+  {
+   "scan": 19,
+   "type": "N",
+   "year": 1794,
+   "by": "schranka"
+  },
+  {
+   "scan": 21,
+   "type": "N",
+   "year": 1795,
+   "by": "schranka"
+  },
+  {
+   "scan": 25,
+   "type": "N",
+   "year": 1796,
+   "by": "schranka"
+  },
+  {
+   "scan": 27,
+   "type": "N",
+   "year": 1797,
+   "by": "schranka"
+  },
+  {
+   "scan": 28,
+   "type": "N",
+   "year": 1797,
+   "by": "schranka"
+  },
+  {
+   "scan": 29,
+   "type": "N",
+   "year": 1798,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
+  }
+ ]
+}

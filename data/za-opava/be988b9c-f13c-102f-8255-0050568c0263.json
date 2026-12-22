@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be988b9c-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be988b9c-f13c-102f-8255-0050568c0263",
+ "signature": "Př XVII 13",
+ "parish": "Vlkoš",
+ "records": {
+  "O": "1849–1907"
+ },
+ "points": [
+  {
+   "scan": 80,
+   "type": "O",
+   "year": 1897,
+   "by": "schranka"
+  },
+  {
+   "scan": 81,
+   "type": "O",
+   "year": 1898,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
+  }
+ ]
+}

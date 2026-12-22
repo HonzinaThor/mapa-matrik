@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "7520",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/7520",
+ "signature": "kniha č. 6477",
+ "parish": "Jihlava-sv. Jakub",
+ "records": {
+  "O": "1817–1834"
+ },
+ "points": [
+  {
+   "scan": 44,
+   "type": "O",
+   "year": 1820,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
+  }
+ ]
+}

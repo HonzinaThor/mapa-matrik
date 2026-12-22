@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "9531",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/9531",
+ "signature": "Zruč nad Sázavou 12",
+ "parish": "Zruč nad Sázavou",
+ "records": {
+  "O": "1830–1873"
+ },
+ "points": [
+  {
+   "scan": 24,
+   "type": "O",
+   "year": 1848,
+   "by": "schranka"
+  },
+  {
+   "scan": 137,
+   "type": "O",
+   "year": 1852,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
+  }
+ ],
+ "scans": 253
+}

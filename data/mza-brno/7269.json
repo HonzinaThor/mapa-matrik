@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "7269",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/7269",
+ "signature": "kniha č. 6411",
+ "parish": "Jihlava-sv. Jakub",
+ "records": {
+  "N": "1817–1826"
+ },
+ "points": [
+  {
+   "scan": 137,
+   "type": "N",
+   "year": 1821,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
+  }
+ ]
+}
