@@ -1,0 +1,98 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be94908c-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be94908c-f13c-102f-8255-0050568c0263",
+ "signature": "Př I 13",
+ "parish": "Přerov",
+ "records": {
+  "N": "1889–1897"
+ },
+ "points": [
+  {
+   "scan": 99,
+   "type": "N",
+   "year": 1890,
+   "by": "schranka"
+  },
+  {
+   "scan": 172,
+   "type": "N",
+   "year": 1891,
+   "by": "schranka"
+  },
+  {
+   "scan": 180,
+   "type": "N",
+   "year": 1891,
+   "by": "schranka"
+  },
+  {
+   "scan": 239,
+   "type": "N",
+   "year": 1891,
+   "by": "schranka"
+  },
+  {
+   "scan": 271,
+   "type": "N",
+   "year": 1892,
+   "by": "schranka"
+  },
+  {
+   "scan": 339,
+   "type": "N",
+   "year": 1893,
+   "by": "schranka"
+  },
+  {
+   "scan": 434,
+   "type": "N",
+   "year": 1894,
+   "by": "schranka"
+  },
+  {
+   "scan": 455,
+   "type": "N",
+   "year": 1894,
+   "by": "schranka"
+  },
+  {
+   "scan": 505,
+   "type": "N",
+   "year": 1895,
+   "by": "schranka"
+  },
+  {
+   "scan": 511,
+   "type": "N",
+   "year": 1895,
+   "by": "schranka"
+  },
+  {
+   "scan": 549,
+   "type": "N",
+   "year": 1895,
+   "by": "schranka"
+  },
+  {
+   "scan": 645,
+   "type": "N",
+   "year": 1896,
+   "by": "schranka"
+  },
+  {
+   "scan": 654,
+   "type": "N",
+   "year": 1896,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
+  }
+ ]
+}

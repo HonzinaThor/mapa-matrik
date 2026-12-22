@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be958c08-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be958c08-f13c-102f-8255-0050568c0263",
+ "signature": "L III 12",
+ "parish": "Dolní Újezd",
+ "records": {
+  "Z": "1788–1891"
+ },
+ "points": [
+  {
+   "scan": 31,
+   "type": "Z",
+   "year": 1837,
+   "by": "schranka"
+  },
+  {
+   "scan": 42,
+   "type": "Z",
+   "year": 1854,
+   "by": "schranka"
+  },
+  {
+   "scan": 42,
+   "type": "Z",
+   "year": 1855,
+   "by": "schranka"
+  },
+  {
+   "scan": 43,
+   "type": "Z",
+   "year": 1856,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
+  }
+ ]
+}

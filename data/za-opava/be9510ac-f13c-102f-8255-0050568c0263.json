@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be9510ac-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be9510ac-f13c-102f-8255-0050568c0263",
+ "signature": "L XVII 9",
+ "parish": "Velký Újezd",
+ "records": {
+  "N": "1784–1876"
+ },
+ "points": [
+  {
+   "scan": 56,
+   "type": "N",
+   "year": 1866,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
+  }
+ ]
+}
