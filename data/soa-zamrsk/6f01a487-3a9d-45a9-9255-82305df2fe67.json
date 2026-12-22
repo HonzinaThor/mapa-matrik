@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "6f01a487-3a9d-45a9-9255-82305df2fe67",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/6f01a487-3a9d-45a9-9255-82305df2fe67",
+ "signature": "20-18",
+ "parish": "Červený Kostelec",
+ "records": {
+  "O": "1824"
+ },
+ "points": [
+  {
+   "scan": 33,
+   "type": "O",
+   "year": 1824,
+   "months": "XI",
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
+  }
+ ],
+ "scans": 51,
+ "places": [
+  "Lhota za Červeným Kostelcem"
+ ],
+ "place_codes": {
+  "Lhota za Červeným Kostelcem": 21121
+ }
+}

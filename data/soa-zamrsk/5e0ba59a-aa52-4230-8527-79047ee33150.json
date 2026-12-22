@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "5e0ba59a-aa52-4230-8527-79047ee33150",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/5e0ba59a-aa52-4230-8527-79047ee33150",
+ "signature": "20-4100",
+ "parish": "Červený Kostelec",
+ "records": {
+  "O": "1843–1877"
+ },
+ "points": [
+  {
+   "scan": 9,
+   "type": "O",
+   "year": 1853,
+   "months": "X",
+   "by": "schranka"
+  },
+  {
+   "scan": 17,
+   "type": "O",
+   "year": 1868,
+   "months": "XI",
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
+  }
+ ],
+ "scans": 24,
+ "places": [
+  "Zábrodí"
+ ],
+ "place_codes": {
+  "Zábrodí": 189367
+ }
+}

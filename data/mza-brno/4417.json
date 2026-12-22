@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "4417",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/4417",
+ "signature": "1905",
+ "parish": "Těšany",
+ "records": {
+  "N": "1818–1862"
+ },
+ "points": [
+  {
+   "scan": 132,
+   "type": "N",
+   "year": 1850,
+   "months": "VII",
+   "by": "schranka"
+  },
+  {
+   "scan": 144,
+   "type": "N",
+   "year": 1853,
+   "months": "I",
+   "by": "schranka"
+  },
+  {
+   "scan": 165,
+   "type": "N",
+   "year": 1858,
+   "months": "III",
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
+  }
+ ],
+ "scans": 191,
+ "places": [
+  "Těšany"
+ ],
+ "place_codes": {
+  "Těšany": 166677
+ }
+}

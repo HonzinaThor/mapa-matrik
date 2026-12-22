@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "82d3e955-f63c-4250-96c1-795165e25a69",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/82d3e955-f63c-4250-96c1-795165e25a69",
+ "signature": "53-22",
+ "parish": "Hronov",
+ "records": {
+  "N": "1804–1831"
+ },
+ "points": [
+  {
+   "scan": 66,
+   "type": "N",
+   "year": 1823,
+   "months": "XI",
+   "by": "schranka"
+  },
+  {
+   "scan": 75,
+   "type": "N",
+   "year": 1826,
+   "months": "I",
+   "by": "schranka"
+  },
+  {
+   "scan": 87,
+   "type": "N",
+   "year": 1828,
+   "months": "X",
+   "by": "schranka"
+  },
+  {
+   "scan": 97,
+   "type": "N",
+   "year": 1831,
+   "months": "II",
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
+  }
+ ],
+ "scans": 121,
+ "places": [
+  "Velké Poříčí"
+ ],
+ "place_codes": {
+  "Velké Poříčí": 48429
+ }
+}

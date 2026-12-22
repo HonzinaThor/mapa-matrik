@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "9986",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/9986",
+ "signature": "1906",
+ "parish": "Těšany",
+ "records": {
+  "N": "1863–1909"
+ },
+ "points": [
+  {
+   "scan": 21,
+   "type": "N",
+   "year": 1867,
+   "months": "X",
+   "by": "schranka"
+  },
+  {
+   "scan": 86,
+   "type": "N",
+   "year": 1881,
+   "months": "XI",
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
+  }
+ ],
+ "scans": 208,
+ "places": [
+  "Těšany"
+ ],
+ "place_codes": {
+  "Těšany": 166677
+ }
+}

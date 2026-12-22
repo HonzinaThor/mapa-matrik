@@ -7,7 +7,7 @@
  "signature": "N Slavkov 1779–1793, kniha č. 13122",
  "parish": "Slavkov",
  "records": {
-  "N": "1787–1793"
+  "N": "1779–1793"
  },
  "points": [
   {
@@ -22,12 +22,23 @@
    "type": "N",
    "year": 1791,
    "by": "matriky-index"
+  },
+  {
+   "scan": 212,
+   "type": "N",
+   "year": 1793,
+   "months": "VIII",
+   "by": "schranka"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
   }
  ]
 }

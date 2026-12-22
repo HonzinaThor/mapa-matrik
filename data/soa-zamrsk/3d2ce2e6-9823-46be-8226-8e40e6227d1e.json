@@ -19,10 +19,24 @@
    "by": "bammalus"
   },
   {
+   "scan": 32,
+   "type": "O",
+   "year": 1753,
+   "months": "VI",
+   "by": "schranka"
+  },
+  {
    "scan": 76,
    "type": "O",
    "page": "143",
    "by": "vmachek"
+  },
+  {
+   "scan": 81,
+   "type": "Z",
+   "year": 1746,
+   "months": "I",
+   "by": "rudakvapil"
   },
   {
    "scan": 82,
@@ -41,13 +55,6 @@
    "type": "Z",
    "year": 1760,
    "by": "vmachek"
-  },
-  {
-   "scan": 81,
-   "type": "Z",
-   "year": 1746,
-   "months": "I",
-   "by": "rudakvapil"
   }
  ],
  "sources": [
@@ -66,6 +73,10 @@
   {
    "by": "rudakvapil",
    "date": "2026-12-20"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
   }
  ]
 }
