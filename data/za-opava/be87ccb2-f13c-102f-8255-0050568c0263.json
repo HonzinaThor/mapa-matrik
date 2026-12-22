@@ -11,10 +11,70 @@
  },
  "points": [
   {
+   "scan": 1,
+   "type": "O",
+   "year": 1807,
+   "months": "I–IV",
+   "page": "1",
+   "by": "schranka"
+  },
+  {
+   "scan": 2,
+   "type": "O",
+   "year": 1807,
+   "year_to": 1808,
+   "months": "IV–II",
+   "page": "2–3",
+   "by": "schranka"
+  },
+  {
+   "scan": 3,
+   "type": "O",
+   "year": 1808,
+   "months": "II–XI",
+   "page": "4–5",
+   "by": "schranka"
+  },
+  {
+   "scan": 4,
+   "type": "O",
+   "year": 1808,
+   "year_to": 1809,
+   "months": "XI–XI",
+   "page": "6–7",
+   "by": "schranka"
+  },
+  {
    "scan": 5,
    "type": "O",
    "year": 1810,
    "page": "8–9",
+   "by": "schranka"
+  },
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1811,
+   "months": "II–VIII",
+   "page": "10–11",
+   "by": "schranka"
+  },
+  {
+   "scan": 7,
+   "type": "O",
+   "year": 1811,
+   "year_to": 1813,
+   "months": "IX–I",
+   "page": "12–13",
+   "by": "schranka"
+  },
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1813,
+   "year_to": 1814,
+   "months": "II–XI",
+   "page": "14–15",
    "by": "schranka"
   },
   {

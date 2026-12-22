@@ -91,6 +91,96 @@
    "year": 1789,
    "year_to": 1790,
    "by": "schranka"
+  },
+  {
+   "scan": 131,
+   "type": "O",
+   "year": 1792,
+   "year_to": 1793,
+   "months": "II–IX",
+   "page": "10–11",
+   "by": "schranka"
+  },
+  {
+   "scan": 132,
+   "type": "O",
+   "year": 1793,
+   "year_to": 1795,
+   "months": "IX–II",
+   "page": "12–13",
+   "by": "schranka"
+  },
+  {
+   "scan": 133,
+   "type": "O",
+   "year": 1795,
+   "year_to": 1797,
+   "months": "V–V",
+   "page": "14–15",
+   "by": "schranka"
+  },
+  {
+   "scan": 134,
+   "type": "O",
+   "year": 1797,
+   "year_to": 1798,
+   "months": "V–X",
+   "page": "16–17",
+   "by": "schranka"
+  },
+  {
+   "scan": 135,
+   "type": "O",
+   "year": 1798,
+   "year_to": 1799,
+   "months": "X–X",
+   "page": "18–19",
+   "by": "schranka"
+  },
+  {
+   "scan": 136,
+   "type": "O",
+   "year": 1800,
+   "year_to": 1801,
+   "months": "I–VII",
+   "page": "20–21",
+   "by": "schranka"
+  },
+  {
+   "scan": 137,
+   "type": "O",
+   "year": 1801,
+   "year_to": 1802,
+   "months": "IX–V",
+   "page": "22–23",
+   "by": "schranka"
+  },
+  {
+   "scan": 138,
+   "type": "O",
+   "year": 1802,
+   "year_to": 1803,
+   "months": "VI–IX",
+   "page": "24–25",
+   "by": "schranka"
+  },
+  {
+   "scan": 139,
+   "type": "O",
+   "year": 1803,
+   "year_to": 1804,
+   "months": "IX–VII",
+   "page": "26–27",
+   "by": "schranka"
+  },
+  {
+   "scan": 140,
+   "type": "O",
+   "year": 1805,
+   "months": "I–X",
+   "page": "27–28",
+   "note": "číslo strany 27 je v knize dvakrát (také na snímku 139)",
+   "by": "schranka"
   }
  ],
  "sources": [
