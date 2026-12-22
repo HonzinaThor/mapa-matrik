@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3966",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3966",
+ "signature": "kniha č. 4157",
+ "parish": "Zlín",
+ "records": {
+  "N": "1829–1856"
+ },
+ "points": [
+  {
+   "scan": 13,
+   "type": "N",
+   "year": 1830,
+   "by": "schranka"
+  },
+  {
+   "scan": 33,
+   "type": "N",
+   "year": 1834,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
+  }
+ ]
+}

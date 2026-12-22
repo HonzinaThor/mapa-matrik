@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be987788-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be987788-f13c-102f-8255-0050568c0263",
+ "signature": "Př I 36",
+ "parish": "Přerov",
+ "records": {
+  "N": "1898–1902"
+ },
+ "points": [
+  {
+   "scan": 482,
+   "type": "N",
+   "year": 1901,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
+  }
+ ]
+}

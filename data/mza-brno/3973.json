@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3973",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3973",
+ "signature": "kniha č. 4184",
+ "parish": "Zlín",
+ "records": {
+  "O": "1784–1861"
+ },
+ "points": [
+  {
+   "scan": 21,
+   "type": "O",
+   "year": 1802,
+   "by": "schranka"
+  },
+  {
+   "scan": 35,
+   "type": "O",
+   "year": 1817,
+   "by": "schranka"
+  },
+  {
+   "scan": 116,
+   "type": "O",
+   "year": 1854,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
+  }
+ ]
+}

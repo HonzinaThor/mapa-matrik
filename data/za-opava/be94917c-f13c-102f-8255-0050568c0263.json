@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be94917c-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be94917c-f13c-102f-8255-0050568c0263",
+ "signature": "Př I 10",
+ "parish": "Přerov",
+ "records": {
+  "N": "1872–1878"
+ },
+ "points": [
+  {
+   "scan": 154,
+   "type": "N",
+   "year": 1874,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
+  }
+ ]
+}
