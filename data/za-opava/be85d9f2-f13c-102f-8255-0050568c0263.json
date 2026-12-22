@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be85d9f2-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be85d9f2-f13c-102f-8255-0050568c0263",
+ "signature": "P II 1",
+ "parish": "Albrechtičky",
+ "records": {
+  "N": "1784–1817"
+ },
+ "points": [
+  {
+   "scan": 2,
+   "type": "N",
+   "year": 1784,
+   "page": "2–3",
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
+  }
+ ],
+ "places": [
+  "Albrechtičky",
+  "Nová Horka"
+ ],
+ "place_codes": {
+  "Albrechtičky": 302,
+  "Nová Horka": 311
+ }
+}

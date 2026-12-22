@@ -1,0 +1,64 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be8725be-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be8725be-f13c-102f-8255-0050568c0263",
+ "signature": "NJ IV 4",
+ "parish": "Hukovice",
+ "records": {
+  "O": "1784–1897"
+ },
+ "points": [
+  {
+   "scan": 4,
+   "type": "O",
+   "year": 1791,
+   "year_to": 1794,
+   "page": "6–7",
+   "by": "schranka"
+  },
+  {
+   "scan": 19,
+   "type": "O",
+   "year": 1831,
+   "year_to": 1832,
+   "page": "36–37",
+   "by": "schranka"
+  },
+  {
+   "scan": 23,
+   "type": "O",
+   "year": 1838,
+   "year_to": 1839,
+   "page": "44–45",
+   "by": "schranka"
+  },
+  {
+   "scan": 48,
+   "type": "O",
+   "year": 1878,
+   "page": "93–94",
+   "by": "schranka"
+  },
+  {
+   "scan": 74,
+   "type": "O",
+   "year": 1894,
+   "page": "143",
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
+  }
+ ],
+ "places": [
+  "Hukovice"
+ ],
+ "place_codes": {
+  "Hukovice": 49271
+ }
+}

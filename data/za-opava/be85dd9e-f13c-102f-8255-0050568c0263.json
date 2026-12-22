@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be85dd9e-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be85dd9e-f13c-102f-8255-0050568c0263",
+ "signature": "P II 9",
+ "parish": "Albrechtičky",
+ "records": {
+  "Z": "1829–1864"
+ },
+ "points": [
+  {
+   "scan": 6,
+   "type": "Z",
+   "year": 1834,
+   "page": "10–11",
+   "by": "schranka"
+  },
+  {
+   "scan": 19,
+   "type": "Z",
+   "year": 1847,
+   "page": "36–37",
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
+  }
+ ],
+ "places": [
+  "Albrechtičky"
+ ],
+ "place_codes": {
+  "Albrechtičky": 302
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be863712-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be863712-f13c-102f-8255-0050568c0263",
+ "signature": "P XIV 8",
+ "parish": "Kateřinice",
+ "records": {
+  "N": "1831–1874"
+ },
+ "points": [
+  {
+   "scan": 42,
+   "type": "N",
+   "year": 1853,
+   "year_to": 1854,
+   "page": "215–216",
+   "by": "schranka"
+  },
+  {
+   "scan": 59,
+   "type": "N",
+   "year": 1859,
+   "page": "249–250",
+   "by": "schranka"
+  },
+  {
+   "scan": 84,
+   "type": "N",
+   "year": 1866,
+   "page": "299–300",
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
+  }
+ ],
+ "places": [
+  "Kateřinice"
+ ],
+ "place_codes": {
+  "Kateřinice": 64483
+ }
+}

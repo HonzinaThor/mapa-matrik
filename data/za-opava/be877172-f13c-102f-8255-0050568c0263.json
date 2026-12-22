@@ -18,16 +18,130 @@
  },
  "points": [
   {
+   "scan": 24,
+   "type": "N",
+   "year": 1812,
+   "year_to": 1813,
+   "months": "IX–IV",
+   "by": "schranka"
+  },
+  {
+   "scan": 25,
+   "type": "N",
+   "year": 1813,
+   "months": "IV–VIII",
+   "page": "48–49",
+   "by": "schranka"
+  },
+  {
+   "scan": 26,
+   "type": "N",
+   "year": 1813,
+   "months": "VIII–XII",
+   "by": "schranka"
+  },
+  {
+   "scan": 27,
+   "type": "N",
+   "year": 1814,
+   "months": "I–VIII",
+   "by": "schranka"
+  },
+  {
+   "scan": 28,
+   "type": "N",
+   "year": 1814,
+   "year_to": 1815,
+   "months": "IX–V",
+   "by": "schranka"
+  },
+  {
+   "scan": 29,
+   "type": "N",
+   "year": 1815,
+   "months": "V–XII",
+   "by": "schranka"
+  },
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1816,
+   "months": "I–VII",
+   "page": "58–59",
+   "by": "schranka"
+  },
+  {
+   "scan": 31,
+   "type": "N",
+   "year": 1816,
+   "months": "VIII–XII",
+   "by": "schranka"
+  },
+  {
+   "scan": 32,
+   "type": "N",
+   "year": 1817,
+   "by": "schranka"
+  },
+  {
+   "scan": 66,
+   "type": "N",
+   "year": 1838,
+   "year_to": 1839,
+   "page": "130–131",
+   "by": "schranka"
+  },
+  {
+   "scan": 67,
+   "type": "N",
+   "year": 1839,
+   "months": "VII–XI",
+   "by": "schranka"
+  },
+  {
+   "scan": 68,
+   "type": "N",
+   "year": 1839,
+   "year_to": 1840,
+   "months": "XI–IV",
+   "by": "schranka"
+  },
+  {
+   "scan": 69,
+   "type": "N",
+   "year": 1840,
+   "months": "V–X",
+   "by": "schranka"
+  },
+  {
+   "scan": 75,
+   "type": "N",
+   "year": 1842,
+   "months": "IX",
+   "by": "schranka"
+  },
+  {
    "scan": 99,
    "type": "N",
    "year": 1850,
    "by": "O-Palda"
+  },
+  {
+   "scan": 130,
+   "type": "N",
+   "year": 1858,
+   "months": "XII",
+   "by": "schranka"
   }
  ],
  "sources": [
   {
    "by": "O-Palda",
    "date": "2026-12-20"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
   }
  ]
 }
