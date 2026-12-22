@@ -1,0 +1,53 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "24b59355-9a65-4277-bc18-e0a0f0e16fee",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/24b59355-9a65-4277-bc18-e0a0f0e16fee",
+ "signature": "Sbírka matrik Východočeského kraje",
+ "parish": "Sbírka matrik Východočeského kraje",
+ "records": {
+  "O": "1789–1816",
+  "N": "1796",
+  "Z": "1808–1813"
+ },
+ "points": [
+  {
+   "scan": 12,
+   "type": "N",
+   "year": 1796,
+   "by": "schranka"
+  },
+  {
+   "scan": 26,
+   "type": "O",
+   "year": 1789,
+   "by": "schranka"
+  },
+  {
+   "scan": 34,
+   "type": "O",
+   "year": 1816,
+   "by": "schranka"
+  },
+  {
+   "scan": 42,
+   "type": "Z",
+   "year": 1808,
+   "by": "schranka"
+  },
+  {
+   "scan": 45,
+   "type": "Z",
+   "year": 1813,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
+  }
+ ],
+ "scans": 48
+}

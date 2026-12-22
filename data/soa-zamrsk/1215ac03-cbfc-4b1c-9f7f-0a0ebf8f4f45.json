@@ -598,6 +598,12 @@
    "year": 1780,
    "year_to": 1781,
    "by": "pe-pan"
+  },
+  {
+   "scan": 487,
+   "type": "O",
+   "year": 1795,
+   "by": "schranka"
   }
  ],
  "sources": [
@@ -612,6 +618,10 @@
   {
    "by": "bammalus",
    "date": "2026-12-17"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
   }
  ]
 }
