@@ -8,7 +8,8 @@
  "parish": "Kniha",
  "records": {
   "N": "1813–1842",
-  "O": "1842"
+  "O": "1842",
+  "Z": "1832"
  },
  "points": [
   {
@@ -27,6 +28,12 @@
    "scan": 85,
    "type": "O",
    "year": 1842,
+   "by": "schranka"
+  },
+  {
+   "scan": 114,
+   "type": "Z",
+   "year": 1832,
    "by": "schranka"
   }
  ],
