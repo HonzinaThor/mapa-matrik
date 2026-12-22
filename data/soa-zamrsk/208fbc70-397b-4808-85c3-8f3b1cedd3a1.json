@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "208fbc70-397b-4808-85c3-8f3b1cedd3a1",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/208fbc70-397b-4808-85c3-8f3b1cedd3a1",
+ "signature": "Sbírka matrik Východočeského kraje",
+ "parish": "Sbírka matrik Východočeského kraje",
+ "records": {
+  "O": "1905"
+ },
+ "points": [
+  {
+   "scan": 123,
+   "type": "O",
+   "year": 1905,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
+  }
+ ],
+ "scans": 162
+}

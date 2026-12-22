@@ -17,6 +17,12 @@
  "scans": 284,
  "points": [
   {
+   "scan": 34,
+   "type": "N",
+   "year": 1762,
+   "by": "schranka"
+  },
+  {
    "scan": 37,
    "type": "N",
    "year": 1765,
@@ -80,6 +86,12 @@
    "by": "lukinslezak"
   },
   {
+   "scan": 90,
+   "type": "O",
+   "year": 1759,
+   "by": "schranka"
+  },
+  {
    "scan": 91,
    "type": "O",
    "year": 1760,
@@ -94,6 +106,12 @@
    "by": "lukinslezak"
   },
   {
+   "scan": 102,
+   "type": "O",
+   "year": 1769,
+   "by": "schranka"
+  },
+  {
    "scan": 104,
    "type": "O",
    "year": 1770,
@@ -101,11 +119,29 @@
    "by": "matriky-index"
   },
   {
+   "scan": 106,
+   "type": "O",
+   "year": 1773,
+   "by": "schranka"
+  },
+  {
+   "scan": 114,
+   "type": "O",
+   "year": 1780,
+   "by": "schranka"
+  },
+  {
    "scan": 116,
    "type": "O",
    "year": 1781,
    "months": "II",
    "by": "matriky-index"
+  },
+  {
+   "scan": 119,
+   "type": "O",
+   "year": 1782,
+   "by": "schranka"
   },
   {
    "scan": 153,
@@ -164,6 +200,10 @@
   {
    "by": "lukinslezak",
    "date": "2026-12-21"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-22"
   }
  ]
 }
