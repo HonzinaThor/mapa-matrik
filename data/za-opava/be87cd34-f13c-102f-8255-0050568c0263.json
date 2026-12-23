@@ -110,6 +110,56 @@
    "by": "schranka"
   },
   {
+   "scan": 14,
+   "type": "Z",
+   "year": 1813,
+   "months": "I–VII",
+   "page": "26–27",
+   "by": "schranka"
+  },
+  {
+   "scan": 15,
+   "type": "Z",
+   "year": 1813,
+   "months": "VIII–XII",
+   "page": "28–29",
+   "by": "schranka"
+  },
+  {
+   "scan": 16,
+   "type": "Z",
+   "year": 1813,
+   "year_to": 1814,
+   "months": "XII–III",
+   "page": "30–31",
+   "by": "schranka"
+  },
+  {
+   "scan": 17,
+   "type": "Z",
+   "year": 1814,
+   "months": "III–XII",
+   "page": "32–33",
+   "by": "schranka"
+  },
+  {
+   "scan": 18,
+   "type": "Z",
+   "year": 1814,
+   "year_to": 1815,
+   "months": "XII–VI",
+   "page": "34–35",
+   "by": "schranka"
+  },
+  {
+   "scan": 19,
+   "type": "Z",
+   "year": 1815,
+   "months": "VI–XII",
+   "page": "36–37",
+   "by": "schranka"
+  },
+  {
    "scan": 20,
    "type": "Z",
    "year": 1815,
@@ -166,6 +216,10 @@
   {
    "by": "schranka",
    "date": "2026-12-22"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-23"
   }
  ],
  "places": [
