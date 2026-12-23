@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6061",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6061",
+ "signature": "N Rozstání 1786–1797",
+ "parish": "N Rozstání 1786–1797",
+ "records": {
+  "N": "1786–1797"
+ },
+ "points": [
+  {
+   "scan": 11,
+   "type": "N",
+   "year": 1791,
+   "by": "schranka"
+  },
+  {
+   "scan": 12,
+   "type": "N",
+   "year": 1791,
+   "by": "schranka"
+  },
+  {
+   "scan": 16,
+   "type": "N",
+   "year": 1794,
+   "by": "schranka"
+  },
+  {
+   "scan": 18,
+   "type": "N",
+   "year": 1795,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-23"
+  }
+ ]
+}

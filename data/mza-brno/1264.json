@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "1264",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/1264",
+ "signature": "O Dědice 1784–1809",
+ "parish": "O Dědice 1784–1809",
+ "records": {
+  "O": "1787–1806"
+ },
+ "points": [
+  {
+   "scan": 81,
+   "type": "O",
+   "year": 1787,
+   "by": "schranka"
+  },
+  {
+   "scan": 86,
+   "type": "O",
+   "year": 1795,
+   "by": "schranka"
+  },
+  {
+   "scan": 94,
+   "type": "O",
+   "year": 1806,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-23"
+  }
+ ]
+}

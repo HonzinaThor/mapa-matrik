@@ -39,6 +39,12 @@
    "by": "xerus"
   },
   {
+   "scan": 53,
+   "type": "O",
+   "year": 1823,
+   "by": "schranka"
+  },
+  {
    "scan": 115,
    "type": "O",
    "year": 1802,
@@ -49,6 +55,12 @@
    "type": "O",
    "year": 1818,
    "by": "xerus"
+  },
+  {
+   "scan": 121,
+   "type": "O",
+   "year": 1817,
+   "by": "schranka"
   },
   {
    "scan": 132,
@@ -73,6 +85,10 @@
   {
    "by": "xerus",
    "date": "2026-12-20"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-23"
   }
  ]
 }

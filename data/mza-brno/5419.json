@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "5419",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/5419",
+ "signature": "N Želetice 1823–1857",
+ "parish": "N Želetice 1823–1857",
+ "records": {
+  "N": "1825–1852"
+ },
+ "points": [
+  {
+   "scan": 4,
+   "type": "N",
+   "year": 1825,
+   "by": "schranka"
+  },
+  {
+   "scan": 44,
+   "type": "N",
+   "year": 1852,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-23"
+  }
+ ]
+}

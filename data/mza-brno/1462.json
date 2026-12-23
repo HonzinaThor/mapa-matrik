@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "1462",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/1462",
+ "signature": "O Krásensko 1810–1828",
+ "parish": "O Krásensko 1810–1828",
+ "records": {
+  "O": "1810–1828"
+ },
+ "points": [
+  {
+   "scan": 7,
+   "type": "O",
+   "year": 1818,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-23"
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be88c072-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be88c072-f13c-102f-8255-0050568c0263",
+ "signature": "N",
+ "parish": "N",
+ "records": {
+  "N": "1794–1833"
+ },
+ "points": [
+  {
+   "scan": 25,
+   "type": "N",
+   "year": 1800,
+   "by": "schranka"
+  },
+  {
+   "scan": 129,
+   "type": "N",
+   "year": 1794,
+   "by": "schranka"
+  },
+  {
+   "scan": 132,
+   "type": "N",
+   "year": 1796,
+   "by": "schranka"
+  },
+  {
+   "scan": 136,
+   "type": "N",
+   "year": 1799,
+   "by": "schranka"
+  },
+  {
+   "scan": 166,
+   "type": "N",
+   "year": 1818,
+   "by": "schranka"
+  },
+  {
+   "scan": 180,
+   "type": "N",
+   "year": 1823,
+   "by": "schranka"
+  },
+  {
+   "scan": 185,
+   "type": "N",
+   "year": 1824,
+   "by": "schranka"
+  },
+  {
+   "scan": 191,
+   "type": "N",
+   "year": 1827,
+   "by": "schranka"
+  },
+  {
+   "scan": 193,
+   "type": "N",
+   "year": 1828,
+   "by": "schranka"
+  },
+  {
+   "scan": 201,
+   "type": "N",
+   "year": 1830,
+   "by": "schranka"
+  },
+  {
+   "scan": 211,
+   "type": "N",
+   "year": 1833,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-23"
+  }
+ ]
+}

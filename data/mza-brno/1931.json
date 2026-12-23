@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "1931",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/1931",
+ "signature": "Z Rychtářov 1855–1903",
+ "parish": "Z Rychtářov 1855–1903",
+ "records": {
+  "Z": "1875"
+ },
+ "points": [
+  {
+   "scan": 21,
+   "type": "Z",
+   "year": 1875,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-23"
+  }
+ ]
+}

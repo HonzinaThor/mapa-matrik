@@ -8,20 +8,42 @@
  "parish": "Studnice",
  "district": "Vyškov",
  "records": {
-  "O": "1795"
+  "O": "1784–1828"
  },
  "points": [
+  {
+   "scan": 2,
+   "type": "O",
+   "year": 1785,
+   "by": "schranka"
+  },
   {
    "scan": 8,
    "type": "O",
    "year": 1795,
    "by": "xerus"
+  },
+  {
+   "scan": 14,
+   "type": "O",
+   "year": 1806,
+   "by": "schranka"
+  },
+  {
+   "scan": 26,
+   "type": "O",
+   "year": 1819,
+   "by": "schranka"
   }
  ],
  "sources": [
   {
    "by": "xerus",
    "date": "2026-12-20"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-23"
   }
  ]
 }

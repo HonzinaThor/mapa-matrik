@@ -22,11 +22,23 @@
   "Odrůvky": 158593
  },
  "records": {
-  "N": "1768–1776",
-  "O": "1768–1776",
+  "N": "1764–1780",
+  "O": "1764–1776",
   "Z": "1768–1776"
  },
  "points": [
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1764,
+   "by": "schranka"
+  },
+  {
+   "scan": 13,
+   "type": "N",
+   "year": 1767,
+   "by": "schranka"
+  },
   {
    "scan": 17,
    "type": "N",
@@ -38,6 +50,18 @@
    "type": "N",
    "year": 1773,
    "by": "xerus"
+  },
+  {
+   "scan": 21,
+   "type": "N",
+   "year": 1780,
+   "by": "schranka"
+  },
+  {
+   "scan": 31,
+   "type": "O",
+   "year": 1764,
+   "by": "schranka"
   },
   {
    "scan": 32,
@@ -62,6 +86,10 @@
   {
    "by": "xerus",
    "date": "2026-12-20"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-23"
   }
  ]
 }

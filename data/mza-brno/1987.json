@@ -8,9 +8,21 @@
  "parish": "Studnice",
  "district": "Vyškov",
  "records": {
-  "N": "1800"
+  "N": "1784–1808"
  },
  "points": [
+  {
+   "scan": 19,
+   "type": "N",
+   "year": 1793,
+   "by": "schranka"
+  },
+  {
+   "scan": 23,
+   "type": "N",
+   "year": 1795,
+   "by": "schranka"
+  },
   {
    "scan": 33,
    "type": "N",
@@ -22,6 +34,10 @@
   {
    "by": "xerus",
    "date": "2026-12-20"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-23"
   }
  ]
 }

@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6063",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6063",
+ "signature": "N Rozstání 1816–1840",
+ "parish": "N Rozstání 1816–1840",
+ "records": {
+  "N": "1816–1840"
+ },
+ "points": [
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1818,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-23"
+  }
+ ]
+}

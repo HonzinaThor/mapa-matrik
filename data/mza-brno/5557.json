@@ -33,6 +33,12 @@
  },
  "points": [
   {
+   "scan": 20,
+   "type": "N",
+   "year": 1831,
+   "by": "schranka"
+  },
+  {
    "scan": 102,
    "type": "N",
    "year": 1820,
@@ -49,6 +55,10 @@
   {
    "by": "xerus",
    "date": "2026-12-20"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-23"
   }
  ]
 }

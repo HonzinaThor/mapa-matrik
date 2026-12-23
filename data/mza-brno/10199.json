@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "10199",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/10199",
+ "signature": "Z Rousínov 1868–1932",
+ "parish": "Z Rousínov 1868–1932",
+ "records": {
+  "Z": "1882"
+ },
+ "points": [
+  {
+   "scan": 28,
+   "type": "Z",
+   "year": 1882,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-23"
+  }
+ ]
+}
