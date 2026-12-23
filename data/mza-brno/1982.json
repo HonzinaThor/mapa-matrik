@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "1982",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/1982",
+ "signature": "N/O/Z Studnice 1731–1757",
+ "parish": "N/O/Z Studnice 1731–1757",
+ "records": {
+  "N": "1736"
+ },
+ "points": [
+  {
+   "scan": 7,
+   "type": "N",
+   "year": 1736,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-23"
+  }
+ ]
+}

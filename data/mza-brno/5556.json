@@ -40,6 +40,18 @@
    "by": "pe-pan"
   },
   {
+   "scan": 182,
+   "type": "N",
+   "year": 1795,
+   "by": "schranka"
+  },
+  {
+   "scan": 188,
+   "type": "N",
+   "year": 1799,
+   "by": "schranka"
+  },
+  {
    "scan": 214,
    "type": "N",
    "year": 1818,
@@ -60,6 +72,10 @@
   {
    "by": "xerus",
    "date": "2026-12-20"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-23"
   }
  ]
 }

@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be88cc34-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be88cc34-f13c-102f-8255-0050568c0263",
+ "signature": "N Baška",
+ "parish": "N Baška",
+ "records": {
+  "N": "1759–1783"
+ },
+ "points": [
+  {
+   "scan": 16,
+   "type": "N",
+   "year": 1760,
+   "by": "schranka"
+  },
+  {
+   "scan": 43,
+   "type": "N",
+   "year": 1763,
+   "by": "schranka"
+  },
+  {
+   "scan": 117,
+   "type": "N",
+   "year": 1772,
+   "by": "schranka"
+  },
+  {
+   "scan": 148,
+   "type": "N",
+   "year": 1777,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-23"
+  }
+ ]
+}
