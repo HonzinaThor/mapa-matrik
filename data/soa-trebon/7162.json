@@ -15,12 +15,22 @@
    "type": "N",
    "year": 1804,
    "by": "schranka"
+  },
+  {
+   "scan": 88,
+   "type": "N",
+   "year": 1794,
+   "by": "schranka"
   }
  ],
  "sources": [
   {
    "by": "schranka",
    "date": "2026-11-25"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-23"
   }
  ]
 }

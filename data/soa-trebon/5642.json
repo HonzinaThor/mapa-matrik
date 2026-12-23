@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "5642",
+ "url": "https://digi.ceskearchivy.cz/5642",
+ "signature": "Mladá Vožice 15",
+ "parish": "Mladá Vožice",
+ "records": {
+  "N": "1785–1836"
+ },
+ "points": [
+  {
+   "scan": 23,
+   "type": "N",
+   "year": 1785,
+   "by": "schranka"
+  },
+  {
+   "scan": 42,
+   "type": "N",
+   "year": 1812,
+   "by": "schranka"
+  },
+  {
+   "scan": 46,
+   "type": "N",
+   "year": 1819,
+   "by": "schranka"
+  },
+  {
+   "scan": 49,
+   "type": "N",
+   "year": 1822,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-23"
+  }
+ ]
+}

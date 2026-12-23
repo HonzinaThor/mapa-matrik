@@ -1,0 +1,45 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "5535",
+ "url": "https://digi.ceskearchivy.cz/5535/1",
+ "signature": "Milevsko 3",
+ "parish": "Milevsko",
+ "records": {
+  "O": "1702–1733",
+  "N": "1693–1721"
+ },
+ "points": [
+  {
+   "scan": 9,
+   "type": "N",
+   "year": 1693,
+   "by": "schranka"
+  },
+  {
+   "scan": 161,
+   "type": "N",
+   "year": 1721,
+   "by": "schranka"
+  },
+  {
+   "scan": 338,
+   "type": "O",
+   "year": 1702,
+   "by": "schranka"
+  },
+  {
+   "scan": 387,
+   "type": "O",
+   "year": 1733,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-23"
+  }
+ ]
+}

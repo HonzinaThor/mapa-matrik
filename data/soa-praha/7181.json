@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "7181",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/7181",
+ "signature": "Kováry 18",
+ "parish": "Kováry",
+ "records": {
+  "N": "1869"
+ },
+ "points": [
+  {
+   "scan": 61,
+   "type": "N",
+   "year": 1869,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-23"
+  }
+ ]
+}

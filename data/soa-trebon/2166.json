@@ -1,0 +1,100 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "2166",
+ "url": "https://digi.ceskearchivy.cz/2166/1",
+ "signature": "Bernartice 2",
+ "parish": "Bernartice",
+ "records": {
+  "N": "1711–1728",
+  "O": "1715–1730",
+  "Z": "1711–1718"
+ },
+ "points": [
+  {
+   "scan": 9,
+   "type": "N",
+   "year": 1711,
+   "by": "schranka"
+  },
+  {
+   "scan": 58,
+   "type": "N",
+   "year": 1718,
+   "by": "schranka"
+  },
+  {
+   "scan": 81,
+   "type": "N",
+   "year": 1721,
+   "by": "schranka"
+  },
+  {
+   "scan": 111,
+   "type": "N",
+   "year": 1723,
+   "by": "schranka"
+  },
+  {
+   "scan": 128,
+   "type": "N",
+   "year": 1725,
+   "by": "schranka"
+  },
+  {
+   "scan": 138,
+   "type": "N",
+   "year": 1727,
+   "by": "schranka"
+  },
+  {
+   "scan": 142,
+   "type": "N",
+   "year": 1728,
+   "by": "schranka"
+  },
+  {
+   "scan": 185,
+   "type": "O",
+   "year": 1715,
+   "by": "schranka"
+  },
+  {
+   "scan": 199,
+   "type": "O",
+   "year": 1720,
+   "by": "schranka"
+  },
+  {
+   "scan": 221,
+   "type": "O",
+   "year": 1730,
+   "by": "schranka"
+  },
+  {
+   "scan": 225,
+   "type": "Z",
+   "year": 1711,
+   "by": "schranka"
+  },
+  {
+   "scan": 228,
+   "type": "Z",
+   "year": 1714,
+   "by": "schranka"
+  },
+  {
+   "scan": 235,
+   "type": "Z",
+   "year": 1718,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-23"
+  }
+ ]
+}

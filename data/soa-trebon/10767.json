@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "10767",
+ "url": "https://digi.ceskearchivy.cz/10767",
+ "signature": "Mladá Vožice 23A",
+ "parish": "Mladá Vožice",
+ "records": {
+  "Z": "1871–1941"
+ },
+ "points": [
+  {
+   "scan": 84,
+   "type": "Z",
+   "year": 1894,
+   "by": "schranka"
+  },
+  {
+   "scan": 92,
+   "type": "Z",
+   "year": 1903,
+   "by": "schranka"
+  },
+  {
+   "scan": 98,
+   "type": "Z",
+   "year": 1911,
+   "by": "schranka"
+  },
+  {
+   "scan": 284,
+   "type": "Z",
+   "year": 1936,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-23"
+  }
+ ]
+}

@@ -8,7 +8,8 @@
  "parish": "Bernartice 3",
  "records": {
   "N": "1732–1752",
-  "O": "1736"
+  "O": "1735–1749",
+  "Z": "1735–1742"
  },
  "points": [
   {
@@ -19,6 +20,36 @@
    "by": "matriky-index"
   },
   {
+   "scan": 22,
+   "type": "N",
+   "year": 1735,
+   "by": "schranka"
+  },
+  {
+   "scan": 34,
+   "type": "N",
+   "year": 1738,
+   "by": "schranka"
+  },
+  {
+   "scan": 53,
+   "type": "N",
+   "year": 1741,
+   "by": "schranka"
+  },
+  {
+   "scan": 59,
+   "type": "N",
+   "year": 1742,
+   "by": "schranka"
+  },
+  {
+   "scan": 71,
+   "type": "N",
+   "year": 1744,
+   "by": "schranka"
+  },
+  {
    "scan": 81,
    "type": "N",
    "year": 1746,
@@ -26,17 +57,75 @@
    "by": "matriky-index"
   },
   {
+   "scan": 82,
+   "type": "N",
+   "year": 1746,
+   "by": "schranka"
+  },
+  {
+   "scan": 98,
+   "type": "N",
+   "year": 1749,
+   "by": "schranka"
+  },
+  {
+   "scan": 123,
+   "type": "O",
+   "year": 1735,
+   "by": "schranka"
+  },
+  {
    "scan": 126,
    "type": "O",
    "year": 1736,
    "months": "IV",
    "by": "matriky-index"
+  },
+  {
+   "scan": 132,
+   "type": "O",
+   "year": 1740,
+   "by": "schranka"
+  },
+  {
+   "scan": 145,
+   "type": "O",
+   "year": 1749,
+   "by": "schranka"
+  },
+  {
+   "scan": 159,
+   "type": "Z",
+   "year": 1735,
+   "by": "schranka"
+  },
+  {
+   "scan": 164,
+   "type": "Z",
+   "year": 1738,
+   "by": "schranka"
+  },
+  {
+   "scan": 167,
+   "type": "Z",
+   "year": 1740,
+   "by": "schranka"
+  },
+  {
+   "scan": 173,
+   "type": "Z",
+   "year": 1742,
+   "by": "schranka"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-11-15"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-23"
   }
  ]
 }
