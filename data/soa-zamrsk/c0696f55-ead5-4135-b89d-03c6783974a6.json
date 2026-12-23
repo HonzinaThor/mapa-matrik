@@ -16,12 +16,22 @@
    "year": 1827,
    "months": "XI",
    "by": "schranka"
+  },
+  {
+   "scan": 19,
+   "type": "Z",
+   "year": 1831,
+   "by": "schranka"
   }
  ],
  "sources": [
   {
    "by": "schranka",
    "date": "2026-12-22"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-23"
   }
  ],
  "scans": 49,

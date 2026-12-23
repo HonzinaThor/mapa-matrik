@@ -88,6 +88,18 @@
    "by": "bammalus"
   },
   {
+   "scan": 217,
+   "type": "N",
+   "year": 1770,
+   "by": "schranka"
+  },
+  {
+   "scan": 218,
+   "type": "N",
+   "year": 1770,
+   "by": "schranka"
+  },
+  {
    "scan": 230,
    "type": "N",
    "year": 1771,
@@ -100,6 +112,12 @@
    "year": 1773,
    "months": "XI",
    "by": "matriky-index"
+  },
+  {
+   "scan": 251,
+   "type": "N",
+   "year": 1773,
+   "by": "schranka"
   },
   {
    "scan": 262,
@@ -135,6 +153,12 @@
    "year": 1777,
    "months": "XI",
    "by": "matriky-index"
+  },
+  {
+   "scan": 289,
+   "type": "N",
+   "year": 1778,
+   "by": "schranka"
   },
   {
    "scan": 298,
@@ -173,6 +197,10 @@
   {
    "by": "bammalus",
    "date": "2026-12-17"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-23"
   }
  ]
 }
