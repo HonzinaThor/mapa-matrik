@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "5346",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/5346",
+ "signature": "Dolní Loučky 15521",
+ "parish": "Dolní Loučky",
+ "records": {
+  "Z": "1752–1840"
+ },
+ "points": [
+  {
+   "scan": 23,
+   "type": "Z",
+   "year": 1767,
+   "by": "schranka"
+  },
+  {
+   "scan": 25,
+   "type": "Z",
+   "year": 1768,
+   "by": "schranka"
+  },
+  {
+   "scan": 36,
+   "type": "Z",
+   "year": 1773,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-23"
+  }
+ ],
+ "scans": 190
+}

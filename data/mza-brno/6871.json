@@ -1,0 +1,83 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6871",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6871",
+ "signature": "Olší 16014",
+ "parish": "Olší",
+ "records": {
+  "N": "1798–1849",
+  "O": "1794–1853",
+  "Z": "1849–1852"
+ },
+ "points": [
+  {
+   "scan": 3,
+   "type": "O",
+   "year": 1794,
+   "by": "schranka"
+  },
+  {
+   "scan": 4,
+   "type": "O",
+   "year": 1798,
+   "by": "schranka"
+  },
+  {
+   "scan": 9,
+   "type": "O",
+   "year": 1836,
+   "by": "schranka"
+  },
+  {
+   "scan": 13,
+   "type": "O",
+   "year": 1853,
+   "by": "schranka"
+  },
+  {
+   "scan": 28,
+   "type": "N",
+   "year": 1798,
+   "by": "schranka"
+  },
+  {
+   "scan": 29,
+   "type": "N",
+   "year": 1801,
+   "by": "schranka"
+  },
+  {
+   "scan": 34,
+   "type": "N",
+   "year": 1824,
+   "by": "schranka"
+  },
+  {
+   "scan": 44,
+   "type": "N",
+   "year": 1849,
+   "by": "schranka"
+  },
+  {
+   "scan": 80,
+   "type": "Z",
+   "year": 1849,
+   "by": "schranka"
+  },
+  {
+   "scan": 81,
+   "type": "Z",
+   "year": 1852,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-23"
+  }
+ ],
+ "scans": 92
+}

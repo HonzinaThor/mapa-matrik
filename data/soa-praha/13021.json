@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "13021",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/13021",
+ "signature": "Praskolesy 03",
+ "parish": "Praskolesy",
+ "records": {
+  "N": "1819"
+ },
+ "points": [
+  {
+   "scan": 93,
+   "type": "N",
+   "year": 1819,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-23"
+  }
+ ],
+ "scans": 219
+}

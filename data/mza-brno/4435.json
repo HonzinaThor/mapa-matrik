@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "4435",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/4435",
+ "signature": "Tišnov",
+ "parish": "Tišnov",
+ "records": {
+  "N": "1815–1839"
+ },
+ "points": [
+  {
+   "scan": 15,
+   "type": "N",
+   "year": 1817,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-23"
+  }
+ ],
+ "scans": 269
+}
