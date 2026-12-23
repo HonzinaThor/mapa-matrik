@@ -222,6 +222,12 @@
    "by": "vmachek"
   },
   {
+   "scan": 133,
+   "type": "O",
+   "year": 1760,
+   "by": "schranka"
+  },
+  {
    "scan": 134,
    "type": "O",
    "page": "256",
@@ -477,6 +483,10 @@
   {
    "by": "vmachek",
    "date": "2026-11-13"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-23"
   }
  ]
 }

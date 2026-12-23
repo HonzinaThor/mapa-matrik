@@ -17,12 +17,28 @@
    "year": 1761,
    "months": "IV",
    "by": "rudakvapil"
+  },
+  {
+   "scan": 46,
+   "type": "N",
+   "year": 1762,
+   "by": "schranka"
+  },
+  {
+   "scan": 69,
+   "type": "N",
+   "year": 1765,
+   "by": "schranka"
   }
  ],
  "sources": [
   {
    "by": "rudakvapil",
    "date": "2026-12-20"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-23"
   }
  ]
 }

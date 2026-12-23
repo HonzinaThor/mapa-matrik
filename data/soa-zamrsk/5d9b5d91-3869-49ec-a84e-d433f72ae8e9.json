@@ -12,6 +12,18 @@
  "scans": 48,
  "points": [
   {
+   "scan": 16,
+   "type": "Z",
+   "year": 1796,
+   "by": "schranka"
+  },
+  {
+   "scan": 28,
+   "type": "Z",
+   "year": 1803,
+   "by": "schranka"
+  },
+  {
    "scan": 29,
    "type": "Z",
    "year": 1804,
@@ -30,6 +42,10 @@
   {
    "by": "lukinslezak",
    "date": "2026-12-21"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-23"
   }
  ]
 }
