@@ -127,10 +127,22 @@
    "by": "schranka"
   },
   {
+   "scan": 251,
+   "type": "N",
+   "year": 1754,
+   "by": "schranka"
+  },
+  {
    "scan": 269,
    "type": "N",
    "year": 1755,
    "months": "XII",
+   "by": "schranka"
+  },
+  {
+   "scan": 282,
+   "type": "N",
+   "year": 1756,
    "by": "schranka"
   },
   {
@@ -209,6 +221,10 @@
   {
    "by": "schranka",
    "date": "2026-12-22"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-23"
   }
  ]
 }
