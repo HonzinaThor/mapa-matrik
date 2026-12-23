@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "10190",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/10190",
+ "signature": "O Krásensko 1888–1933",
+ "parish": "O Krásensko 1888–1933",
+ "records": {
+  "O": "1888–1933"
+ },
+ "points": [
+  {
+   "scan": 21,
+   "type": "O",
+   "year": 1903,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-23"
+  }
+ ]
+}

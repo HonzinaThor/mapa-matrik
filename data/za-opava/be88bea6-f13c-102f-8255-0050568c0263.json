@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be88bea6-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be88bea6-f13c-102f-8255-0050568c0263",
+ "signature": "Z Staré Hamry 1838–1865",
+ "parish": "Z Staré Hamry 1838–1865",
+ "records": {
+  "Z": "1838–1865"
+ },
+ "points": [
+  {
+   "scan": 17,
+   "type": "Z",
+   "year": 1850,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-23"
+  }
+ ]
+}

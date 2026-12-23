@@ -1,0 +1,80 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "1929",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/1929",
+ "signature": "N Rychtářov 1855–1903",
+ "parish": "N Rychtářov 1855–1903",
+ "records": {
+  "N": "1855–1903"
+ },
+ "points": [
+  {
+   "scan": 12,
+   "type": "N",
+   "year": 1860,
+   "by": "schranka"
+  },
+  {
+   "scan": 34,
+   "type": "N",
+   "year": 1868,
+   "by": "schranka"
+  },
+  {
+   "scan": 110,
+   "type": "N",
+   "year": 1889,
+   "by": "schranka"
+  },
+  {
+   "scan": 115,
+   "type": "N",
+   "year": 1890,
+   "by": "schranka"
+  },
+  {
+   "scan": 122,
+   "type": "N",
+   "year": 1892,
+   "by": "schranka"
+  },
+  {
+   "scan": 127,
+   "type": "N",
+   "year": 1894,
+   "by": "schranka"
+  },
+  {
+   "scan": 131,
+   "type": "N",
+   "year": 1895,
+   "by": "schranka"
+  },
+  {
+   "scan": 141,
+   "type": "N",
+   "year": 1898,
+   "by": "schranka"
+  },
+  {
+   "scan": 148,
+   "type": "N",
+   "year": 1900,
+   "by": "schranka"
+  },
+  {
+   "scan": 162,
+   "type": "N",
+   "year": 1903,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-23"
+  }
+ ]
+}

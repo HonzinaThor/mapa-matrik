@@ -1,0 +1,62 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "1415",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/1415",
+ "signature": "N Krásensko 1866–1891",
+ "parish": "N Krásensko 1866–1891",
+ "records": {
+  "N": "1866–1891"
+ },
+ "points": [
+  {
+   "scan": 28,
+   "type": "N",
+   "year": 1873,
+   "by": "schranka"
+  },
+  {
+   "scan": 32,
+   "type": "N",
+   "year": 1874,
+   "by": "schranka"
+  },
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1876,
+   "by": "schranka"
+  },
+  {
+   "scan": 49,
+   "type": "N",
+   "year": 1878,
+   "by": "schranka"
+  },
+  {
+   "scan": 58,
+   "type": "N",
+   "year": 1880,
+   "by": "schranka"
+  },
+  {
+   "scan": 66,
+   "type": "N",
+   "year": 1882,
+   "by": "schranka"
+  },
+  {
+   "scan": 82,
+   "type": "N",
+   "year": 1887,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-23"
+  }
+ ]
+}

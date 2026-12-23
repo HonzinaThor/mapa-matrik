@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "1257",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/1257",
+ "signature": "N Dědice 1810–1839",
+ "parish": "N Dědice 1810–1839",
+ "records": {
+  "N": "1810–1839"
+ },
+ "points": [
+  {
+   "scan": 78,
+   "type": "N",
+   "year": 1819,
+   "by": "schranka"
+  },
+  {
+   "scan": 87,
+   "type": "N",
+   "year": 1828,
+   "by": "schranka"
+  },
+  {
+   "scan": 92,
+   "type": "N",
+   "year": 1833,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-23"
+  }
+ ]
+}

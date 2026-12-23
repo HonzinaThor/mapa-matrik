@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be88bf28-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be88bf28-f13c-102f-8255-0050568c0263",
+ "signature": "N",
+ "parish": "N",
+ "records": {
+  "N": "1858"
+ },
+ "points": [
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1858,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-23"
+  }
+ ]
+}

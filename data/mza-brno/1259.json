@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "1259",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/1259",
+ "signature": "N Dědice 1840–1854",
+ "parish": "N Dědice 1840–1854",
+ "records": {
+  "N": "1840–1854"
+ },
+ "points": [
+  {
+   "scan": 136,
+   "type": "N",
+   "year": 1840,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-23"
+  }
+ ]
+}

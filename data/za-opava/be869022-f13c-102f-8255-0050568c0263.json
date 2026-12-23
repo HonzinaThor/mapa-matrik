@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be869022-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be869022-f13c-102f-8255-0050568c0263",
+ "signature": "O",
+ "parish": "O",
+ "records": {
+  "O": "1883"
+ },
+ "points": [
+  {
+   "scan": 18,
+   "type": "O",
+   "year": 1883,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-23"
+  }
+ ]
+}

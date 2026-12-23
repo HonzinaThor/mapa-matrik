@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6066",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6066",
+ "signature": "N Rozstání 1875–1891 s indexem",
+ "parish": "N Rozstání 1875–1891 s indexem",
+ "records": {
+  "N": "1875–1891"
+ },
+ "points": [
+  {
+   "scan": 73,
+   "type": "N",
+   "year": 1882,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-23"
+  }
+ ]
+}
