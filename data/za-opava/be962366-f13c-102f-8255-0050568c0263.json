@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be962366-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be962366-f13c-102f-8255-0050568c0263",
+ "signature": "I-N Ch VII",
+ "parish": "I-N Ch VII",
+ "records": {
+  "N": "1850–1862"
+ },
+ "points": [
+  {
+   "scan": 86,
+   "type": "N",
+   "year": 1850,
+   "by": "schranka"
+  },
+  {
+   "scan": 86,
+   "type": "N",
+   "year": 1850,
+   "page": "77",
+   "place": "Slavětín",
+   "by": "schranka"
+  },
+  {
+   "scan": 213,
+   "type": "iN",
+   "letters": "R–S",
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-23"
+  }
+ ]
+}

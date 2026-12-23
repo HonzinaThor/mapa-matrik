@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be96212c-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be96212c-f13c-102f-8255-0050568c0263",
+ "signature": "Ch VII",
+ "parish": "Ch VII",
+ "records": {
+  "O": "1838–1861"
+ },
+ "points": [
+  {
+   "scan": 28,
+   "type": "O",
+   "year": 1851,
+   "year_to": 1853,
+   "place": "Hradečná",
+   "by": "schranka"
+  },
+  {
+   "scan": 53,
+   "type": "O",
+   "year": 1846,
+   "year_to": 1847,
+   "place": "Slavětín",
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-23"
+  }
+ ]
+}

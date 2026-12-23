@@ -38,14 +38,44 @@
   {
    "by": "santicz88",
    "date": "2026-12-21"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-23"
   }
  ],
  "points": [
+  {
+   "scan": 18,
+   "type": "O",
+   "year": 1793,
+   "by": "schranka"
+  },
+  {
+   "scan": 18,
+   "type": "O",
+   "year": 1788,
+   "year_to": 1794,
+   "place": "Slavětín",
+   "by": "schranka"
+  },
   {
    "scan": 19,
    "type": "O",
    "year": 1798,
    "by": "santicz88"
+  },
+  {
+   "scan": 21,
+   "type": "O",
+   "year": 1807,
+   "by": "schranka"
+  },
+  {
+   "scan": 49,
+   "type": "iO",
+   "letters": "S",
+   "by": "schranka"
   }
  ]
 }

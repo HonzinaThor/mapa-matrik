@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be96251e-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be96251e-f13c-102f-8255-0050568c0263",
+ "signature": "I-N Ch VII",
+ "parish": "I-N Ch VII",
+ "records": {
+  "N": "1784–1808"
+ },
+ "points": [
+  {
+   "scan": 44,
+   "type": "N",
+   "year": 1789,
+   "place": "Savín",
+   "by": "schranka"
+  },
+  {
+   "scan": 59,
+   "type": "N",
+   "year": 1784,
+   "place": "Slavětín",
+   "by": "schranka"
+  },
+  {
+   "scan": 62,
+   "type": "N",
+   "year": 1788,
+   "by": "schranka"
+  },
+  {
+   "scan": 140,
+   "type": "iN",
+   "letters": "S",
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-23"
+  }
+ ]
+}

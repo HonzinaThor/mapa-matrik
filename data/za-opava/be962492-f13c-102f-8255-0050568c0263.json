@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be962492-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be962492-f13c-102f-8255-0050568c0263",
+ "signature": "I-N Ch VII",
+ "parish": "I-N Ch VII",
+ "records": {
+  "N": "1809–1832"
+ },
+ "points": [
+  {
+   "scan": 35,
+   "type": "N",
+   "year": 1818,
+   "by": "schranka"
+  },
+  {
+   "scan": 35,
+   "type": "N",
+   "year": 1818,
+   "page": "82",
+   "place": "Hradečná",
+   "by": "schranka"
+  },
+  {
+   "scan": 76,
+   "type": "N",
+   "year": 1812,
+   "by": "schranka"
+  },
+  {
+   "scan": 76,
+   "type": "N",
+   "year": 1811,
+   "year_to": 1812,
+   "page": "176",
+   "place": "Slavětín",
+   "by": "schranka"
+  },
+  {
+   "scan": 174,
+   "type": "iN",
+   "letters": "S",
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-23"
+  }
+ ]
+}
