@@ -1,0 +1,1181 @@
+{
+ "schema": 1,
+ "archive": "soa-litomerice",
+ "portal": "digi-soalitomerice",
+ "portal_id": "L11-28",
+ "url": "https://digi.soalitomerice.cz/digitalnibadatelna/entityDetail/09ddd7cea03b9b8d:-1b1ffbd2:1261cfe24ad:-7af4",
+ "signature": "L11/28",
+ "parish": "Bulovka",
+ "records": {
+  "Z": "1880–1911"
+ },
+ "points": [
+  {
+   "scan": 2,
+   "type": "Z",
+   "year": 1880,
+   "page": "pag. 2",
+   "by": "schranka"
+  },
+  {
+   "scan": 3,
+   "type": "Z",
+   "year": 1880,
+   "page": "pag. 2",
+   "by": "schranka"
+  },
+  {
+   "scan": 4,
+   "type": "Z",
+   "year": 1880,
+   "months": "IV–VI",
+   "page": "pag. 6–7",
+   "by": "schranka"
+  },
+  {
+   "scan": 5,
+   "type": "Z",
+   "year": 1880,
+   "months": "VI–VIII",
+   "page": "pag. 8–9",
+   "by": "schranka"
+  },
+  {
+   "scan": 6,
+   "type": "Z",
+   "year": 1880,
+   "months": "VIII–IX",
+   "page": "pag. 10–11",
+   "by": "schranka"
+  },
+  {
+   "scan": 7,
+   "type": "Z",
+   "year": 1880,
+   "months": "IX–XI",
+   "page": "pag. 12–13",
+   "by": "schranka"
+  },
+  {
+   "scan": 8,
+   "type": "Z",
+   "year": 1880,
+   "year_to": 1881,
+   "months": "XII",
+   "page": "pag. 14–15",
+   "by": "schranka"
+  },
+  {
+   "scan": 9,
+   "type": "Z",
+   "year": 1881,
+   "months": "I–IV",
+   "page": "pag. 16–17",
+   "by": "schranka"
+  },
+  {
+   "scan": 10,
+   "type": "Z",
+   "year": 1881,
+   "months": "V–VII",
+   "page": "pag. 18–19",
+   "by": "schranka"
+  },
+  {
+   "scan": 11,
+   "type": "Z",
+   "year": 1881,
+   "months": "VII–IX",
+   "page": "pag. 20–21",
+   "by": "schranka"
+  },
+  {
+   "scan": 12,
+   "type": "Z",
+   "year": 1881,
+   "months": "IX–XII",
+   "page": "pag. 22–23",
+   "by": "schranka"
+  },
+  {
+   "scan": 13,
+   "type": "Z",
+   "year": 1881,
+   "year_to": 1882,
+   "months": "XII",
+   "page": "pag. 24–25",
+   "by": "schranka"
+  },
+  {
+   "scan": 14,
+   "type": "Z",
+   "year": 1882,
+   "months": "II–IV",
+   "page": "pag. 26–27",
+   "by": "schranka"
+  },
+  {
+   "scan": 15,
+   "type": "Z",
+   "year": 1882,
+   "months": "IV–V",
+   "page": "pag. 28–29",
+   "by": "schranka"
+  },
+  {
+   "scan": 16,
+   "type": "Z",
+   "year": 1882,
+   "months": "V–VI",
+   "page": "pag. 30–31",
+   "by": "schranka"
+  },
+  {
+   "scan": 17,
+   "type": "Z",
+   "year": 1882,
+   "months": "VII–VIII",
+   "page": "pag. 32–33",
+   "by": "schranka"
+  },
+  {
+   "scan": 18,
+   "type": "Z",
+   "year": 1882,
+   "months": "VIII–X",
+   "page": "pag. 34–35",
+   "by": "schranka"
+  },
+  {
+   "scan": 19,
+   "type": "Z",
+   "year": 1882,
+   "months": "X–XI",
+   "page": "pag. 36–37",
+   "by": "schranka"
+  },
+  {
+   "scan": 20,
+   "type": "Z",
+   "year": 1882,
+   "year_to": 1883,
+   "months": "XI–XII",
+   "page": "pag. 38–39",
+   "by": "schranka"
+  },
+  {
+   "scan": 21,
+   "type": "Z",
+   "year": 1883,
+   "months": "I–IV",
+   "page": "pag. 40–41",
+   "by": "schranka"
+  },
+  {
+   "scan": 22,
+   "type": "Z",
+   "year": 1883,
+   "months": "IV–VII",
+   "page": "pag. 42–43",
+   "by": "schranka"
+  },
+  {
+   "scan": 23,
+   "type": "Z",
+   "year": 1883,
+   "months": "VII–IX",
+   "page": "pag. 44–45",
+   "by": "schranka"
+  },
+  {
+   "scan": 24,
+   "type": "Z",
+   "year": 1883,
+   "months": "IX–XI",
+   "page": "pag. 46–47",
+   "by": "schranka"
+  },
+  {
+   "scan": 25,
+   "type": "Z",
+   "year": 1883,
+   "year_to": 1884,
+   "months": "XI–XII",
+   "page": "pag. 48–49",
+   "by": "schranka"
+  },
+  {
+   "scan": 26,
+   "type": "Z",
+   "year": 1884,
+   "months": "I–III",
+   "page": "pag. 50–51",
+   "by": "schranka"
+  },
+  {
+   "scan": 27,
+   "type": "Z",
+   "year": 1884,
+   "months": "III–IV",
+   "page": "pag. 52–53",
+   "by": "schranka"
+  },
+  {
+   "scan": 28,
+   "type": "Z",
+   "year": 1884,
+   "months": "IV–VI",
+   "page": "pag. 54–55",
+   "by": "schranka"
+  },
+  {
+   "scan": 29,
+   "type": "Z",
+   "year": 1884,
+   "months": "VI–VII",
+   "page": "pag. 56–57",
+   "by": "schranka"
+  },
+  {
+   "scan": 30,
+   "type": "Z",
+   "year": 1884,
+   "months": "VII–VIII",
+   "page": "pag. 58–59",
+   "by": "schranka"
+  },
+  {
+   "scan": 31,
+   "type": "Z",
+   "year": 1884,
+   "months": "VIII–X",
+   "page": "pag. 60–61",
+   "by": "schranka"
+  },
+  {
+   "scan": 32,
+   "type": "Z",
+   "year": 1884,
+   "months": "X–XI",
+   "page": "pag. 62–63",
+   "by": "schranka"
+  },
+  {
+   "scan": 33,
+   "type": "Z",
+   "year": 1884,
+   "year_to": 1885,
+   "months": "XII",
+   "page": "pag. 64–65",
+   "by": "schranka"
+  },
+  {
+   "scan": 34,
+   "type": "Z",
+   "year": 1885,
+   "months": "III–V",
+   "page": "pag. 66–67",
+   "by": "schranka"
+  },
+  {
+   "scan": 35,
+   "type": "Z",
+   "year": 1885,
+   "months": "V–IX",
+   "page": "pag. 68–69",
+   "by": "schranka"
+  },
+  {
+   "scan": 36,
+   "type": "Z",
+   "year": 1885,
+   "months": "IX–XII",
+   "page": "pag. 70–71",
+   "by": "schranka"
+  },
+  {
+   "scan": 38,
+   "type": "Z",
+   "year": 1885,
+   "year_to": 1886,
+   "months": "XII",
+   "page": "pag. 72–73",
+   "by": "schranka"
+  },
+  {
+   "scan": 39,
+   "type": "Z",
+   "year": 1886,
+   "months": "III–VI",
+   "page": "pag. 74–75",
+   "by": "schranka"
+  },
+  {
+   "scan": 40,
+   "type": "Z",
+   "year": 1886,
+   "months": "VI–VIII",
+   "page": "pag. 76–77",
+   "by": "schranka"
+  },
+  {
+   "scan": 41,
+   "type": "Z",
+   "year": 1886,
+   "months": "VIII–XI",
+   "page": "pag. 78–79",
+   "by": "schranka"
+  },
+  {
+   "scan": 42,
+   "type": "Z",
+   "year": 1886,
+   "year_to": 1887,
+   "months": "XI–XII",
+   "page": "pag. 80–81",
+   "by": "schranka"
+  },
+  {
+   "scan": 44,
+   "type": "Z",
+   "year": 1887,
+   "months": "I–IV",
+   "page": "pag. 82–83",
+   "by": "schranka"
+  },
+  {
+   "scan": 45,
+   "type": "Z",
+   "year": 1887,
+   "months": "IV–VI",
+   "page": "pag. 84–85",
+   "by": "schranka"
+  },
+  {
+   "scan": 46,
+   "type": "Z",
+   "year": 1887,
+   "months": "VI–VIII",
+   "page": "pag. 86–87",
+   "by": "schranka"
+  },
+  {
+   "scan": 47,
+   "type": "Z",
+   "year": 1887,
+   "months": "VIII–IX",
+   "page": "pag. 88–89",
+   "by": "schranka"
+  },
+  {
+   "scan": 48,
+   "type": "Z",
+   "year": 1887,
+   "months": "IX–XII",
+   "page": "pag. 90–91",
+   "by": "schranka"
+  },
+  {
+   "scan": 49,
+   "type": "Z",
+   "year": 1887,
+   "year_to": 1888,
+   "months": "XII",
+   "page": "pag. 92–93",
+   "by": "schranka"
+  },
+  {
+   "scan": 50,
+   "type": "Z",
+   "year": 1888,
+   "months": "III–V",
+   "page": "pag. 93–94",
+   "by": "schranka"
+  },
+  {
+   "scan": 51,
+   "type": "Z",
+   "year": 1888,
+   "months": "IV–V",
+   "page": "pag. 95–96",
+   "by": "schranka"
+  },
+  {
+   "scan": 52,
+   "type": "Z",
+   "year": 1888,
+   "months": "V–VIII",
+   "page": "pag. 97–98",
+   "by": "schranka"
+  },
+  {
+   "scan": 53,
+   "type": "Z",
+   "year": 1888,
+   "months": "VIII–IX",
+   "page": "pag. 99–100",
+   "by": "schranka"
+  },
+  {
+   "scan": 54,
+   "type": "Z",
+   "year": 1888,
+   "months": "IX–X",
+   "page": "pag. 101–102",
+   "by": "schranka"
+  },
+  {
+   "scan": 55,
+   "type": "Z",
+   "year": 1888,
+   "months": "X–XII",
+   "page": "pag. 103–104",
+   "by": "schranka"
+  },
+  {
+   "scan": 56,
+   "type": "Z",
+   "year": 1888,
+   "year_to": 1889,
+   "months": "XII",
+   "page": "pag. 105–106",
+   "by": "schranka"
+  },
+  {
+   "scan": 57,
+   "type": "Z",
+   "year": 1889,
+   "months": "I–III",
+   "page": "pag. 107–108",
+   "by": "schranka"
+  },
+  {
+   "scan": 58,
+   "type": "Z",
+   "year": 1889,
+   "months": "III–IV",
+   "page": "pag. 109–110",
+   "by": "schranka"
+  },
+  {
+   "scan": 59,
+   "type": "Z",
+   "year": 1889,
+   "months": "IV–VII",
+   "page": "pag. 111–112",
+   "by": "schranka"
+  },
+  {
+   "scan": 60,
+   "type": "Z",
+   "year": 1889,
+   "months": "VII–X",
+   "page": "pag. 113–114",
+   "by": "schranka"
+  },
+  {
+   "scan": 61,
+   "type": "Z",
+   "year": 1889,
+   "months": "X–XII",
+   "page": "pag. 115–116",
+   "by": "schranka"
+  },
+  {
+   "scan": 62,
+   "type": "Z",
+   "year": 1889,
+   "year_to": 1890,
+   "months": "XII",
+   "page": "pag. 117–118",
+   "by": "schranka"
+  },
+  {
+   "scan": 63,
+   "type": "Z",
+   "year": 1890,
+   "months": "III–V",
+   "page": "pag. 119–120",
+   "by": "schranka"
+  },
+  {
+   "scan": 64,
+   "type": "Z",
+   "year": 1890,
+   "months": "V–VIII",
+   "page": "pag. 121–122",
+   "by": "schranka"
+  },
+  {
+   "scan": 65,
+   "type": "Z",
+   "year": 1890,
+   "months": "VIII–XI",
+   "page": "pag. 123–124",
+   "by": "schranka"
+  },
+  {
+   "scan": 66,
+   "type": "Z",
+   "year": 1890,
+   "year_to": 1891,
+   "months": "XI–XII",
+   "page": "pag. 125–126",
+   "by": "schranka"
+  },
+  {
+   "scan": 67,
+   "type": "Z",
+   "year": 1891,
+   "months": "I–III",
+   "page": "pag. 127–128",
+   "by": "schranka"
+  },
+  {
+   "scan": 68,
+   "type": "Z",
+   "year": 1891,
+   "months": "IV–V",
+   "page": "pag. 129–130",
+   "by": "schranka"
+  },
+  {
+   "scan": 69,
+   "type": "Z",
+   "year": 1891,
+   "months": "V–VII",
+   "page": "pag. 131–132",
+   "by": "schranka"
+  },
+  {
+   "scan": 70,
+   "type": "Z",
+   "year": 1891,
+   "months": "VII–VIII",
+   "page": "pag. 133–134",
+   "by": "schranka"
+  },
+  {
+   "scan": 71,
+   "type": "Z",
+   "year": 1891,
+   "months": "VIII–XII",
+   "page": "pag. 135–136",
+   "by": "schranka"
+  },
+  {
+   "scan": 72,
+   "type": "Z",
+   "year": 1891,
+   "year_to": 1892,
+   "months": "XII",
+   "page": "pag. 137–138",
+   "by": "schranka"
+  },
+  {
+   "scan": 73,
+   "type": "Z",
+   "year": 1892,
+   "months": "II–V",
+   "page": "pag. 139–140",
+   "by": "schranka"
+  },
+  {
+   "scan": 74,
+   "type": "Z",
+   "year": 1892,
+   "months": "V–VII",
+   "page": "pag. 141–142",
+   "by": "schranka"
+  },
+  {
+   "scan": 75,
+   "type": "Z",
+   "year": 1892,
+   "months": "VII–IX",
+   "page": "pag. 143–144",
+   "by": "schranka"
+  },
+  {
+   "scan": 76,
+   "type": "Z",
+   "year": 1892,
+   "months": "IX–XI",
+   "page": "pag. 145–146",
+   "by": "schranka"
+  },
+  {
+   "scan": 77,
+   "type": "Z",
+   "year": 1892,
+   "year_to": 1893,
+   "months": "XI–XII",
+   "page": "pag. 147–148",
+   "by": "schranka"
+  },
+  {
+   "scan": 78,
+   "type": "Z",
+   "year": 1893,
+   "months": "I–IV",
+   "page": "pag. 149–150",
+   "by": "schranka"
+  },
+  {
+   "scan": 79,
+   "type": "Z",
+   "year": 1893,
+   "months": "IV–VII",
+   "page": "pag. 151–152",
+   "by": "schranka"
+  },
+  {
+   "scan": 80,
+   "type": "Z",
+   "year": 1893,
+   "months": "VII–IX",
+   "page": "pag. 153–154",
+   "by": "schranka"
+  },
+  {
+   "scan": 81,
+   "type": "Z",
+   "year": 1893,
+   "months": "IX–XII",
+   "page": "pag. 155–156",
+   "by": "schranka"
+  },
+  {
+   "scan": 82,
+   "type": "Z",
+   "year": 1893,
+   "year_to": 1912,
+   "months": "XII",
+   "page": "pag. 157–158",
+   "by": "schranka"
+  },
+  {
+   "scan": 83,
+   "type": "Z",
+   "year": 1894,
+   "months": "III–VI",
+   "page": "pag. 159–160",
+   "by": "schranka"
+  },
+  {
+   "scan": 84,
+   "type": "Z",
+   "year": 1894,
+   "months": "VI–VIII",
+   "page": "pag. 161–162",
+   "by": "schranka"
+  },
+  {
+   "scan": 85,
+   "type": "Z",
+   "year": 1894,
+   "months": "VIII–IX",
+   "page": "pag. 163–164",
+   "by": "schranka"
+  },
+  {
+   "scan": 86,
+   "type": "Z",
+   "year": 1894,
+   "year_to": 1895,
+   "months": "IX–XII",
+   "page": "pag. 165–166",
+   "by": "schranka"
+  },
+  {
+   "scan": 87,
+   "type": "Z",
+   "year": 1895,
+   "months": "I–III",
+   "page": "pag. 167–168",
+   "by": "schranka"
+  },
+  {
+   "scan": 88,
+   "type": "Z",
+   "year": 1895,
+   "months": "III–VI",
+   "page": "pag. 169–170",
+   "by": "schranka"
+  },
+  {
+   "scan": 89,
+   "type": "Z",
+   "year": 1895,
+   "months": "V–VIII",
+   "page": "pag. 171–172",
+   "by": "schranka"
+  },
+  {
+   "scan": 90,
+   "type": "Z",
+   "year": 1895,
+   "months": "VIII–X",
+   "page": "pag. 173–174",
+   "by": "schranka"
+  },
+  {
+   "scan": 91,
+   "type": "Z",
+   "year": 1895,
+   "year_to": 1896,
+   "months": "XI–XII",
+   "page": "pag. 175–176",
+   "by": "schranka"
+  },
+  {
+   "scan": 92,
+   "type": "Z",
+   "year": 1896,
+   "months": "III–IV",
+   "page": "pag. 177–178",
+   "by": "schranka"
+  },
+  {
+   "scan": 93,
+   "type": "Z",
+   "year": 1896,
+   "months": "IV–VI",
+   "page": "pag. 179–180",
+   "by": "schranka"
+  },
+  {
+   "scan": 94,
+   "type": "Z",
+   "year": 1896,
+   "months": "VI–VIII",
+   "page": "pag. 181–182",
+   "by": "schranka"
+  },
+  {
+   "scan": 95,
+   "type": "Z",
+   "year": 1896,
+   "months": "VIII–X",
+   "page": "pag. 183–184",
+   "by": "schranka"
+  },
+  {
+   "scan": 96,
+   "type": "Z",
+   "year": 1896,
+   "year_to": 1897,
+   "months": "X–XII",
+   "page": "pag. 185–186",
+   "by": "schranka"
+  },
+  {
+   "scan": 97,
+   "type": "Z",
+   "year": 1897,
+   "months": "I–IV",
+   "page": "pag. 187–188",
+   "by": "schranka"
+  },
+  {
+   "scan": 98,
+   "type": "Z",
+   "year": 1897,
+   "months": "IV–VI",
+   "page": "pag. 189–190",
+   "by": "schranka"
+  },
+  {
+   "scan": 99,
+   "type": "Z",
+   "year": 1897,
+   "months": "VII–X",
+   "page": "pag. 191–192",
+   "by": "schranka"
+  },
+  {
+   "scan": 105,
+   "type": "Z",
+   "year": 1899,
+   "months": "I–III",
+   "page": "pag. 203–204",
+   "by": "schranka"
+  },
+  {
+   "scan": 106,
+   "type": "Z",
+   "year": 1899,
+   "months": "III–V",
+   "page": "pag. 205–206",
+   "by": "schranka"
+  },
+  {
+   "scan": 107,
+   "type": "Z",
+   "year": 1899,
+   "months": "V–VII",
+   "page": "pag. 207–208",
+   "by": "schranka"
+  },
+  {
+   "scan": 108,
+   "type": "Z",
+   "year": 1899,
+   "months": "VII–X",
+   "page": "pag. 209–210",
+   "by": "schranka"
+  },
+  {
+   "scan": 109,
+   "type": "Z",
+   "year": 1899,
+   "months": "X–XII",
+   "page": "pag. 211–212",
+   "by": "schranka"
+  },
+  {
+   "scan": 110,
+   "type": "Z",
+   "year": 1899,
+   "year_to": 1900,
+   "months": "XII",
+   "page": "pag. 213–214",
+   "by": "schranka"
+  },
+  {
+   "scan": 111,
+   "type": "Z",
+   "year": 1900,
+   "months": "II–IV",
+   "page": "pag. 215–216",
+   "by": "schranka"
+  },
+  {
+   "scan": 112,
+   "type": "Z",
+   "year": 1900,
+   "months": "IV–VII",
+   "page": "pag. 217–218",
+   "by": "schranka"
+  },
+  {
+   "scan": 113,
+   "type": "Z",
+   "year": 1900,
+   "months": "VII–XII",
+   "page": "pag. 219–220",
+   "by": "schranka"
+  },
+  {
+   "scan": 114,
+   "type": "Z",
+   "year": 1900,
+   "year_to": 1901,
+   "months": "XII",
+   "page": "pag. 221–222",
+   "by": "schranka"
+  },
+  {
+   "scan": 115,
+   "type": "Z",
+   "year": 1901,
+   "months": "IV–VI",
+   "page": "pag. 223–224",
+   "by": "schranka"
+  },
+  {
+   "scan": 116,
+   "type": "Z",
+   "year": 1901,
+   "months": "VI–VIII",
+   "page": "pag. 225–226",
+   "by": "schranka"
+  },
+  {
+   "scan": 117,
+   "type": "Z",
+   "year": 1901,
+   "months": "VIII–XI",
+   "page": "pag. 227–228",
+   "by": "schranka"
+  },
+  {
+   "scan": 118,
+   "type": "Z",
+   "year": 1901,
+   "year_to": 1902,
+   "months": "XII",
+   "page": "pag. 229–230",
+   "by": "schranka"
+  },
+  {
+   "scan": 119,
+   "type": "Z",
+   "year": 1902,
+   "months": "II–IV",
+   "page": "pag. 231–232",
+   "by": "schranka"
+  },
+  {
+   "scan": 120,
+   "type": "Z",
+   "year": 1902,
+   "months": "V–VIII",
+   "page": "pag. 233–234",
+   "by": "schranka"
+  },
+  {
+   "scan": 121,
+   "type": "Z",
+   "year": 1902,
+   "months": "VIII–X",
+   "page": "pag. 235–236",
+   "by": "schranka"
+  },
+  {
+   "scan": 122,
+   "type": "Z",
+   "year": 1902,
+   "months": "X–XII",
+   "page": "pag. 237–238",
+   "by": "schranka"
+  },
+  {
+   "scan": 123,
+   "type": "Z",
+   "year": 1902,
+   "year_to": 1903,
+   "months": "XII",
+   "page": "pag. 239–240",
+   "by": "schranka"
+  },
+  {
+   "scan": 124,
+   "type": "Z",
+   "year": 1903,
+   "months": "IV–VI",
+   "page": "pag. 241–242",
+   "by": "schranka"
+  },
+  {
+   "scan": 125,
+   "type": "Z",
+   "year": 1903,
+   "months": "VI–X",
+   "page": "pag. 243–244",
+   "by": "schranka"
+  },
+  {
+   "scan": 126,
+   "type": "Z",
+   "year": 1903,
+   "year_to": 1904,
+   "months": "X–XII",
+   "page": "pag. 245–246",
+   "by": "schranka"
+  },
+  {
+   "scan": 127,
+   "type": "Z",
+   "year": 1904,
+   "months": "II–VI",
+   "page": "pag. 247–248",
+   "by": "schranka"
+  },
+  {
+   "scan": 128,
+   "type": "Z",
+   "year": 1904,
+   "months": "VI–IX",
+   "page": "pag. 249–250",
+   "by": "schranka"
+  },
+  {
+   "scan": 129,
+   "type": "Z",
+   "year": 1904,
+   "months": "IX–XII",
+   "page": "pag. 251–252",
+   "by": "schranka"
+  },
+  {
+   "scan": 130,
+   "type": "Z",
+   "year": 1905,
+   "months": "I–III",
+   "page": "pag. 253–254",
+   "by": "schranka"
+  },
+  {
+   "scan": 131,
+   "type": "Z",
+   "year": 1905,
+   "months": "IV–VI",
+   "page": "pag. 255–256",
+   "by": "schranka"
+  },
+  {
+   "scan": 132,
+   "type": "Z",
+   "year": 1905,
+   "months": "VI–VIII",
+   "page": "pag. 257–258",
+   "by": "schranka"
+  },
+  {
+   "scan": 133,
+   "type": "Z",
+   "year": 1905,
+   "months": "VIII–XII",
+   "page": "pag. 259–260",
+   "by": "schranka"
+  },
+  {
+   "scan": 134,
+   "type": "Z",
+   "year": 1905,
+   "year_to": 1906,
+   "months": "XII",
+   "page": "pag. 261–262",
+   "by": "schranka"
+  },
+  {
+   "scan": 135,
+   "type": "Z",
+   "year": 1906,
+   "months": "II–X",
+   "page": "pag. 263–264",
+   "by": "schranka"
+  },
+  {
+   "scan": 136,
+   "type": "Z",
+   "year": 1906,
+   "year_to": 1907,
+   "months": "X–XII",
+   "page": "pag. 265–266",
+   "by": "schranka"
+  },
+  {
+   "scan": 137,
+   "type": "Z",
+   "year": 1907,
+   "months": "II–VII",
+   "page": "pag. 267–268",
+   "by": "schranka"
+  },
+  {
+   "scan": 138,
+   "type": "Z",
+   "year": 1907,
+   "months": "VII–VIII",
+   "page": "pag. 269–270",
+   "by": "schranka"
+  },
+  {
+   "scan": 139,
+   "type": "Z",
+   "year": 1907,
+   "months": "VIII–X",
+   "page": "pag. 271–272",
+   "by": "schranka"
+  },
+  {
+   "scan": 140,
+   "type": "Z",
+   "year": 1907,
+   "year_to": 1908,
+   "months": "X–XII",
+   "page": "pag. 273–274",
+   "by": "schranka"
+  },
+  {
+   "scan": 141,
+   "type": "Z",
+   "year": 1908,
+   "months": "I–IV",
+   "page": "pag. 275–276",
+   "by": "schranka"
+  },
+  {
+   "scan": 142,
+   "type": "Z",
+   "year": 1908,
+   "months": "IV–VIII",
+   "page": "pag. 277–278",
+   "by": "schranka"
+  },
+  {
+   "scan": 143,
+   "type": "Z",
+   "year": 1908,
+   "months": "VIII–XII",
+   "page": "pag. 279–280",
+   "by": "schranka"
+  },
+  {
+   "scan": 144,
+   "type": "Z",
+   "year": 1908,
+   "year_to": 1909,
+   "months": "XII",
+   "page": "pag. 281–282",
+   "by": "schranka"
+  },
+  {
+   "scan": 145,
+   "type": "Z",
+   "year": 1909,
+   "months": "V–IX",
+   "page": "pag. 283–284",
+   "by": "schranka"
+  },
+  {
+   "scan": 146,
+   "type": "Z",
+   "year": 1909,
+   "year_to": 1910,
+   "months": "X–XII",
+   "page": "pag. 285–286",
+   "by": "schranka"
+  },
+  {
+   "scan": 147,
+   "type": "Z",
+   "year": 1910,
+   "months": "III–VIII",
+   "page": "pag. 287–288",
+   "by": "schranka"
+  },
+  {
+   "scan": 148,
+   "type": "Z",
+   "year": 1910,
+   "months": "IX–XII",
+   "page": "pag. 289–290",
+   "by": "schranka"
+  },
+  {
+   "scan": 149,
+   "type": "Z",
+   "year": 1910,
+   "year_to": 1911,
+   "months": "XII",
+   "page": "pag. 291–292",
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-23"
+  }
+ ],
+ "scans": 178,
+ "places": [
+  "Bulovka"
+ ],
+ "place_codes": {
+  "Bulovka": 16187
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "schema": 1,
+ "archive": "soa-litomerice",
+ "portal": "digi-soalitomerice",
+ "portal_id": "L11-8",
+ "url": "https://digi.soalitomerice.cz/digitalnibadatelna/",
+ "signature": "L11/8",
+ "parish": "Bulovka",
+ "records": {
+  "N": "1864–1878"
+ },
+ "points": [
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1866,
+   "page": "str. 57",
+   "by": "schranka"
+  },
+  {
+   "scan": 154,
+   "type": "N",
+   "year": 1869,
+   "page": "str. 151",
+   "by": "schranka"
+  },
+  {
+   "scan": 194,
+   "type": "N",
+   "year": 1871,
+   "page": "fol. 191",
+   "by": "schranka"
+  },
+  {
+   "scan": 317,
+   "type": "N",
+   "year": 1877,
+   "page": "str. 316",
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-23"
+  }
+ ],
+ "places": [
+  "Bulovka"
+ ],
+ "place_codes": {
+  "Bulovka": 16187
+ }
+}

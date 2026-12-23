@@ -1,0 +1,123 @@
+{
+ "schema": 1,
+ "archive": "soa-litomerice",
+ "portal": "digi-soalitomerice",
+ "portal_id": "L11-27",
+ "url": "https://digi.soalitomerice.cz/digitalnibadatelna/",
+ "signature": "L11/27",
+ "parish": "Bulovka",
+ "records": {
+  "O": "1870–1914"
+ },
+ "points": [
+  {
+   "scan": 1,
+   "type": "iO",
+   "letters": "A",
+   "by": "schranka"
+  },
+  {
+   "scan": 2,
+   "type": "iO",
+   "letters": "B",
+   "by": "schranka"
+  },
+  {
+   "scan": 172,
+   "type": "O",
+   "year": 1893,
+   "page": "fol. 160",
+   "by": "schranka"
+  },
+  {
+   "scan": 173,
+   "type": "O",
+   "year": 1894,
+   "page": "fol. 161",
+   "by": "schranka"
+  },
+  {
+   "scan": 186,
+   "type": "O",
+   "year": 1897,
+   "page": "fol. 174",
+   "by": "schranka"
+  },
+  {
+   "scan": 188,
+   "type": "O",
+   "year": 1898,
+   "page": "fol. 176",
+   "by": "schranka"
+  },
+  {
+   "scan": 192,
+   "type": "O",
+   "year": 1899,
+   "page": "fol. 180",
+   "by": "schranka"
+  },
+  {
+   "scan": 198,
+   "type": "O",
+   "year": 1900,
+   "page": "fol. 185",
+   "by": "schranka"
+  },
+  {
+   "scan": 222,
+   "type": "O",
+   "year": 1907,
+   "page": "fol. 209",
+   "by": "schranka"
+  },
+  {
+   "scan": 228,
+   "type": "O",
+   "year": 1909,
+   "page": "fol. 215",
+   "by": "schranka"
+  },
+  {
+   "scan": 230,
+   "type": "O",
+   "year": 1910,
+   "page": "fol. 217",
+   "by": "schranka"
+  },
+  {
+   "scan": 239,
+   "type": "O",
+   "year": 1911,
+   "page": "fol. 226",
+   "by": "schranka"
+  },
+  {
+   "scan": 241,
+   "type": "O",
+   "year": 1912,
+   "page": "fol. 228",
+   "by": "schranka"
+  },
+  {
+   "scan": 244,
+   "type": "O",
+   "year": 1913,
+   "page": "fol. 231",
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-23"
+  }
+ ],
+ "scans": 251,
+ "places": [
+  "Bulovka"
+ ],
+ "place_codes": {
+  "Bulovka": 16187
+ }
+}

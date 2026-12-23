@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "archive": "soa-litomerice",
+ "portal": "digi-soalitomerice",
+ "portal_id": "L11-30",
+ "url": "https://digi.soalitomerice.cz/digitalnibadatelna/",
+ "signature": "L11/30",
+ "parish": "Bulovka",
+ "records": {
+  "O": "1915–1947"
+ },
+ "points": [
+  {
+   "scan": 28,
+   "type": "O",
+   "year": 1921,
+   "page": "fol. 23",
+   "by": "schranka"
+  },
+  {
+   "scan": 99,
+   "type": "iO",
+   "letters": "A",
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-23"
+  }
+ ],
+ "places": [
+  "Bulovka"
+ ],
+ "place_codes": {
+  "Bulovka": 16187
+ }
+}
