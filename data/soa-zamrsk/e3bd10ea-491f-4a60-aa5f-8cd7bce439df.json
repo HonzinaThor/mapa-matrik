@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "e3bd10ea-491f-4a60-aa5f-8cd7bce439df",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/e3bd10ea-491f-4a60-aa5f-8cd7bce439df",
+ "signature": "Sbírka matrik Východočeského kraje",
+ "parish": "Sbírka matrik Východočeského kraje",
+ "records": {},
+ "points": [
+  {
+   "scan": 14,
+   "type": "O",
+   "page": "pag. 10",
+   "place": "Roudnice",
+   "by": "schranka"
+  },
+  {
+   "scan": 78,
+   "type": "iO",
+   "letters": "N",
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-23"
+  }
+ ],
+ "scans": 86
+}

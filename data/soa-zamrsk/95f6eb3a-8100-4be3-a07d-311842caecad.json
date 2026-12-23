@@ -18,6 +18,12 @@
    "by": "schranka"
   },
   {
+   "scan": 123,
+   "type": "N",
+   "year": 1737,
+   "by": "schranka"
+  },
+  {
    "scan": 152,
    "type": "N",
    "year": 1740,
@@ -175,6 +181,10 @@
   {
    "by": "schranka",
    "date": "2026-12-22"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-23"
   }
  ]
 }

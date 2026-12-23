@@ -1,0 +1,43 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "e9fbd402-2be5-4025-a912-e4211032c287",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/e9fbd402-2be5-4025-a912-e4211032c287",
+ "signature": "Sbírka matrik Východočeského kraje",
+ "parish": "Sbírka matrik Východočeského kraje",
+ "records": {
+  "N": "1797–1799"
+ },
+ "points": [
+  {
+   "scan": 31,
+   "type": "N",
+   "year": 1797,
+   "place": "Roudnice",
+   "by": "schranka"
+  },
+  {
+   "scan": 35,
+   "type": "N",
+   "year": 1798,
+   "place": "Roudnice",
+   "by": "schranka"
+  },
+  {
+   "scan": 39,
+   "type": "N",
+   "year": 1799,
+   "year_to": 1800,
+   "place": "Roudnice",
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-23"
+  }
+ ],
+ "scans": 292
+}

@@ -1,0 +1,62 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "ece89349-73e6-463a-9ee8-723baee47aff",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/ece89349-73e6-463a-9ee8-723baee47aff",
+ "signature": "Sbírka matrik Východočeského kraje",
+ "parish": "Sbírka matrik Východočeského kraje",
+ "records": {
+  "O": "1811–1819"
+ },
+ "points": [
+  {
+   "scan": 4,
+   "type": "O",
+   "year": 1811,
+   "place": "Bohdaneč",
+   "by": "schranka"
+  },
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1814,
+   "place": "Bohdaneč",
+   "by": "schranka"
+  },
+  {
+   "scan": 16,
+   "type": "O",
+   "year": 1817,
+   "place": "Bohdaneč",
+   "by": "schranka"
+  },
+  {
+   "scan": 18,
+   "type": "O",
+   "year": 1818,
+   "place": "Bohdaneč",
+   "by": "schranka"
+  },
+  {
+   "scan": 196,
+   "type": "O",
+   "year": 1811,
+   "place": "Dědek",
+   "by": "schranka"
+  },
+  {
+   "scan": 197,
+   "type": "O",
+   "year": 1819,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-23"
+  }
+ ],
+ "scans": 206
+}

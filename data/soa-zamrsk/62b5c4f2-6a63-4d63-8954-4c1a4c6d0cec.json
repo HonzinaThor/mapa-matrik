@@ -8,7 +8,7 @@
  "parish": "Libčany",
  "records": {
   "O": "1767–1786",
-  "N": "1780–1783",
+  "N": "1780–1784",
   "Z": "1771"
  },
  "points": [
@@ -25,11 +25,23 @@
    "by": "schranka"
   },
   {
+   "scan": 99,
+   "type": "N",
+   "year": 1784,
+   "by": "schranka"
+  },
+  {
    "scan": 149,
    "type": "O",
    "year": 1772,
    "months": "XI",
    "by": "matriky-index"
+  },
+  {
+   "scan": 158,
+   "type": "O",
+   "year": 1780,
+   "by": "schranka"
   },
   {
    "scan": 190,
@@ -46,6 +58,10 @@
   {
    "by": "schranka",
    "date": "2026-12-21"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-23"
   }
  ]
 }
