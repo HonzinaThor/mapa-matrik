@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6064",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6064",
+ "signature": "N Rozstání 1840–VII 1864 s indexem",
+ "parish": "N Rozstání 1840–VII 1864 s indexem",
+ "records": {
+  "N": "1856"
+ },
+ "points": [
+  {
+   "scan": 67,
+   "type": "N",
+   "year": 1856,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-23"
+  }
+ ]
+}

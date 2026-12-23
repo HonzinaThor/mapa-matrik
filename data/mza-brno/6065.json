@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6065",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6065",
+ "signature": "N Rozstání VIII 1864–1874 s indexem",
+ "parish": "N Rozstání VIII 1864–1874 s indexem",
+ "records": {
+  "N": "1864–1874"
+ },
+ "points": [
+  {
+   "scan": 1,
+   "type": "N",
+   "year": 1864,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-23"
+  }
+ ]
+}

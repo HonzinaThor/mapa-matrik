@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "1995",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/1995",
+ "signature": "O Studnice 1828–1881",
+ "parish": "O Studnice 1828–1881",
+ "records": {
+  "O": "1845–1867"
+ },
+ "points": [
+  {
+   "scan": 25,
+   "type": "O",
+   "year": 1845,
+   "by": "schranka"
+  },
+  {
+   "scan": 56,
+   "type": "O",
+   "year": 1867,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-23"
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6069",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6069",
+ "signature": "O Rozstání 1843–1891 s indexem",
+ "parish": "O Rozstání 1843–1891 s indexem",
+ "records": {
+  "O": "1843–1891"
+ },
+ "points": [
+  {
+   "scan": 22,
+   "type": "O",
+   "year": 1855,
+   "by": "schranka"
+  },
+  {
+   "scan": 83,
+   "type": "O",
+   "year": 1881,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-23"
+  }
+ ]
+}

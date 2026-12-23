@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "1414",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/1414",
+ "signature": "N Krásensko 1831–1865",
+ "parish": "N Krásensko 1831–1865",
+ "records": {
+  "N": "1850"
+ },
+ "points": [
+  {
+   "scan": 73,
+   "type": "N",
+   "year": 1850,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-23"
+  }
+ ]
+}

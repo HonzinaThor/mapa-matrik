@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "1932",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/1932",
+ "signature": "Index N",
+ "parish": "Index N",
+ "records": {
+  "N": "1905"
+ },
+ "points": [
+  {
+   "scan": 86,
+   "type": "N",
+   "year": 1905,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-23"
+  }
+ ]
+}

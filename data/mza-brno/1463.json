@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "1463",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/1463",
+ "signature": "O Krásensko 1829–1887",
+ "parish": "O Krásensko 1829–1887",
+ "records": {
+  "O": "1847–1872"
+ },
+ "points": [
+  {
+   "scan": 25,
+   "type": "O",
+   "year": 1847,
+   "by": "schranka"
+  },
+  {
+   "scan": 62,
+   "type": "O",
+   "year": 1872,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-23"
+  }
+ ]
+}

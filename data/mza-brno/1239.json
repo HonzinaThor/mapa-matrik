@@ -7,7 +7,7 @@
  "signature": "N fara Dědice",
  "parish": "Dědice",
  "records": {
-  "N": "1744–1751"
+  "N": "1744–1762"
  },
  "points": [
   {
@@ -23,12 +23,22 @@
    "year": 1751,
    "months": "II",
    "by": "matriky-index"
+  },
+  {
+   "scan": 220,
+   "type": "N",
+   "year": 1762,
+   "by": "schranka"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-12-11"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-23"
   }
  ],
  "notes": [
