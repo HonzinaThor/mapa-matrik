@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "2189",
+ "url": "https://digi.ceskearchivy.cz/2189",
+ "signature": "Bernartice 25",
+ "parish": "Bernartice",
+ "records": {
+  "Z": "1898–1923"
+ },
+ "points": [
+  {
+   "scan": 141,
+   "type": "Z",
+   "year": 1911,
+   "by": "schranka"
+  },
+  {
+   "scan": 196,
+   "type": "Z",
+   "year": 1915,
+   "by": "schranka"
+  },
+  {
+   "scan": 197,
+   "type": "Z",
+   "year": 1915,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-23"
+  }
+ ]
+}

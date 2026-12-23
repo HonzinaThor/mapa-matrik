@@ -15,12 +15,22 @@
    "type": "Z",
    "year": 1848,
    "by": "schranka"
+  },
+  {
+   "scan": 235,
+   "type": "Z",
+   "year": 1878,
+   "by": "schranka"
   }
  ],
  "sources": [
   {
    "by": "schranka",
    "date": "2026-11-25"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-23"
   }
  ]
 }

@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "3920",
+ "url": "https://digi.ceskearchivy.cz/3920",
+ "signature": "Hroby",
+ "parish": "Hroby",
+ "records": {
+  "Z": "1838–1888"
+ },
+ "points": [
+  {
+   "scan": 53,
+   "type": "Z",
+   "year": 1857,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-23"
+  }
+ ]
+}

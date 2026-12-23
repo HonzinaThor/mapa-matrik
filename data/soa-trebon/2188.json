@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "2188",
+ "url": "https://digi.ceskearchivy.cz/2188",
+ "signature": "Bernartice 24",
+ "parish": "Bernartice",
+ "records": {
+  "Z": "1874–1898"
+ },
+ "points": [
+  {
+   "scan": 17,
+   "type": "Z",
+   "year": 1876,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-23"
+  }
+ ]
+}

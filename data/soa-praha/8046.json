@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "8046",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/8046",
+ "signature": "Lochovice 27",
+ "parish": "Lochovice",
+ "records": {
+  "Z": "1895–1904"
+ },
+ "points": [
+  {
+   "scan": 17,
+   "type": "Z",
+   "year": 1895,
+   "by": "schranka"
+  },
+  {
+   "scan": 119,
+   "type": "Z",
+   "year": 1904,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-23"
+  }
+ ]
+}

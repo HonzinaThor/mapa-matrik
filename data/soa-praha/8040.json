@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "8040",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/8040",
+ "signature": "Lochovice 21",
+ "parish": "Lochovice",
+ "records": {
+  "Z": "1870–1880"
+ },
+ "points": [
+  {
+   "scan": 40,
+   "type": "Z",
+   "year": 1870,
+   "by": "schranka"
+  },
+  {
+   "scan": 66,
+   "type": "Z",
+   "year": 1872,
+   "by": "schranka"
+  },
+  {
+   "scan": 147,
+   "type": "Z",
+   "year": 1880,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-23"
+  }
+ ]
+}

@@ -110,6 +110,12 @@
    "year": 1787,
    "months": "VI",
    "by": "pe-pan"
+  },
+  {
+   "scan": 202,
+   "type": "N",
+   "year": 1823,
+   "by": "schranka"
   }
  ],
  "sources": [
@@ -124,6 +130,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-23"
   }
  ]
 }
