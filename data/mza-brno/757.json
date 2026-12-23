@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "757",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/757",
+ "signature": "O Rozstání 1892–1908 s indexem",
+ "parish": "O Rozstání 1892–1908 s indexem",
+ "records": {
+  "O": "1892–1908"
+ },
+ "points": [
+  {
+   "scan": 43,
+   "type": "O",
+   "year": 1900,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-23"
+  }
+ ]
+}

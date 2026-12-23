@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "13812",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/13812",
+ "signature": "O Rychtářov 1904–1949",
+ "parish": "O Rychtářov 1904–1949",
+ "records": {
+  "O": "1904–1949"
+ },
+ "points": [
+  {
+   "scan": 57,
+   "type": "O",
+   "year": 1929,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-23"
+  }
+ ]
+}

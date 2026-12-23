@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "1930",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/1930",
+ "signature": "O Rychtářov (+ Pařezovice) 1855–1903",
+ "parish": "O Rychtářov (+ Pařezovice) 1855–1903",
+ "records": {
+  "O": "1855–1903"
+ },
+ "points": [
+  {
+   "scan": 4,
+   "type": "O",
+   "year": 1857,
+   "by": "schranka"
+  },
+  {
+   "scan": 37,
+   "type": "O",
+   "year": 1887,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-23"
+  }
+ ]
+}

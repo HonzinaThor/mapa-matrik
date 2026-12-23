@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be878e64-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be878e64-f13c-102f-8255-0050568c0263",
+ "signature": "N Horní Bečva 1873–1888",
+ "parish": "N Horní Bečva 1873–1888",
+ "records": {
+  "N": "1873–1888"
+ },
+ "points": [
+  {
+   "scan": 99,
+   "type": "N",
+   "year": 1880,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-23"
+  }
+ ]
+}

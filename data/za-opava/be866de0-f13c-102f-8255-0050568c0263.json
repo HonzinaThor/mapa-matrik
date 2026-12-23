@@ -1,0 +1,56 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be866de0-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be866de0-f13c-102f-8255-0050568c0263",
+ "signature": "O",
+ "parish": "O",
+ "records": {
+  "O": "1794–1840"
+ },
+ "points": [
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1794,
+   "by": "schranka"
+  },
+  {
+   "scan": 7,
+   "type": "O",
+   "year": 1795,
+   "by": "schranka"
+  },
+  {
+   "scan": 18,
+   "type": "O",
+   "year": 1812,
+   "by": "schranka"
+  },
+  {
+   "scan": 27,
+   "type": "O",
+   "year": 1822,
+   "by": "schranka"
+  },
+  {
+   "scan": 40,
+   "type": "O",
+   "year": 1834,
+   "by": "schranka"
+  },
+  {
+   "scan": 53,
+   "type": "O",
+   "year": 1840,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-23"
+  }
+ ]
+}

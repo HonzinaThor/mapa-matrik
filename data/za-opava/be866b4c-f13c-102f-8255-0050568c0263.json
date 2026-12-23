@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be866b4c-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be866b4c-f13c-102f-8255-0050568c0263",
+ "signature": "N",
+ "parish": "N",
+ "records": {
+  "N": "1789–1807"
+ },
+ "points": [
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1789,
+   "by": "schranka"
+  },
+  {
+   "scan": 41,
+   "type": "N",
+   "year": 1803,
+   "by": "schranka"
+  },
+  {
+   "scan": 53,
+   "type": "N",
+   "year": 1807,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-23"
+  }
+ ]
+}

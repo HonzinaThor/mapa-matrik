@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be866bba-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be866bba-f13c-102f-8255-0050568c0263",
+ "signature": "N",
+ "parish": "N",
+ "records": {
+  "N": "1816–1826"
+ },
+ "points": [
+  {
+   "scan": 3,
+   "type": "N",
+   "year": 1816,
+   "by": "schranka"
+  },
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1822,
+   "by": "schranka"
+  },
+  {
+   "scan": 32,
+   "type": "N",
+   "year": 1826,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-23"
+  }
+ ]
+}

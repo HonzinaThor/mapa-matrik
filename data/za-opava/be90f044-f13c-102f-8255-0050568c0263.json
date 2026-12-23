@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be90f044-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be90f044-f13c-102f-8255-0050568c0263",
+ "signature": "O Horní Bečva 1904–1928",
+ "parish": "O Horní Bečva 1904–1928",
+ "records": {
+  "O": "1904–1928"
+ },
+ "points": [
+  {
+   "scan": 78,
+   "type": "O",
+   "year": 1911,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-23"
+  }
+ ]
+}

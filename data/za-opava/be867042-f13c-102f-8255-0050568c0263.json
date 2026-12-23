@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be867042-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be867042-f13c-102f-8255-0050568c0263",
+ "signature": "N Čeladná 1876–1898",
+ "parish": "N Čeladná 1876–1898",
+ "records": {
+  "N": "1876–1898"
+ },
+ "points": [
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1878,
+   "by": "schranka"
+  },
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1881,
+   "by": "schranka"
+  },
+  {
+   "scan": 139,
+   "type": "N",
+   "year": 1886,
+   "by": "schranka"
+  },
+  {
+   "scan": 284,
+   "type": "N",
+   "year": 1892,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-23"
+  }
+ ]
+}
