@@ -9,7 +9,7 @@
  "records": {
   "O": "1786–1851",
   "N": "1786–1828",
-  "Z": "1794–1851"
+  "Z": "1791–1851"
  },
  "points": [
   {
@@ -49,6 +49,12 @@
    "by": "schranka"
   },
   {
+   "scan": 142,
+   "type": "O",
+   "year": 1796,
+   "by": "schranka"
+  },
+  {
    "scan": 149,
    "type": "O",
    "year": 1818,
@@ -64,6 +70,12 @@
    "scan": 199,
    "type": "O",
    "year": 1851,
+   "by": "schranka"
+  },
+  {
+   "scan": 214,
+   "type": "Z",
+   "year": 1791,
    "by": "schranka"
   },
   {
@@ -117,6 +129,10 @@
   {
    "by": "schranka",
    "date": "2026-12-22"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-24"
   }
  ],
  "scans": 285

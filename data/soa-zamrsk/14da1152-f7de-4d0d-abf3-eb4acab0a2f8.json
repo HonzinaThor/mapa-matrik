@@ -11,6 +11,12 @@
  },
  "points": [
   {
+   "scan": 104,
+   "type": "N",
+   "year": 1739,
+   "by": "schranka"
+  },
+  {
    "scan": 108,
    "type": "N",
    "year": 1740,
@@ -21,6 +27,12 @@
    "type": "N",
    "year": 1744,
    "by": "vmachek"
+  },
+  {
+   "scan": 157,
+   "type": "N",
+   "year": 1744,
+   "by": "schranka"
   },
   {
    "scan": 167,
@@ -35,6 +47,12 @@
    "months": "I",
    "page": "342",
    "by": "bammalus"
+  },
+  {
+   "scan": 180,
+   "type": "N",
+   "year": 1747,
+   "by": "schranka"
   },
   {
    "scan": 184,
@@ -225,6 +243,10 @@
   {
    "by": "schranka",
    "date": "2026-12-23"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-24"
   }
  ]
 }

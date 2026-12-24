@@ -7,7 +7,7 @@
  "signature": "167-26",
  "parish": "Úpice",
  "records": {
-  "O": "1757–1759"
+  "O": "1757–1760"
  },
  "points": [
   {
@@ -23,12 +23,22 @@
    "year": 1759,
    "months": "XI",
    "by": "schranka"
+  },
+  {
+   "scan": 55,
+   "type": "O",
+   "year": 1760,
+   "by": "schranka"
   }
  ],
  "sources": [
   {
    "by": "schranka",
    "date": "2026-12-20"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-24"
   }
  ]
 }

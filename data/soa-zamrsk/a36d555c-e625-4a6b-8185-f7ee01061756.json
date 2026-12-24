@@ -13,6 +13,25 @@
  },
  "points": [
   {
+   "scan": 98,
+   "type": "N",
+   "year": 1735,
+   "months": "III",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 99,
+   "type": "N",
+   "year": 1735,
+   "by": "schranka"
+  },
+  {
+   "scan": 297,
+   "type": "O",
+   "year": 1734,
+   "by": "schranka"
+  },
+  {
    "scan": 312,
    "type": "O",
    "year": 1739,
@@ -37,11 +56,22 @@
    "by": "vmachek"
   },
   {
-   "scan": 98,
-   "type": "N",
-   "year": 1735,
-   "months": "III",
-   "by": "rudakvapil"
+   "scan": 411,
+   "type": "Z",
+   "year": 1733,
+   "by": "schranka"
+  },
+  {
+   "scan": 431,
+   "type": "Z",
+   "year": 1739,
+   "by": "schranka"
+  },
+  {
+   "scan": 433,
+   "type": "Z",
+   "year": 1740,
+   "by": "schranka"
   },
   {
    "scan": 504,
@@ -73,6 +103,10 @@
   {
    "by": "rudakvapil",
    "date": "2026-12-20"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-24"
   }
  ]
 }

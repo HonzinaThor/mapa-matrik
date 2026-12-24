@@ -8,15 +8,27 @@
  "parish": "Červený Kostelec",
  "records": {
   "O": "1785–1806",
-  "N": "1789–1805",
-  "Z": "1793–1806"
+  "N": "1786–1805",
+  "Z": "1793–1810"
  },
  "points": [
+  {
+   "scan": 6,
+   "type": "N",
+   "year": 1786,
+   "by": "schranka"
+  },
   {
    "scan": 14,
    "type": "N",
    "year": 1789,
    "months": "XII",
+   "by": "schranka"
+  },
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1790,
    "by": "schranka"
   },
   {
@@ -89,6 +101,12 @@
    "by": "schranka"
   },
   {
+   "scan": 76,
+   "type": "Z",
+   "year": 1810,
+   "by": "schranka"
+  },
+  {
    "scan": 80,
    "type": "O",
    "year": 1785,
@@ -124,6 +142,10 @@
   {
    "by": "schranka",
    "date": "2026-12-22"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-24"
   }
  ],
  "places": [
