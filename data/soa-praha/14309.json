@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "14309",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/14309",
+ "signature": "Rataje nad Sázavou 28",
+ "parish": "Rataje nad Sázavou",
+ "records": {
+  "O": "1931"
+ },
+ "points": [
+  {
+   "scan": 314,
+   "type": "O",
+   "year": 1931,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-24"
+  }
+ ],
+ "scans": 405
+}

@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "11090",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/11090",
+ "signature": "Rataje nad Sázavou 10",
+ "parish": "Rataje nad Sázavou",
+ "records": {
+  "O": "1837"
+ },
+ "points": [
+  {
+   "scan": 19,
+   "type": "O",
+   "year": 1837,
+   "by": "schranka"
+  },
+  {
+   "scan": 65,
+   "type": "O",
+   "year": 1837,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-24"
+  }
+ ],
+ "scans": 109
+}

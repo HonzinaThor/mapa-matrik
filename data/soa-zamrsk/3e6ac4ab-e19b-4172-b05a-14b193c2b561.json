@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "3e6ac4ab-e19b-4172-b05a-14b193c2b561",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/3e6ac4ab-e19b-4172-b05a-14b193c2b561",
+ "signature": "Sbírka Východočeského",
+ "parish": "Sbírka Východočeského",
+ "records": {
+  "O": "1928"
+ },
+ "points": [
+  {
+   "scan": 24,
+   "type": "O",
+   "year": 1928,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-24"
+  }
+ ],
+ "scans": 72
+}

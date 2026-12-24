@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "dd8af6c8-188e-4fa1-9340-a09ea4ccf934",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/dd8af6c8-188e-4fa1-9340-a09ea4ccf934",
+ "signature": "Sbírka Východočeského",
+ "parish": "Sbírka Východočeského",
+ "records": {
+  "O": "1853–1858"
+ },
+ "points": [
+  {
+   "scan": 40,
+   "type": "O",
+   "year": 1853,
+   "by": "schranka"
+  },
+  {
+   "scan": 52,
+   "type": "O",
+   "year": 1858,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-24"
+  }
+ ],
+ "scans": 119
+}
