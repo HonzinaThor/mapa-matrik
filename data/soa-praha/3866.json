@@ -7,9 +7,15 @@
  "signature": "Benešov 26 – N/O/Z 1755–1791 + rejstříky",
  "parish": "Benešov 26 – N/O/Z 1755–1791 + rejstříky",
  "records": {
-  "N": "1784"
+  "N": "1757–1784"
  },
  "points": [
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1757,
+   "by": "schranka"
+  },
   {
    "scan": 122,
    "type": "N",
@@ -21,6 +27,10 @@
   {
    "by": "schranka",
    "date": "2026-12-21"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-24"
   }
  ]
 }

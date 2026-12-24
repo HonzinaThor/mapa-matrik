@@ -7,10 +7,16 @@
  "signature": "Bystřice 02 – N/O/Z 1725–1749 (česky",
  "parish": "Bystřice 02 – N/O/Z 1725–1749 (česky",
  "records": {
-  "N": "1743–1744",
-  "O": "1743"
+  "N": "1740–1744",
+  "O": "1738–1743"
  },
  "points": [
+  {
+   "scan": 211,
+   "type": "N",
+   "year": 1740,
+   "by": "schranka"
+  },
   {
    "scan": 269,
    "type": "N",
@@ -24,6 +30,12 @@
    "by": "schranka"
   },
   {
+   "scan": 440,
+   "type": "O",
+   "year": 1738,
+   "by": "schranka"
+  },
+  {
    "scan": 465,
    "type": "O",
    "year": 1743,
@@ -34,6 +46,10 @@
   {
    "by": "schranka",
    "date": "2026-12-22"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-24"
   }
  ]
 }

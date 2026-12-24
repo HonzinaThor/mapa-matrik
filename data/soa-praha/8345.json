@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "8345",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/8345",
+ "signature": "Maršovice 02 – N 1744–71",
+ "parish": "Maršovice 02 – N 1744–71",
+ "records": {
+  "N": "1759–1763",
+  "O": "1747–1902"
+ },
+ "points": [
+  {
+   "scan": 45,
+   "type": "N",
+   "year": 1759,
+   "by": "schranka"
+  },
+  {
+   "scan": 57,
+   "type": "N",
+   "year": 1763,
+   "by": "schranka"
+  },
+  {
+   "scan": 93,
+   "type": "O",
+   "year": 1747,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-24"
+  }
+ ]
+}

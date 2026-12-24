@@ -18,6 +18,24 @@
    "by": "matriky-index"
   },
   {
+   "scan": 429,
+   "type": "Z",
+   "year": 1787,
+   "by": "schranka"
+  },
+  {
+   "scan": 438,
+   "type": "Z",
+   "year": 1829,
+   "by": "schranka"
+  },
+  {
+   "scan": 439,
+   "type": "Z",
+   "year": 1832,
+   "by": "schranka"
+  },
+  {
    "scan": 482,
    "type": "Z",
    "year": 1803,
@@ -92,6 +110,10 @@
   {
    "by": "schranka",
    "date": "2026-12-21"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-24"
   }
  ]
 }

@@ -8,7 +8,7 @@
  "parish": "Benešov 22 – N 1790–1831",
  "records": {
   "N": "1794–1823",
-  "O": "1799–1814",
+  "O": "1799–1828",
   "Z": "1797–1827"
  },
  "points": [
@@ -16,6 +16,12 @@
    "scan": 72,
    "type": "N",
    "year": 1814,
+   "by": "schranka"
+  },
+  {
+   "scan": 72,
+   "type": "N",
+   "year": 1815,
    "by": "schranka"
   },
   {
@@ -40,6 +46,18 @@
    "scan": 218,
    "type": "O",
    "year": 1814,
+   "by": "schranka"
+  },
+  {
+   "scan": 220,
+   "type": "O",
+   "year": 1828,
+   "by": "schranka"
+  },
+  {
+   "scan": 220,
+   "type": "O",
+   "year": 1826,
    "by": "schranka"
   },
   {
@@ -89,6 +107,10 @@
   {
    "by": "schranka",
    "date": "2026-12-21"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-24"
   }
  ]
 }

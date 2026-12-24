@@ -7,7 +7,7 @@
  "signature": "Benešov 06 – N 1737–1757 (česky",
  "parish": "Benešov 06 – N 1737–1757 (česky",
  "records": {
-  "N": "1744–1753"
+  "N": "1744–1754"
  },
  "points": [
   {
@@ -17,15 +17,33 @@
    "by": "schranka"
   },
   {
+   "scan": 165,
+   "type": "N",
+   "year": 1745,
+   "by": "schranka"
+  },
+  {
    "scan": 172,
    "type": "N",
    "year": 1745,
    "by": "schranka"
   },
   {
+   "scan": 209,
+   "type": "N",
+   "year": 1747,
+   "by": "schranka"
+  },
+  {
    "scan": 243,
    "type": "N",
    "year": 1748,
+   "by": "schranka"
+  },
+  {
+   "scan": 258,
+   "type": "N",
+   "year": 1749,
    "by": "schranka"
   },
   {
@@ -45,12 +63,22 @@
    "type": "N",
    "year": 1753,
    "by": "schranka"
+  },
+  {
+   "scan": 390,
+   "type": "N",
+   "year": 1754,
+   "by": "schranka"
   }
  ],
  "sources": [
   {
    "by": "schranka",
    "date": "2026-12-21"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-24"
   }
  ]
 }

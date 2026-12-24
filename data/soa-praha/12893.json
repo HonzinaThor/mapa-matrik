@@ -7,7 +7,7 @@
  "signature": "Postupice 33 – Z Bedřichovice",
  "parish": "Postupice 33 – Z Bedřichovice",
  "records": {
-  "Z": "1785"
+  "Z": "1785–1786"
  },
  "points": [
   {
@@ -15,12 +15,22 @@
    "type": "Z",
    "year": 1785,
    "by": "schranka"
+  },
+  {
+   "scan": 4,
+   "type": "Z",
+   "year": 1786,
+   "by": "schranka"
   }
  ],
  "sources": [
   {
    "by": "schranka",
    "date": "2026-12-21"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-24"
   }
  ]
 }
