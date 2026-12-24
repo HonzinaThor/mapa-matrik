@@ -154,6 +154,20 @@
    "by": "ochaloup"
   },
   {
+   "scan": 37,
+   "type": "iN",
+   "year": 1672,
+   "letters": "K",
+   "by": "schranka"
+  },
+  {
+   "scan": 38,
+   "type": "iN",
+   "year": 1756,
+   "letters": "K",
+   "by": "schranka"
+  },
+  {
    "scan": 40,
    "type": "iN",
    "year": 1728,
@@ -279,6 +293,10 @@
   {
    "by": "ochaloup",
    "date": "2026-12-23"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-24"
   }
  ]
 }

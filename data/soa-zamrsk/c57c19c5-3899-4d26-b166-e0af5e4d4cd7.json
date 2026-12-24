@@ -299,10 +299,22 @@
    "by": "ochaloup"
   },
   {
+   "scan": 106,
+   "type": "N",
+   "year": 1767,
+   "by": "schranka"
+  },
+  {
    "scan": 110,
    "type": "N",
    "year": 1768,
    "by": "vmachek"
+  },
+  {
+   "scan": 112,
+   "type": "N",
+   "year": 1769,
+   "by": "schranka"
   },
   {
    "scan": 124,
@@ -591,6 +603,10 @@
   {
    "by": "ochaloup",
    "date": "2026-12-21"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-24"
   }
  ],
  "district": "Havlíčkův Brod",
