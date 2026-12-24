@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "14310",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/14310",
+ "signature": "Rataje nad Sázavou 29",
+ "parish": "Rataje nad Sázavou",
+ "records": {
+  "Z": "1918"
+ },
+ "points": [
+  {
+   "scan": 114,
+   "type": "Z",
+   "year": 1918,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-24"
+  }
+ ],
+ "scans": 202
+}

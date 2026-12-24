@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "11092",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/11092",
+ "signature": "Rataje nad Sázavou 12",
+ "parish": "Rataje nad Sázavou",
+ "records": {
+  "Z": "1822"
+ },
+ "points": [
+  {
+   "scan": 13,
+   "type": "Z",
+   "year": 1822,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-24"
+  }
+ ],
+ "scans": 72
+}

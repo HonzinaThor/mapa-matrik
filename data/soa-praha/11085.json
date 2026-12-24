@@ -1,0 +1,45 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "11085",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/11085",
+ "signature": "Rataje nad Sázavou 05",
+ "parish": "Rataje nad Sázavou",
+ "records": {
+  "N": "1796–1804"
+ },
+ "points": [
+  {
+   "scan": 95,
+   "type": "N",
+   "year": 1796,
+   "by": "schranka"
+  },
+  {
+   "scan": 110,
+   "type": "N",
+   "year": 1799,
+   "by": "schranka"
+  },
+  {
+   "scan": 123,
+   "type": "N",
+   "year": 1802,
+   "by": "schranka"
+  },
+  {
+   "scan": 139,
+   "type": "N",
+   "year": 1804,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-24"
+  }
+ ],
+ "scans": 185
+}

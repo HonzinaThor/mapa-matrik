@@ -27,6 +27,12 @@
    "by": "vmachek"
   },
   {
+   "scan": 5,
+   "type": "O",
+   "year": 1793,
+   "by": "schranka"
+  },
+  {
    "scan": 6,
    "type": "O",
    "year": 1797,
@@ -307,6 +313,10 @@
   {
    "by": "ochaloup",
    "date": "2026-12-21"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-24"
   }
  ],
  "district": "Havlíčkův Brod",
