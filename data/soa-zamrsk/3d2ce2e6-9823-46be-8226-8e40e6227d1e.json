@@ -51,6 +51,12 @@
    "by": "vmachek"
   },
   {
+   "scan": 178,
+   "type": "Z",
+   "year": 1758,
+   "by": "schranka"
+  },
+  {
    "scan": 185,
    "type": "Z",
    "year": 1760,
@@ -77,6 +83,10 @@
   {
    "by": "schranka",
    "date": "2026-12-22"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-24"
   }
  ]
 }
