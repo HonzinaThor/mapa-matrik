@@ -51,6 +51,30 @@
    "by": "schranka"
   },
   {
+   "scan": 98,
+   "type": "Z",
+   "year": 1788,
+   "by": "schranka"
+  },
+  {
+   "scan": 98,
+   "type": "Z",
+   "year": 1797,
+   "by": "schranka"
+  },
+  {
+   "scan": 98,
+   "type": "Z",
+   "year": 1800,
+   "by": "schranka"
+  },
+  {
+   "scan": 99,
+   "type": "Z",
+   "year": 1803,
+   "by": "schranka"
+  },
+  {
    "scan": 105,
    "type": "Z",
    "year": 1822,
@@ -65,6 +89,10 @@
   {
    "by": "schranka",
    "date": "2026-12-21"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-24"
   }
  ]
 }
