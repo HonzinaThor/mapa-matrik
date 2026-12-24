@@ -11,11 +11,35 @@
  },
  "points": [
   {
+   "scan": 5,
+   "type": "O",
+   "year": 1750,
+   "by": "schranka"
+  },
+  {
+   "scan": 22,
+   "type": "O",
+   "year": 1754,
+   "by": "schranka"
+  },
+  {
+   "scan": 23,
+   "type": "O",
+   "year": 1754,
+   "by": "schranka"
+  },
+  {
    "scan": 44,
    "type": "O",
    "year": 1758,
    "months": "XI",
    "by": "rudakvapil"
+  },
+  {
+   "scan": 60,
+   "type": "O",
+   "year": 1763,
+   "by": "schranka"
   },
   {
    "scan": 63,
@@ -63,6 +87,10 @@
   {
    "by": "schranka",
    "date": "2026-12-21"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-24"
   }
  ]
 }

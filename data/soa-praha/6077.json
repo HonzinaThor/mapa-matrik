@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "6077",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/6077",
+ "signature": "Jankov 01 – N/O/Z 1703–84 (oddací část: snímek = strana + 7",
+ "parish": "Jankov 01 – N/O/Z 1703–84 (oddací část: snímek = strana +",
+ "records": {
+  "O": "1758–1772"
+ },
+ "points": [
+  {
+   "scan": 424,
+   "type": "O",
+   "year": 1758,
+   "by": "schranka"
+  },
+  {
+   "scan": 446,
+   "type": "O",
+   "year": 1768,
+   "by": "schranka"
+  },
+  {
+   "scan": 451,
+   "type": "O",
+   "year": 1772,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-24"
+  }
+ ]
+}

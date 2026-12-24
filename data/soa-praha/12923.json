@@ -7,7 +7,9 @@
  "signature": "Postupice 03 – N 1717–1741 (chronologicky; 7–9/1725 = sn. 77",
  "parish": "Postupice 03 – N 1717–1741 (chronologicky; 7–9/1725 = sn.",
  "records": {
-  "N": "1725"
+  "N": "1725–1738",
+  "O": "1718–1742",
+  "Z": "1741"
  },
  "points": [
   {
@@ -15,12 +17,142 @@
    "type": "N",
    "year": 1725,
    "by": "schranka"
+  },
+  {
+   "scan": 84,
+   "type": "N",
+   "year": 1726,
+   "by": "schranka"
+  },
+  {
+   "scan": 107,
+   "type": "N",
+   "year": 1728,
+   "by": "schranka"
+  },
+  {
+   "scan": 145,
+   "type": "N",
+   "year": 1731,
+   "by": "schranka"
+  },
+  {
+   "scan": 152,
+   "type": "N",
+   "year": 1732,
+   "by": "schranka"
+  },
+  {
+   "scan": 201,
+   "type": "O",
+   "year": 1718,
+   "by": "schranka"
+  },
+  {
+   "scan": 202,
+   "type": "O",
+   "year": 1719,
+   "by": "schranka"
+  },
+  {
+   "scan": 206,
+   "type": "O",
+   "year": 1720,
+   "by": "schranka"
+  },
+  {
+   "scan": 217,
+   "type": "O",
+   "year": 1726,
+   "by": "schranka"
+  },
+  {
+   "scan": 219,
+   "type": "O",
+   "year": 1726,
+   "by": "schranka"
+  },
+  {
+   "scan": 228,
+   "type": "O",
+   "year": 1729,
+   "by": "schranka"
+  },
+  {
+   "scan": 238,
+   "type": "O",
+   "year": 1733,
+   "by": "schranka"
+  },
+  {
+   "scan": 240,
+   "type": "O",
+   "year": 1734,
+   "by": "schranka"
+  },
+  {
+   "scan": 249,
+   "type": "O",
+   "year": 1736,
+   "by": "schranka"
+  },
+  {
+   "scan": 255,
+   "type": "O",
+   "year": 1738,
+   "by": "schranka"
+  },
+  {
+   "scan": 256,
+   "type": "O",
+   "year": 1739,
+   "by": "schranka"
+  },
+  {
+   "scan": 263,
+   "type": "O",
+   "year": 1741,
+   "by": "schranka"
+  },
+  {
+   "scan": 265,
+   "type": "O",
+   "year": 1741,
+   "by": "schranka"
+  },
+  {
+   "scan": 267,
+   "type": "O",
+   "year": 1742,
+   "by": "schranka"
+  },
+  {
+   "scan": 317,
+   "type": "N",
+   "year": 1737,
+   "by": "schranka"
+  },
+  {
+   "scan": 327,
+   "type": "N",
+   "year": 1738,
+   "by": "schranka"
+  },
+  {
+   "scan": 433,
+   "type": "Z",
+   "year": 1741,
+   "by": "schranka"
   }
  ],
  "sources": [
   {
    "by": "schranka",
    "date": "2026-12-21"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-24"
   }
  ]
 }

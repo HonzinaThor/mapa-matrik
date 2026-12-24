@@ -40,6 +40,12 @@
    "by": "rudakvapil"
   },
   {
+   "scan": 235,
+   "type": "O",
+   "year": 1769,
+   "by": "schranka"
+  },
+  {
    "scan": 259,
    "type": "O",
    "year": 1773,
@@ -65,6 +71,10 @@
   {
    "by": "rudakvapil",
    "date": "2026-12-20"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-24"
   }
  ]
 }

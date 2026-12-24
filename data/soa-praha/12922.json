@@ -17,13 +17,31 @@
    "by": "schranka"
   },
   {
+   "scan": 34,
+   "type": "N",
+   "year": 1744,
+   "by": "schranka"
+  },
+  {
    "scan": 38,
    "type": "N",
    "year": 1744,
    "by": "schranka"
   },
   {
+   "scan": 41,
+   "type": "N",
+   "year": 1744,
+   "by": "schranka"
+  },
+  {
    "scan": 47,
+   "type": "N",
+   "year": 1745,
+   "by": "schranka"
+  },
+  {
+   "scan": 53,
    "type": "N",
    "year": 1745,
    "by": "schranka"
@@ -60,6 +78,18 @@
    "by": "schranka"
   },
   {
+   "scan": 160,
+   "type": "N",
+   "year": 1755,
+   "by": "schranka"
+  },
+  {
+   "scan": 182,
+   "type": "N",
+   "year": 1757,
+   "by": "schranka"
+  },
+  {
    "scan": 280,
    "type": "N",
    "year": 1768,
@@ -72,9 +102,21 @@
    "by": "schranka"
   },
   {
+   "scan": 311,
+   "type": "N",
+   "year": 1773,
+   "by": "schranka"
+  },
+  {
    "scan": 318,
    "type": "N",
    "year": 1775,
+   "by": "schranka"
+  },
+  {
+   "scan": 324,
+   "type": "N",
+   "year": 1776,
    "by": "schranka"
   },
   {
@@ -109,6 +151,12 @@
    "by": "rudakvapil"
   },
   {
+   "scan": 344,
+   "type": "N",
+   "year": 1780,
+   "by": "schranka"
+  },
+  {
    "scan": 354,
    "type": "N",
    "year": 1782,
@@ -123,6 +171,10 @@
   {
    "by": "schranka",
    "date": "2026-12-21"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-24"
   }
  ]
 }
