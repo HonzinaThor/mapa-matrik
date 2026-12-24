@@ -103,6 +103,20 @@
    "year": 1776,
    "months": "I–V",
    "by": "ochaloup"
+  },
+  {
+   "scan": 46,
+   "type": "Z",
+   "year": 1777,
+   "page": "str. 89–90",
+   "by": "schranka"
+  },
+  {
+   "scan": 47,
+   "type": "Z",
+   "year": 1778,
+   "page": "str. 91–92",
+   "by": "schranka"
   }
  ],
  "sources": [
@@ -121,6 +135,10 @@
   {
    "by": "ochaloup",
    "date": "2026-12-21"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-24"
   }
  ],
  "district": "Havlíčkův Brod",

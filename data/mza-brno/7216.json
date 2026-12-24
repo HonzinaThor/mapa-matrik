@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "7216",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/7216",
+ "signature": "kniha 16400",
+ "parish": "kniha",
+ "records": {
+  "N": "1868"
+ },
+ "points": [
+  {
+   "scan": 58,
+   "type": "N",
+   "year": 1868,
+   "by": "schranka"
+  },
+  {
+   "scan": 58,
+   "type": "N",
+   "year": 1868,
+   "page": "fol. 57",
+   "place": "Pořežín",
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-24"
+  }
+ ],
+ "scans": 67
+}

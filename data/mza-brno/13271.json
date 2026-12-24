@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "13271",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/13271",
+ "signature": "kniha 16421",
+ "parish": "kniha",
+ "records": {
+  "O": "1896"
+ },
+ "points": [
+  {
+   "scan": 3,
+   "type": "O",
+   "year": 1896,
+   "by": "schranka"
+  },
+  {
+   "scan": 3,
+   "type": "O",
+   "year": 1896,
+   "place": "Pořežín",
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-24"
+  }
+ ],
+ "scans": 25
+}
