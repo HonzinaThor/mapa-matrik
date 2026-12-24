@@ -84,56 +84,6 @@
    "by": "schranka"
   },
   {
-   "scan": 66,
-   "type": "N",
-   "year": 1838,
-   "year_to": 1839,
-   "page": "130–131",
-   "by": "schranka"
-  },
-  {
-   "scan": 67,
-   "type": "N",
-   "year": 1839,
-   "months": "VII–XI",
-   "by": "schranka"
-  },
-  {
-   "scan": 68,
-   "type": "N",
-   "year": 1839,
-   "year_to": 1840,
-   "months": "XI–IV",
-   "by": "schranka"
-  },
-  {
-   "scan": 69,
-   "type": "N",
-   "year": 1840,
-   "months": "V–X",
-   "by": "schranka"
-  },
-  {
-   "scan": 75,
-   "type": "N",
-   "year": 1842,
-   "months": "IX",
-   "by": "schranka"
-  },
-  {
-   "scan": 99,
-   "type": "N",
-   "year": 1850,
-   "by": "O-Palda"
-  },
-  {
-   "scan": 130,
-   "type": "N",
-   "year": 1858,
-   "months": "XII",
-   "by": "schranka"
-  },
-  {
    "scan": 51,
    "type": "N",
    "year": 1829,
@@ -186,7 +136,22 @@
    "type": "N",
    "year": 1838,
    "year_to": 1839,
+   "page": "130–131",
+   "by": "schranka"
+  },
+  {
+   "scan": 66,
+   "type": "N",
+   "year": 1838,
+   "year_to": 1839,
    "by": "nvkyrk"
+  },
+  {
+   "scan": 67,
+   "type": "N",
+   "year": 1839,
+   "months": "VII–XI",
+   "by": "schranka"
   },
   {
    "scan": 67,
@@ -200,7 +165,68 @@
    "type": "N",
    "year": 1839,
    "year_to": 1840,
+   "months": "XI–IV",
+   "by": "schranka"
+  },
+  {
+   "scan": 68,
+   "type": "N",
+   "year": 1839,
+   "year_to": 1840,
    "by": "nvkyrk"
+  },
+  {
+   "scan": 69,
+   "type": "N",
+   "year": 1840,
+   "months": "V–X",
+   "by": "schranka"
+  },
+  {
+   "scan": 71,
+   "type": "N",
+   "year": 1840,
+   "year_to": 1841,
+   "months": "XII–V",
+   "page": "140–141",
+   "by": "schranka"
+  },
+  {
+   "scan": 72,
+   "type": "N",
+   "year": 1841,
+   "months": "V–IX",
+   "page": "142–143",
+   "by": "schranka"
+  },
+  {
+   "scan": 73,
+   "type": "N",
+   "year": 1841,
+   "year_to": 1842,
+   "months": "IX–I",
+   "page": "144–145",
+   "by": "schranka"
+  },
+  {
+   "scan": 75,
+   "type": "N",
+   "year": 1842,
+   "months": "IX",
+   "by": "schranka"
+  },
+  {
+   "scan": 99,
+   "type": "N",
+   "year": 1850,
+   "by": "O-Palda"
+  },
+  {
+   "scan": 130,
+   "type": "N",
+   "year": 1858,
+   "months": "XII",
+   "by": "schranka"
   }
  ],
  "sources": [
@@ -215,6 +241,10 @@
   {
    "by": "nvkyrk",
    "date": "2026-12-23"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-24"
   }
  ]
 }
