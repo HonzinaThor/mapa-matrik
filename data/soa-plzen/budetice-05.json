@@ -51,10 +51,131 @@
    "by": "schranka"
   },
   {
+   "scan": 114,
+   "type": "O",
+   "year": 1761,
+   "months": "V–X",
+   "page": "fol. 130",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 115,
+   "type": "O",
+   "year": 1761,
+   "year_to": 1762,
+   "months": "XI–X",
+   "page": "fol. 131",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 116,
    "type": "O",
    "year": 1762,
    "by": "schranka"
+  },
+  {
+   "scan": 117,
+   "type": "O",
+   "year": 1762,
+   "year_to": 1763,
+   "months": "XI–V",
+   "page": "fol. 133",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 118,
+   "type": "O",
+   "year": 1763,
+   "months": "V–X",
+   "page": "fol. 134",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 119,
+   "type": "O",
+   "year": 1763,
+   "year_to": 1764,
+   "months": "XI–IV",
+   "page": "fol. 135",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 120,
+   "type": "O",
+   "year": 1764,
+   "months": "V–X",
+   "page": "fol. 136",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 121,
+   "type": "O",
+   "year": 1764,
+   "year_to": 1765,
+   "months": "X–VIII",
+   "page": "fol. 137",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 122,
+   "type": "O",
+   "year": 1765,
+   "months": "X–XI",
+   "page": "fol. 138",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 123,
+   "type": "O",
+   "year": 1765,
+   "year_to": 1766,
+   "months": "XI–XI",
+   "page": "fol. 139",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 124,
+   "type": "O",
+   "year": 1767,
+   "year_to": 1768,
+   "months": "X–V",
+   "page": "fol. 140",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 125,
+   "type": "O",
+   "year": 1768,
+   "months": "VIII–XI",
+   "page": "fol. 141",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 126,
+   "type": "O",
+   "year": 1768,
+   "year_to": 1769,
+   "months": "XI–X",
+   "page": "fol. 142",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 127,
+   "type": "O",
+   "year": 1769,
+   "year_to": 1770,
+   "months": "X–X",
+   "page": "fol. 143",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 128,
+   "type": "O",
+   "year": 1770,
+   "year_to": 1771,
+   "months": "X–I",
+   "page": "fol. 144",
+   "by": "HonzinaThor"
   },
   {
    "scan": 132,
@@ -101,6 +222,10 @@
   },
   {
    "by": "schranka",
+   "date": "2026-12-25"
+  },
+  {
+   "by": "HonzinaThor",
    "date": "2026-12-25"
   }
  ]

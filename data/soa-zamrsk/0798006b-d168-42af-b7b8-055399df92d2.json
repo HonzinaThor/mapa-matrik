@@ -12,11 +12,80 @@
  "scans": 61,
  "points": [
   {
+   "scan": 22,
+   "type": "O",
+   "year": 1752,
+   "months": "II–XI",
+   "page": "36–37",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 23,
    "type": "O",
    "year": 1753,
    "months": "IX",
    "by": "rudakvapil"
+  },
+  {
+   "scan": 24,
+   "type": "O",
+   "year": 1753,
+   "year_to": 1754,
+   "months": "XI–II",
+   "page": "40–41",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 26,
+   "type": "O",
+   "year": 1755,
+   "months": "I–X",
+   "page": "44–45",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 27,
+   "type": "O",
+   "year": 1755,
+   "year_to": 1756,
+   "months": "XI–V",
+   "page": "46–47",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 28,
+   "type": "O",
+   "year": 1756,
+   "year_to": 1757,
+   "months": "VI–II",
+   "page": "48–49",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 29,
+   "type": "O",
+   "year": 1757,
+   "year_to": 1758,
+   "months": "X–VII",
+   "page": "50–51",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 57,
+   "type": "O",
+   "year": 1781,
+   "year_to": 1783,
+   "months": "VIII–I",
+   "page": "106–107",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 58,
+   "type": "O",
+   "year": 1783,
+   "months": "I–XI",
+   "page": "108–109",
+   "by": "HonzinaThor"
   },
   {
    "scan": 59,
@@ -30,6 +99,10 @@
   {
    "by": "rudakvapil",
    "date": "2026-12-20"
+  },
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-25"
   }
  ]
 }
