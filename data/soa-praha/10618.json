@@ -38,12 +38,25 @@
    "year": 1834,
    "months": "II",
    "by": "rudakvapil"
+  },
+  {
+   "scan": 116,
+   "type": "Z",
+   "year": 1826,
+   "year_to": 1829,
+   "months": "V–V",
+   "page": "238–239",
+   "by": "HonzinaThor"
   }
  ],
  "sources": [
   {
    "by": "rudakvapil",
    "date": "2026-12-20"
+  },
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-25"
   }
  ]
 }

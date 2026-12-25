@@ -11,17 +11,127 @@
  },
  "points": [
   {
+   "scan": 143,
+   "type": "N",
+   "year": 1742,
+   "months": "III–V",
+   "page": "fol. 280–281",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 164,
+   "type": "N",
+   "year": 1749,
+   "months": "X–XII",
+   "page": "fol. 322–323",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 168,
+   "type": "N",
+   "year": 1750,
+   "months": "VII–VIII",
+   "page": "fol. 330–331",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 212,
+   "type": "N",
+   "year": 1755,
+   "year_to": 1756,
+   "page": "fol. 418–419",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 271,
+   "type": "N",
+   "year": 1762,
+   "months": "V–VI",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 295,
+   "type": "N",
+   "year": 1764,
+   "months": "VIII–X",
+   "page": "fol. 585–586",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 316,
+   "type": "N",
+   "year": 1766,
+   "months": "XI–XII",
+   "page": "627–628",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 319,
+   "type": "O",
+   "year": 1726,
+   "months": "IV–IX",
+   "page": "3",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 333,
+   "type": "O",
+   "year": 1731,
+   "year_to": 1732,
+   "months": "XI–X",
+   "page": "30–31",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 335,
+   "type": "O",
+   "year": 1732,
+   "year_to": 1733,
+   "months": "X–X",
+   "page": "34–35",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 339,
+   "type": "O",
+   "year": 1734,
+   "year_to": 1735,
+   "page": "42–43",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 344,
    "type": "O",
    "year": 1737,
    "months": "XI",
    "by": "matriky-index"
+  },
+  {
+   "scan": 373,
+   "type": "O",
+   "year": 1753,
+   "months": "I–X",
+   "page": "110–111",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 374,
+   "type": "O",
+   "year": 1753,
+   "year_to": 1754,
+   "months": "X–X",
+   "page": "112–113",
+   "by": "HonzinaThor"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-12-11"
+  },
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-25"
   }
  ],
  "notes": [

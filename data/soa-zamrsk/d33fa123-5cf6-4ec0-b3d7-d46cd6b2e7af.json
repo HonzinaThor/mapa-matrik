@@ -26,6 +26,15 @@
  "order": "by_village",
  "points": [
   {
+   "scan": 87,
+   "type": "O",
+   "year": 1826,
+   "months": "I–X",
+   "page": "fol. 84",
+   "place": "Zelené Předměstí",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 100,
    "type": "O",
    "year": 1831,
@@ -171,6 +180,10 @@
   {
    "by": "ochaloup",
    "date": "2026-12-23"
+  },
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-25"
   }
  ]
 }

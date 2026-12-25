@@ -19,6 +19,40 @@
    "by": "pe-pan"
   },
   {
+   "scan": 10,
+   "type": "N",
+   "year": 1659,
+   "months": "IV–IX",
+   "page": "fol. 6",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 11,
+   "type": "N",
+   "year": 1659,
+   "year_to": 1660,
+   "months": "IX–I",
+   "page": "fol. 7",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1661,
+   "year_to": 1662,
+   "months": "XI–V",
+   "page": "fol. 16",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 21,
+   "type": "N",
+   "year": 1662,
+   "months": "V–VIII",
+   "page": "fol. 17",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 29,
    "type": "N",
    "year": 1664,
@@ -45,6 +79,46 @@
    "year": 1666,
    "year_to": 1667,
    "by": "pe-pan"
+  },
+  {
+   "scan": 51,
+   "type": "N",
+   "year": 1669,
+   "months": "V–IX",
+   "page": "47–48",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 57,
+   "type": "N",
+   "year": 1670,
+   "months": "XI–XII",
+   "page": "fol. 54",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 63,
+   "type": "N",
+   "year": 1672,
+   "months": "I–II",
+   "page": "fol. 60",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 70,
+   "type": "N",
+   "year": 1673,
+   "months": "II–IV",
+   "page": "fol. 67",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 71,
+   "type": "N",
+   "year": 1673,
+   "months": "V",
+   "page": "fol. 68",
+   "by": "HonzinaThor"
   },
   {
    "scan": 103,
@@ -75,6 +149,14 @@
    "by": "pe-pan"
   },
   {
+   "scan": 198,
+   "type": "N",
+   "year": 1693,
+   "months": "I–II",
+   "page": "216",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 199,
    "type": "N",
    "year": 1693,
@@ -87,6 +169,22 @@
    "year": 1693,
    "months": "VIII",
    "by": "pe-pan"
+  },
+  {
+   "scan": 204,
+   "type": "N",
+   "year": 1693,
+   "months": "IX–XI",
+   "page": "222",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 207,
+   "type": "N",
+   "year": 1694,
+   "months": "II–IV",
+   "page": "225",
+   "by": "HonzinaThor"
   },
   {
    "scan": 211,
@@ -186,6 +284,23 @@
    "by": "pe-pan"
   },
   {
+   "scan": 365,
+   "type": "O",
+   "year": 1695,
+   "months": "V–XI",
+   "page": "390",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 366,
+   "type": "O",
+   "year": 1695,
+   "year_to": 1696,
+   "months": "XI–VII",
+   "page": "391",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 410,
    "type": "N",
    "year": 1707,
@@ -218,6 +333,10 @@
   {
    "by": "matriky-index",
    "date": "2026-11-29"
+  },
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-25"
   }
  ]
 }

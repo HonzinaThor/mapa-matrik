@@ -29,6 +29,15 @@
  },
  "points": [
   {
+   "scan": 7,
+   "type": "N",
+   "year": 1732,
+   "year_to": 1733,
+   "months": "XI–VI",
+   "page": "fol. 5v–6",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 11,
    "type": "N",
    "year": 1734,
@@ -140,6 +149,10 @@
   },
   {
    "by": "schranka",
+   "date": "2026-12-25"
+  },
+  {
+   "by": "HonzinaThor",
    "date": "2026-12-25"
   }
  ]

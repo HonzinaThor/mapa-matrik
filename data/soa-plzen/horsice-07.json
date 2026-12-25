@@ -11,6 +11,16 @@
  },
  "points": [
   {
+   "scan": 28,
+   "type": "O",
+   "year": 1807,
+   "year_to": 1808,
+   "months": "I–VII",
+   "page": "fol. 1",
+   "place": "Horšice",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 40,
    "type": "O",
    "year": 1836,
@@ -22,6 +32,10 @@
   {
    "by": "jindraj",
    "date": "2026-12-14"
+  },
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-25"
   }
  ]
 }

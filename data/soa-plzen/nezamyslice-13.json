@@ -18,11 +18,70 @@
    "by": "schranka"
   },
   {
+   "scan": 7,
+   "type": "O",
+   "year": 1744,
+   "year_to": 1745,
+   "months": "IX–X",
+   "page": "5",
+   "place": "Nezamyslice",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 18,
    "type": "O",
    "year": 1762,
    "months": "IX",
    "by": "rudakvapil"
+  },
+  {
+   "scan": 21,
+   "type": "O",
+   "year": 1747,
+   "year_to": 1757,
+   "months": "X–XI",
+   "page": "38",
+   "place": "Kalenice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 26,
+   "type": "O",
+   "year": 1733,
+   "months": "VI–XI",
+   "page": "52",
+   "place": "Frymburk",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 27,
+   "type": "O",
+   "year": 1733,
+   "year_to": 1735,
+   "months": "XI–VIII",
+   "page": "53",
+   "place": "Frymburk",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 28,
+   "type": "O",
+   "year": 1736,
+   "year_to": 1739,
+   "months": "XI–X",
+   "page": "54",
+   "place": "Frymburk",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 29,
+   "type": "O",
+   "year": 1739,
+   "year_to": 1743,
+   "months": "X–IX",
+   "page": "55",
+   "place": "Frymburk",
+   "by": "HonzinaThor"
   },
   {
    "scan": 32,
@@ -35,6 +94,26 @@
    "type": "O",
    "year": 1756,
    "by": "schranka"
+  },
+  {
+   "scan": 54,
+   "type": "O",
+   "year": 1733,
+   "year_to": 1735,
+   "months": "X–V",
+   "page": "112",
+   "place": "Žichovice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 55,
+   "type": "O",
+   "year": 1735,
+   "year_to": 1736,
+   "months": "XI–X",
+   "page": "113",
+   "place": "Žichovice",
+   "by": "HonzinaThor"
   }
  ],
  "notes": [
@@ -47,6 +126,10 @@
   },
   {
    "by": "schranka",
+   "date": "2026-12-25"
+  },
+  {
+   "by": "HonzinaThor",
    "date": "2026-12-25"
   }
  ]

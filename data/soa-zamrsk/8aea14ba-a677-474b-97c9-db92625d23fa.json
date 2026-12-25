@@ -11,6 +11,106 @@
  },
  "points": [
   {
+   "scan": 6,
+   "type": "O",
+   "year": 1839,
+   "year_to": 1840,
+   "months": "X–II",
+   "page": "4–5",
+   "place": "Častolovice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 7,
+   "type": "O",
+   "year": 1840,
+   "months": "II–IX",
+   "page": "6–7",
+   "place": "Častolovice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1840,
+   "months": "X–XI",
+   "page": "8–9",
+   "place": "Častolovice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 9,
+   "type": "O",
+   "year": 1841,
+   "months": "II",
+   "page": "10–11",
+   "place": "Častolovice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1841,
+   "months": "II",
+   "page": "12–13",
+   "place": "Častolovice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 11,
+   "type": "O",
+   "year": 1841,
+   "months": "VIII–XI",
+   "page": "14–15",
+   "place": "Častolovice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 12,
+   "type": "O",
+   "year": 1842,
+   "months": "I",
+   "page": "16–17",
+   "place": "Častolovice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 13,
+   "type": "O",
+   "year": 1842,
+   "months": "I",
+   "page": "18–19",
+   "place": "Častolovice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 14,
+   "type": "O",
+   "year": 1842,
+   "months": "II",
+   "page": "20–21",
+   "place": "Častolovice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 15,
+   "type": "O",
+   "year": 1842,
+   "months": "II–VI",
+   "page": "22–23",
+   "place": "Častolovice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 16,
+   "type": "O",
+   "year": 1842,
+   "months": "XI",
+   "page": "24–25",
+   "place": "Častolovice",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 17,
    "type": "O",
    "year": 1843,
@@ -25,11 +125,110 @@
    "by": "matriky-index"
   },
   {
+   "scan": 19,
+   "type": "O",
+   "year": 1843,
+   "months": "XI",
+   "page": "30–31",
+   "place": "Častolovice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 20,
+   "type": "O",
+   "year": 1844,
+   "months": "I",
+   "page": "32–33",
+   "place": "Častolovice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 21,
+   "type": "O",
+   "year": 1844,
+   "months": "I–II",
+   "page": "34–35",
+   "place": "Častolovice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 22,
+   "type": "O",
+   "year": 1844,
+   "months": "II–XI",
+   "page": "36–37",
+   "place": "Častolovice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 23,
+   "type": "O",
+   "year": 1845,
+   "months": "I",
+   "page": "38–39",
+   "place": "Častolovice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 24,
+   "type": "O",
+   "year": 1845,
+   "months": "II–IX",
+   "page": "40–41",
+   "place": "Častolovice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 25,
+   "type": "O",
+   "year": 1845,
+   "months": "XI",
+   "page": "42–43",
+   "place": "Častolovice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 26,
+   "type": "O",
+   "year": 1846,
+   "months": "I–II",
+   "page": "44–45",
+   "place": "Častolovice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 27,
+   "type": "O",
+   "year": 1846,
+   "months": "V–XI",
+   "page": "46–47",
+   "place": "Častolovice",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 28,
    "type": "O",
    "year": 1847,
    "months": "II",
    "by": "matriky-index"
+  },
+  {
+   "scan": 29,
+   "type": "O",
+   "year": 1847,
+   "months": "V–IX",
+   "page": "50–51",
+   "place": "Častolovice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 30,
+   "type": "O",
+   "year": 1847,
+   "months": "XI",
+   "page": "52–53",
+   "place": "Častolovice",
+   "by": "HonzinaThor"
   },
   {
    "scan": 44,
@@ -58,12 +257,25 @@
    "year": 1857,
    "months": "IV",
    "by": "matriky-index"
+  },
+  {
+   "scan": 72,
+   "type": "O",
+   "year": 1858,
+   "months": "XI",
+   "page": "132–133",
+   "place": "Častolovice",
+   "by": "HonzinaThor"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-11-30"
+  },
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-25"
   }
  ]
 }

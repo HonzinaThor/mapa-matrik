@@ -19,6 +19,64 @@
    "by": "schranka"
   },
   {
+   "scan": 35,
+   "type": "N",
+   "year": 1736,
+   "months": "II–VI",
+   "page": "50",
+   "place": "Kejnice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 36,
+   "type": "N",
+   "year": 1736,
+   "year_to": 1737,
+   "months": "VIII–VIII",
+   "page": "50–51",
+   "place": "Kejnice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 38,
+   "type": "N",
+   "year": 1740,
+   "year_to": 1741,
+   "months": "X–III",
+   "page": "53",
+   "place": "Kejnice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 55,
+   "type": "N",
+   "year": 1734,
+   "months": "II–VIII",
+   "page": "95",
+   "place": "Frymburk",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 57,
+   "type": "N",
+   "year": 1735,
+   "year_to": 1736,
+   "months": "VII–V",
+   "page": "96–97",
+   "place": "Frymburk",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 58,
+   "type": "N",
+   "year": 1736,
+   "year_to": 1737,
+   "months": "VI–VI",
+   "page": "97–98",
+   "place": "Frymburk",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 95,
    "type": "N",
    "year": 1742,
@@ -30,6 +88,135 @@
    "type": "N",
    "year": 1741,
    "by": "schranka"
+  },
+  {
+   "scan": 137,
+   "type": "N",
+   "year": 1735,
+   "year_to": 1736,
+   "months": "III–I",
+   "page": "274–275",
+   "place": "Žichovice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 138,
+   "type": "N",
+   "year": 1736,
+   "months": "I–IX",
+   "page": "275–276",
+   "place": "Žichovice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 139,
+   "type": "N",
+   "year": 1736,
+   "year_to": 1737,
+   "months": "IX–IX",
+   "page": "276–277",
+   "place": "Žichovice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 140,
+   "type": "N",
+   "year": 1737,
+   "year_to": 1738,
+   "months": "IX–XII",
+   "page": "277–278",
+   "place": "Žichovice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 141,
+   "type": "N",
+   "year": 1738,
+   "year_to": 1739,
+   "months": "XII–X",
+   "page": "278–279",
+   "place": "Žichovice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 142,
+   "type": "N",
+   "year": 1739,
+   "year_to": 1740,
+   "months": "XII–IX",
+   "page": "279–280",
+   "place": "Žichovice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 143,
+   "type": "N",
+   "year": 1740,
+   "year_to": 1742,
+   "months": "XII–I",
+   "page": "280–281",
+   "place": "Žichovice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 144,
+   "type": "N",
+   "year": 1742,
+   "year_to": 1743,
+   "months": "II–IX",
+   "page": "281–282",
+   "place": "Žichovice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 145,
+   "type": "N",
+   "year": 1743,
+   "year_to": 1744,
+   "months": "XI–XII",
+   "page": "282–283",
+   "place": "Žichovice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 146,
+   "type": "N",
+   "year": 1745,
+   "year_to": 1746,
+   "months": "I–II",
+   "page": "283–284",
+   "place": "Žichovice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 147,
+   "type": "N",
+   "year": 1746,
+   "year_to": 1747,
+   "months": "III–III",
+   "page": "284–285",
+   "place": "Žichovice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 148,
+   "type": "N",
+   "year": 1747,
+   "year_to": 1748,
+   "months": "VIII–XI",
+   "page": "285–286",
+   "place": "Žichovice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 150,
+   "type": "N",
+   "year": 1750,
+   "year_to": 1752,
+   "months": "XII–IX",
+   "page": "fol. 288",
+   "place": "Žichovice",
+   "by": "HonzinaThor"
   },
   {
    "scan": 176,
@@ -75,6 +262,10 @@
   },
   {
    "by": "schranka",
+   "date": "2026-12-25"
+  },
+  {
+   "by": "HonzinaThor",
    "date": "2026-12-25"
   }
  ]

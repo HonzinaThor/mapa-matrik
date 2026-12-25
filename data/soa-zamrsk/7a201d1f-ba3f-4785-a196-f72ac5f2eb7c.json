@@ -12,6 +12,14 @@
  },
  "points": [
   {
+   "scan": 91,
+   "type": "O",
+   "year": 1717,
+   "months": "IV–XI",
+   "page": "83–84",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 150,
    "type": "O",
    "year": 1733,
@@ -23,6 +31,10 @@
   {
    "by": "mpeterka",
    "date": "2026-12-20"
+  },
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-25"
   }
  ],
  "scans": 265,
@@ -49,5 +61,26 @@
   "Bohuňovsko",
   "Bozkov",
   "Jesenný"
- ]
+ ],
+ "place_codes": {
+  "Benešov u Semil": 2470,
+  "Bítouchov": 147273,
+  "Bořkov": 149314,
+  "Chuchelna": 54836,
+  "Komárov": 80969,
+  "Lhota": 80977,
+  "Nedvězí": 149331,
+  "Pipice": 190063,
+  "Podmoklice": 147257,
+  "Proseč": 190071,
+  "Příkrý": 136034,
+  "Semily": 410802,
+  "Slaná": 149357,
+  "Spálov": 147281,
+  "Záhoří": 190098,
+  "Zákoutí": 410811,
+  "Bohuňovsko": 58963,
+  "Bozkov": 8745,
+  "Jesenný": 58971
+ }
 }

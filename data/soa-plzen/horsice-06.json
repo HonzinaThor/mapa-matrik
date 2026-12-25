@@ -14,6 +14,16 @@
  ],
  "points": [
   {
+   "scan": 25,
+   "type": "N",
+   "year": 1818,
+   "year_to": 1819,
+   "months": "II–VI",
+   "page": "fol. 22",
+   "place": "Újezd",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 51,
    "type": "N",
    "year": 1815,
@@ -21,11 +31,30 @@
    "by": "BorgDogCZ"
   },
   {
+   "scan": 60,
+   "type": "N",
+   "year": 1821,
+   "year_to": 1822,
+   "months": "IX–VI",
+   "page": "fol. 21",
+   "place": "Dolce",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 85,
    "type": "N",
    "year": 1808,
    "months": "I",
    "by": "jindraj"
+  },
+  {
+   "scan": 86,
+   "type": "N",
+   "year": 1809,
+   "months": "II–XI",
+   "page": "fol. 3",
+   "place": "Horšice",
+   "by": "HonzinaThor"
   },
   {
    "scan": 87,
@@ -36,6 +65,24 @@
    "by": "jindraj"
   },
   {
+   "scan": 89,
+   "type": "N",
+   "year": 1811,
+   "months": "VI–IX",
+   "page": "fol. 6",
+   "place": "Horšice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 90,
+   "type": "N",
+   "year": 1811,
+   "months": "IX–XII",
+   "page": "fol. 7",
+   "place": "Horšice",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 92,
    "type": "N",
    "year": 1813,
@@ -43,11 +90,47 @@
    "by": "jindraj"
   },
   {
+   "scan": 93,
+   "type": "N",
+   "year": 1813,
+   "months": "IV–VI",
+   "page": "fol. 10",
+   "place": "Horšice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 94,
+   "type": "N",
+   "year": 1813,
+   "months": "VIII–X",
+   "page": "fol. 11",
+   "place": "Horšice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 95,
+   "type": "N",
+   "year": 1813,
+   "months": "X–XII",
+   "page": "fol. 12",
+   "place": "Horšice",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 99,
    "type": "N",
    "year": 1815,
    "months": "IV",
    "by": "jindraj"
+  },
+  {
+   "scan": 105,
+   "type": "N",
+   "year": 1817,
+   "months": "IV–VII",
+   "page": "fol. 22",
+   "place": "Horšice",
+   "by": "HonzinaThor"
   },
   {
    "scan": 130,
@@ -71,6 +154,53 @@
    "months": "III",
    "page": "57",
    "by": "jindraj"
+  },
+  {
+   "scan": 143,
+   "type": "N",
+   "year": 1807,
+   "months": "I–V",
+   "page": "fol. 1",
+   "place": "Radkovice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 144,
+   "type": "N",
+   "year": 1807,
+   "months": "V–XI",
+   "page": "fol. 2",
+   "place": "Radkovice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 145,
+   "type": "N",
+   "year": 1807,
+   "year_to": 1809,
+   "months": "XII–IX",
+   "page": "fol. 3",
+   "place": "Radkovice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 154,
+   "type": "N",
+   "year": 1815,
+   "months": "III–XI",
+   "page": "fol. 12",
+   "place": "Radkovice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 156,
+   "type": "N",
+   "year": 1816,
+   "year_to": 1817,
+   "months": "IV–I",
+   "page": "fol. 14",
+   "place": "Radkovice",
+   "by": "HonzinaThor"
   }
  ],
  "sources": [
@@ -85,6 +215,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-25"
   }
  ]
 }

@@ -11,15 +11,298 @@
  },
  "points": [
   {
+   "scan": 5,
+   "type": "N",
+   "year": 1677,
+   "year_to": 1679,
+   "months": "II–XI",
+   "page": "fol. 2v–3",
+   "place": "Bukovník",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 6,
+   "type": "N",
+   "year": 1680,
+   "year_to": 1682,
+   "months": "II–XI",
+   "page": "fol. 3v–4",
+   "place": "Bukovník",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 7,
+   "type": "N",
+   "year": 1683,
+   "year_to": 1685,
+   "months": "III–IX",
+   "page": "fol. 4v–5",
+   "place": "Bukovník",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1685,
+   "year_to": 1686,
+   "months": "XI–VI",
+   "page": "fol. 5v–6",
+   "place": "Bukovník",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 11,
+   "type": "N",
+   "year": 1676,
+   "year_to": 1680,
+   "months": "XI–XII",
+   "page": "fol. 8v–9",
+   "place": "Mačice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 12,
+   "type": "N",
+   "year": 1681,
+   "year_to": 1683,
+   "months": "III–X",
+   "page": "fol. 9v–10",
+   "place": "Mačice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 13,
+   "type": "N",
+   "year": 1684,
+   "year_to": 1685,
+   "months": "II–XI",
+   "page": "fol. 10v–11",
+   "place": "Mačice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1685,
+   "year_to": 1687,
+   "months": "VI–II",
+   "page": "fol. 14v–15",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1673,
+   "year_to": 1674,
+   "months": "II–III",
+   "page": "fol. 17v–18",
+   "place": "Soběšice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 22,
+   "type": "N",
+   "year": 1676,
+   "year_to": 1677,
+   "months": "II–X",
+   "page": "fol. 19v–20",
+   "place": "Soběšice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 26,
+   "type": "N",
+   "year": 1683,
+   "months": "II–XII",
+   "page": "fol. 23v–24",
+   "place": "Soběšice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 27,
+   "type": "N",
+   "year": 1684,
+   "year_to": 1685,
+   "months": "I–II",
+   "page": "fol. 24v–25",
+   "place": "Soběšice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 31,
+   "type": "N",
+   "year": 1673,
+   "year_to": 1680,
+   "months": "XII–V",
+   "page": "fol. 28v–29",
+   "place": "Damíč",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 33,
+   "type": "N",
+   "year": 1685,
+   "year_to": 1689,
+   "months": "VII–VI",
+   "page": "fol. 30v–31",
+   "place": "Damíč",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 35,
+   "type": "N",
+   "year": 1676,
+   "year_to": 1677,
+   "months": "X–XII",
+   "page": "fol. 31v–32",
+   "place": "Dražovice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 36,
+   "type": "N",
+   "year": 1677,
+   "year_to": 1679,
+   "months": "XII–V",
+   "page": "fol. 32v–33",
+   "place": "Dražovice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 37,
+   "type": "N",
+   "year": 1679,
+   "year_to": 1682,
+   "months": "XI–II",
+   "page": "fol. 33v–34",
+   "place": "Dražovice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 38,
+   "type": "N",
+   "year": 1682,
+   "year_to": 1683,
+   "months": "II–XI",
+   "page": "fol. 34v–35",
+   "place": "Dražovice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 39,
+   "type": "N",
+   "year": 1684,
+   "year_to": 1685,
+   "months": "I–III",
+   "page": "fol. 35v–36",
+   "place": "Dražovice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 47,
+   "type": "N",
+   "year": 1683,
+   "year_to": 1684,
+   "months": "II–IX",
+   "page": "fol. 43v–44",
+   "place": "Bílenice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 48,
+   "type": "N",
+   "year": 1684,
+   "year_to": 1685,
+   "months": "II–IX",
+   "page": "fol. 44v–45",
+   "place": "Bílenice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 69,
+   "type": "O",
+   "year": 1676,
+   "year_to": 1677,
+   "months": "IV–VI",
+   "page": "fol. 65v–66",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 70,
+   "type": "O",
+   "year": 1677,
+   "year_to": 1679,
+   "months": "XI–VI",
+   "page": "fol. 66v–67",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 71,
    "type": "O",
    "year": 1681,
    "by": "schranka"
+  },
+  {
+   "scan": 72,
+   "type": "O",
+   "year": 1682,
+   "year_to": 1683,
+   "months": "I–II",
+   "page": "fol. 68v–69",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 73,
+   "type": "O",
+   "year": 1683,
+   "year_to": 1685,
+   "months": "I–I",
+   "page": "fol. 69v–70",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 74,
+   "type": "O",
+   "year": 1685,
+   "months": "I–XI",
+   "page": "fol. 70v–71",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 75,
+   "type": "O",
+   "year": 1685,
+   "year_to": 1686,
+   "months": "XI–I",
+   "page": "fol. 71v–72",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 77,
+   "type": "O",
+   "year": 1686,
+   "months": "V–XI",
+   "page": "fol. 73v–74",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 91,
+   "type": "N",
+   "year": 1685,
+   "year_to": 1686,
+   "months": "XI–IV",
+   "page": "fol. 87v–88",
+   "place": "Soběšice",
+   "by": "HonzinaThor"
   }
  ],
  "sources": [
   {
    "by": "schranka",
+   "date": "2026-12-25"
+  },
+  {
+   "by": "HonzinaThor",
    "date": "2026-12-25"
   }
  ]

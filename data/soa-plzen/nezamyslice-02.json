@@ -54,6 +54,15 @@
    "by": "ondrnovy"
   },
   {
+   "scan": 80,
+   "type": "N",
+   "year": 1731,
+   "year_to": 1732,
+   "months": "IX–IX",
+   "page": "77–78",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 114,
    "type": "N",
    "year": 1715,
@@ -64,6 +73,36 @@
    "type": "N",
    "year": 1703,
    "by": "schranka"
+  },
+  {
+   "scan": 151,
+   "type": "N",
+   "year": 1714,
+   "year_to": 1720,
+   "months": "I–VI",
+   "page": "fol. 157",
+   "place": "Damětice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 152,
+   "type": "N",
+   "year": 1721,
+   "year_to": 1727,
+   "months": "II–V",
+   "page": "fol. 157v–158",
+   "place": "Damětice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 153,
+   "type": "N",
+   "year": 1729,
+   "year_to": 1735,
+   "months": "I–I",
+   "page": "fol. 158v–159",
+   "place": "Damětice",
+   "by": "HonzinaThor"
   },
   {
    "scan": 154,
@@ -91,6 +130,10 @@
   },
   {
    "by": "schranka",
+   "date": "2026-12-25"
+  },
+  {
+   "by": "HonzinaThor",
    "date": "2026-12-25"
   }
  ]

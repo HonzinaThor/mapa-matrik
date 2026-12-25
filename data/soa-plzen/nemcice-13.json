@@ -21,12 +21,174 @@
    "months": "III–II",
    "page": "69",
    "by": "jindraj"
+  },
+  {
+   "scan": 124,
+   "type": "Z",
+   "year": 1852,
+   "year_to": 1855,
+   "months": "III–II",
+   "page": "260–261",
+   "place": "Pečetín",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 125,
+   "type": "Z",
+   "year": 1784,
+   "year_to": 1786,
+   "months": "IX–II",
+   "page": "262–263",
+   "place": "Petrovice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 126,
+   "type": "Z",
+   "year": 1786,
+   "year_to": 1788,
+   "months": "III–VIII",
+   "page": "264",
+   "place": "Petrovice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 127,
+   "type": "Z",
+   "year": 1789,
+   "year_to": 1791,
+   "months": "II–III",
+   "page": "268–269",
+   "place": "Petrovice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 128,
+   "type": "Z",
+   "year": 1791,
+   "year_to": 1793,
+   "months": "VII–V",
+   "page": "270–271",
+   "place": "Petrovice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 129,
+   "type": "Z",
+   "year": 1793,
+   "year_to": 1795,
+   "months": "VIII–XI",
+   "page": "272–273",
+   "place": "Petrovice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 130,
+   "type": "Z",
+   "year": 1796,
+   "year_to": 1797,
+   "months": "II–XII",
+   "page": "274–275",
+   "place": "Petrovice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 131,
+   "type": "Z",
+   "year": 1797,
+   "year_to": 1799,
+   "months": "XII–VII",
+   "page": "276–277",
+   "place": "Petrovice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 132,
+   "type": "Z",
+   "year": 1799,
+   "year_to": 1800,
+   "months": "VII–IV",
+   "page": "278–279",
+   "place": "Petrovice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 133,
+   "type": "Z",
+   "year": 1800,
+   "months": "V–XII",
+   "page": "280–281",
+   "place": "Petrovice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 134,
+   "type": "Z",
+   "year": 1801,
+   "year_to": 1802,
+   "months": "II–IV",
+   "page": "282–283",
+   "place": "Petrovice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 135,
+   "type": "Z",
+   "year": 1802,
+   "year_to": 1803,
+   "months": "VI–XII",
+   "page": "284–285",
+   "place": "Petrovice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 136,
+   "type": "Z",
+   "year": 1804,
+   "months": "II–XII",
+   "page": "286–287",
+   "place": "Petrovice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 168,
+   "type": "Z",
+   "year": 1795,
+   "year_to": 1799,
+   "months": "V–XII",
+   "page": "354–355",
+   "place": "Petrovičky",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 169,
+   "type": "Z",
+   "year": 1800,
+   "year_to": 1806,
+   "months": "I–VIII",
+   "page": "356–357",
+   "place": "Petrovičky",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 170,
+   "type": "Z",
+   "year": 1801,
+   "year_to": 1803,
+   "months": "II–XII",
+   "page": "358–359",
+   "place": "Petrovičky",
+   "by": "HonzinaThor"
   }
  ],
  "sources": [
   {
    "by": "jindraj",
    "date": "2026-12-14"
+  },
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-25"
   }
  ]
 }

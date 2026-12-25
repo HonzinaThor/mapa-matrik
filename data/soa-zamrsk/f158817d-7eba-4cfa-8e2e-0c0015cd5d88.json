@@ -676,6 +676,46 @@
    "by": "ochaloup"
   },
   {
+   "scan": 252,
+   "type": "N",
+   "year": 1724,
+   "months": "IX–X",
+   "page": "fol. 248",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 284,
+   "type": "N",
+   "year": 1727,
+   "months": "II–III",
+   "page": "fol. 280",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 285,
+   "type": "N",
+   "year": 1727,
+   "months": "III–IV",
+   "page": "fol. 281",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 320,
+   "type": "N",
+   "year": 1729,
+   "months": "X–XI",
+   "page": "fol. 317",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 321,
+   "type": "N",
+   "year": 1729,
+   "months": "XI–XII",
+   "page": "fol. 318",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 354,
    "type": "N",
    "year": 1732,
@@ -683,6 +723,22 @@
    "page": "str. 350",
    "place": "Pardubice",
    "by": "xrojar-byte"
+  },
+  {
+   "scan": 360,
+   "type": "N",
+   "year": 1732,
+   "months": "VI–VII",
+   "page": "fol. 357",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 361,
+   "type": "N",
+   "year": 1732,
+   "months": "VIII",
+   "page": "fol. 358",
+   "by": "HonzinaThor"
   }
  ],
  "sources": [
@@ -701,6 +757,10 @@
   {
    "by": "ochaloup",
    "date": "2026-12-24"
+  },
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-25"
   }
  ],
  "language": "čeština",

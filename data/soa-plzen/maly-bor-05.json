@@ -433,6 +433,24 @@
    "by": "pe-pan"
   },
   {
+   "scan": 167,
+   "type": "Z",
+   "year": 1752,
+   "year_to": 1756,
+   "months": "III–IV",
+   "page": "4–5",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 169,
+   "type": "Z",
+   "year": 1760,
+   "year_to": 1761,
+   "months": "IX–XI",
+   "page": "8–9",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 170,
    "type": "Z",
    "year": 1762,
@@ -448,6 +466,10 @@
   {
    "by": "rudakvapil",
    "date": "2026-12-20"
+  },
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-25"
   }
  ]
 }

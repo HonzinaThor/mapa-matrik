@@ -34,6 +34,14 @@
  "scans": 270,
  "points": [
   {
+   "scan": 47,
+   "type": "N",
+   "year": 1761,
+   "months": "III",
+   "page": "88–89",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 96,
    "type": "N",
    "year": 1767,
@@ -48,11 +56,27 @@
    "by": "BorgDogCZ"
   },
   {
+   "scan": 104,
+   "type": "N",
+   "year": 1769,
+   "months": "I–III",
+   "page": "202–203",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 106,
    "type": "N",
    "year": 1769,
    "months": "VII",
    "by": "mpeterka"
+  },
+  {
+   "scan": 108,
+   "type": "N",
+   "year": 1769,
+   "months": "X–XII",
+   "page": "210–211",
+   "by": "HonzinaThor"
   },
   {
    "scan": 145,
@@ -99,6 +123,10 @@
   {
    "by": "BorgDogCZ",
    "date": "2026-12-24"
+  },
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-25"
   }
  ]
 }

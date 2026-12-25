@@ -12,6 +12,25 @@
  "scans": 194,
  "points": [
   {
+   "scan": 60,
+   "type": "N",
+   "year": 1787,
+   "months": "II–VII",
+   "page": "24–25",
+   "place": "Smidary",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 84,
+   "type": "N",
+   "year": 1796,
+   "year_to": 1797,
+   "months": "IX–I",
+   "page": "72–73",
+   "place": "Smidary",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 143,
    "type": "N",
    "year": 1795,
@@ -27,6 +46,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-19"
+  },
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-25"
   }
  ]
 }

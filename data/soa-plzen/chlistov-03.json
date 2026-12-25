@@ -11,6 +11,16 @@
  },
  "points": [
   {
+   "scan": 25,
+   "type": "N",
+   "year": 1795,
+   "year_to": 1796,
+   "months": "XI–III",
+   "page": "50–51",
+   "place": "Chlistov",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 63,
    "type": "O",
    "year": 1801,
@@ -22,6 +32,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-11"
+  },
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-25"
   }
  ]
 }

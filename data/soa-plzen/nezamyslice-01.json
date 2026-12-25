@@ -12,10 +12,297 @@
  },
  "points": [
   {
+   "scan": 4,
+   "type": "N",
+   "year": 1673,
+   "year_to": 1675,
+   "months": "VIII–VII",
+   "page": "fol. 1v–2",
+   "place": "Nezamyslice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 5,
+   "type": "N",
+   "year": 1680,
+   "year_to": 1681,
+   "months": "III–X",
+   "page": "fol. 2v–3",
+   "place": "Nezamyslice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 6,
+   "type": "N",
+   "year": 1682,
+   "year_to": 1683,
+   "months": "II–IX",
+   "page": "fol. 3v–4",
+   "place": "Nezamyslice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 9,
+   "type": "N",
+   "year": 1673,
+   "year_to": 1680,
+   "months": "VII–VI",
+   "page": "fol. 6v–7",
+   "place": "Kejnice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1680,
+   "year_to": 1684,
+   "months": "IX–II",
+   "page": "fol. 7v–8",
+   "place": "Kejnice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 11,
+   "type": "N",
+   "year": 1684,
+   "year_to": 1686,
+   "months": "IV–V",
+   "page": "fol. 8v–9",
+   "place": "Kejnice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 12,
+   "type": "N",
+   "year": 1686,
+   "year_to": 1687,
+   "months": "V–VII",
+   "page": "fol. 9v–10",
+   "place": "Kejnice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1681,
+   "year_to": 1686,
+   "months": "VIII–III",
+   "page": "fol. 11v–12",
+   "place": "Kalenice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 18,
+   "type": "N",
+   "year": 1680,
+   "year_to": 1683,
+   "months": "II–III",
+   "page": "fol. 15v–16",
+   "place": "Frymburk",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 19,
+   "type": "N",
+   "year": 1683,
+   "year_to": 1685,
+   "months": "V–V",
+   "page": "fol. 16v–17",
+   "place": "Frymburk",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1685,
+   "year_to": 1686,
+   "months": "VII–I",
+   "page": "fol. 17v–18",
+   "place": "Frymburk",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 22,
+   "type": "N",
+   "year": 1683,
+   "year_to": 1688,
+   "months": "XI–III",
+   "page": "fol. 19v–20",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 25,
+   "type": "N",
+   "year": 1674,
+   "year_to": 1676,
+   "months": "II–III",
+   "page": "fol. 22v–23",
+   "place": "Domoraz",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 26,
+   "type": "N",
+   "year": 1680,
+   "year_to": 1682,
+   "months": "VI–XII",
+   "page": "fol. 23v–24",
+   "place": "Domoraz",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 29,
+   "type": "N",
+   "year": 1674,
+   "year_to": 1680,
+   "months": "IX–VI",
+   "page": "fol. 26v–27",
+   "place": "Čimice",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 30,
    "type": "N",
    "year": 1681,
    "by": "schranka"
+  },
+  {
+   "scan": 35,
+   "type": "N",
+   "year": 1673,
+   "year_to": 1675,
+   "months": "VII–VII",
+   "page": "fol. 32v–33",
+   "place": "Žichovice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 36,
+   "type": "N",
+   "year": 1675,
+   "year_to": 1681,
+   "months": "VII–VI",
+   "page": "fol. 33v–34",
+   "place": "Žichovice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 37,
+   "type": "N",
+   "year": 1681,
+   "year_to": 1683,
+   "months": "VII–IV",
+   "page": "fol. 34v–35",
+   "place": "Žichovice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 51,
+   "type": "N",
+   "year": 1688,
+   "year_to": 1689,
+   "months": "X–XII",
+   "page": "fol. 48v–49",
+   "place": "Kejnice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 52,
+   "type": "N",
+   "year": 1690,
+   "year_to": 1691,
+   "months": "II–XII",
+   "page": "fol. 49v–50",
+   "place": "Kejnice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 53,
+   "type": "N",
+   "year": 1692,
+   "year_to": 1693,
+   "months": "I–VII",
+   "page": "fol. 50v–51",
+   "place": "Kejnice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 57,
+   "type": "N",
+   "year": 1688,
+   "year_to": 1689,
+   "months": "II–II",
+   "page": "fol. 59v–60",
+   "place": "Frymburk",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 58,
+   "type": "N",
+   "year": 1689,
+   "year_to": 1690,
+   "months": "III–II",
+   "page": "fol. 60v–61",
+   "place": "Frymburk",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 59,
+   "type": "N",
+   "year": 1690,
+   "year_to": 1691,
+   "months": "IV–XII",
+   "page": "fol. 61v–62",
+   "place": "Frymburk",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1692,
+   "months": "I–XII",
+   "page": "fol. 62v–63",
+   "place": "Frymburk",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 61,
+   "type": "N",
+   "year": 1693,
+   "months": "II–XI",
+   "page": "fol. 63v–64",
+   "place": "Frymburk",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 63,
+   "type": "N",
+   "year": 1686,
+   "year_to": 1687,
+   "months": "XI–XI",
+   "page": "fol. 67v–68",
+   "place": "Domoraz",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 98,
+   "type": "O",
+   "year": 1687,
+   "year_to": 1690,
+   "months": "XI–I",
+   "page": "fol. 106v–107",
+   "place": "Kejnice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 99,
+   "type": "O",
+   "year": 1690,
+   "year_to": 1692,
+   "months": "XI–VI",
+   "page": "fol. 107v–108",
+   "place": "Kejnice",
+   "by": "HonzinaThor"
   },
   {
    "scan": 104,
@@ -24,15 +311,89 @@
    "by": "schranka"
   },
   {
+   "scan": 106,
+   "type": "O",
+   "year": 1686,
+   "year_to": 1688,
+   "months": "IX–X",
+   "page": "fol. 113v–114",
+   "place": "Frymburk",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 107,
+   "type": "O",
+   "year": 1689,
+   "year_to": 1690,
+   "months": "I–XI",
+   "page": "fol. 114v–115",
+   "place": "Frymburk",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 108,
+   "type": "O",
+   "year": 1691,
+   "year_to": 1692,
+   "months": "I–V",
+   "page": "fol. 115v–116",
+   "place": "Frymburk",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 116,
    "type": "O",
    "year": 1676,
    "by": "schranka"
+  },
+  {
+   "scan": 134,
+   "type": "Z",
+   "year": 1682,
+   "year_to": 1686,
+   "months": "IX–V",
+   "page": "fol. 143v–144",
+   "place": "Kejnice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 135,
+   "type": "Z",
+   "year": 1686,
+   "year_to": 1690,
+   "months": "IX–XI",
+   "page": "fol. 144v–145",
+   "place": "Kejnice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 136,
+   "type": "Z",
+   "year": 1691,
+   "year_to": 1702,
+   "months": "I–I",
+   "page": "fol. 145v–146",
+   "place": "Kejnice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 138,
+   "type": "Z",
+   "year": 1688,
+   "year_to": 1692,
+   "months": "III–III",
+   "page": "fol. 147v–148",
+   "place": "Kalenice",
+   "by": "HonzinaThor"
   }
  ],
  "sources": [
   {
    "by": "schranka",
+   "date": "2026-12-25"
+  },
+  {
+   "by": "HonzinaThor",
    "date": "2026-12-25"
   }
  ],

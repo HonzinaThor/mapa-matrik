@@ -11,6 +11,187 @@
  },
  "points": [
   {
+   "scan": 9,
+   "type": "O",
+   "year": 1738,
+   "months": "V–VII",
+   "page": "fol. 4–5",
+   "place": "Pardubice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1738,
+   "months": "VII–IX",
+   "page": "fol. 5–6",
+   "place": "Pardubice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 11,
+   "type": "O",
+   "year": 1738,
+   "months": "IX–X",
+   "page": "fol. 6–7",
+   "place": "Pardubice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 12,
+   "type": "O",
+   "year": 1738,
+   "months": "X–XI",
+   "page": "fol. 8",
+   "place": "Pardubice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 13,
+   "type": "O",
+   "year": 1738,
+   "year_to": 1739,
+   "months": "XI–I",
+   "page": "fol. 9",
+   "place": "Pardubice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 14,
+   "type": "O",
+   "year": 1739,
+   "months": "I–II",
+   "page": "fol. 10",
+   "place": "Pardubice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 15,
+   "type": "O",
+   "year": 1739,
+   "months": "II–IV",
+   "page": "fol. 11",
+   "place": "Pardubice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 16,
+   "type": "O",
+   "year": 1739,
+   "months": "V–VII",
+   "page": "fol. 12",
+   "place": "Pardubice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 17,
+   "type": "O",
+   "year": 1739,
+   "months": "IX–XI",
+   "page": "fol. 13",
+   "place": "Pardubice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 18,
+   "type": "O",
+   "year": 1739,
+   "months": "XI",
+   "page": "fol. 14",
+   "place": "Pardubice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 19,
+   "type": "O",
+   "year": 1740,
+   "months": "I–II",
+   "page": "fol. 15",
+   "place": "Pardubice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 20,
+   "type": "O",
+   "year": 1740,
+   "months": "II",
+   "page": "fol. 16",
+   "place": "Pardubice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 21,
+   "type": "O",
+   "year": 1740,
+   "months": "V–VI",
+   "page": "fol. 17",
+   "place": "Pardubice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 22,
+   "type": "O",
+   "year": 1740,
+   "months": "VI–VIII",
+   "page": "fol. 18",
+   "place": "Pardubice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 23,
+   "type": "O",
+   "year": 1740,
+   "months": "IX–X",
+   "page": "fol. 19",
+   "place": "Pardubice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 24,
+   "type": "O",
+   "year": 1740,
+   "months": "X–XI",
+   "page": "fol. 20",
+   "place": "Pardubice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 25,
+   "type": "O",
+   "year": 1741,
+   "months": "I",
+   "page": "fol. 21",
+   "place": "Pardubice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 26,
+   "type": "O",
+   "year": 1741,
+   "months": "I–II",
+   "page": "fol. 22",
+   "place": "Pardubice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 27,
+   "type": "O",
+   "year": 1741,
+   "months": "II–V",
+   "page": "fol. 23",
+   "place": "Pardubice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 28,
+   "type": "O",
+   "year": 1741,
+   "months": "V–VII",
+   "page": "fol. 24",
+   "place": "Pardubice",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 29,
    "type": "O",
    "year": 1741,
@@ -39,11 +220,38 @@
    "by": "ochaloup"
   },
   {
+   "scan": 32,
+   "type": "O",
+   "year": 1742,
+   "months": "I–II",
+   "page": "fol. 28",
+   "place": "Pardubice",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 33,
    "type": "O",
    "year": 1742,
    "months": "II–IV",
    "by": "ochaloup"
+  },
+  {
+   "scan": 34,
+   "type": "O",
+   "year": 1742,
+   "months": "IV–VI",
+   "page": "fol. 30",
+   "place": "Pardubice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 35,
+   "type": "O",
+   "year": 1742,
+   "months": "VI–VII",
+   "page": "fol. 31",
+   "place": "Pardubice",
+   "by": "HonzinaThor"
   },
   {
    "scan": 36,
@@ -53,11 +261,302 @@
    "by": "ochaloup"
   },
   {
+   "scan": 37,
+   "type": "O",
+   "year": 1742,
+   "months": "VIII–IX",
+   "page": "fol. 33",
+   "place": "Pardubice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 38,
+   "type": "O",
+   "year": 1742,
+   "months": "IX–X",
+   "page": "fol. 34",
+   "place": "Pardubice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 39,
+   "type": "O",
+   "year": 1742,
+   "months": "X–XI",
+   "page": "fol. 35",
+   "place": "Pardubice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 40,
+   "type": "O",
+   "year": 1742,
+   "months": "XI",
+   "page": "fol. 36",
+   "place": "Pardubice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 41,
+   "type": "O",
+   "year": 1742,
+   "months": "XI–XII",
+   "page": "fol. 37",
+   "place": "Pardubice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 42,
+   "type": "O",
+   "year": 1743,
+   "months": "I",
+   "page": "fol. 38",
+   "place": "Pardubice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 43,
+   "type": "O",
+   "year": 1743,
+   "months": "II",
+   "page": "fol. 39",
+   "place": "Pardubice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 44,
+   "type": "O",
+   "year": 1743,
+   "months": "II",
+   "page": "fol. 40",
+   "place": "Pardubice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 45,
+   "type": "O",
+   "year": 1743,
+   "months": "V",
+   "page": "fol. 41",
+   "place": "Pardubice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 46,
+   "type": "O",
+   "year": 1743,
+   "months": "V–VII",
+   "page": "fol. 42",
+   "place": "Pardubice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 47,
+   "type": "O",
+   "year": 1743,
+   "months": "VII–VIII",
+   "page": "fol. 43",
+   "place": "Pardubice",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 48,
    "type": "O",
    "year": 1743,
    "months": "VIII–IX",
    "by": "ochaloup"
+  },
+  {
+   "scan": 49,
+   "type": "O",
+   "year": 1743,
+   "months": "IX–XI",
+   "page": "fol. 44",
+   "place": "Pardubice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 50,
+   "type": "O",
+   "year": 1743,
+   "months": "XI",
+   "page": "fol. 45",
+   "place": "Pardubice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 51,
+   "type": "O",
+   "year": 1743,
+   "year_to": 1744,
+   "months": "XI–I",
+   "page": "fol. 46",
+   "place": "Pardubice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 52,
+   "type": "O",
+   "year": 1744,
+   "months": "I–II",
+   "page": "fol. 47",
+   "place": "Pardubice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 53,
+   "type": "O",
+   "year": 1744,
+   "months": "II",
+   "page": "fol. 48",
+   "place": "Pardubice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 54,
+   "type": "O",
+   "year": 1744,
+   "months": "II–V",
+   "page": "fol. 48–49",
+   "place": "Pardubice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 55,
+   "type": "O",
+   "year": 1744,
+   "months": "VI–VII",
+   "page": "fol. 49–50",
+   "place": "Pardubice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 56,
+   "type": "O",
+   "year": 1744,
+   "months": "VII–VIII",
+   "page": "fol. 50–51",
+   "place": "Pardubice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 57,
+   "type": "O",
+   "year": 1744,
+   "months": "IX",
+   "page": "fol. 51–52",
+   "place": "Pardubice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 58,
+   "type": "O",
+   "year": 1744,
+   "months": "X–XI",
+   "page": "fol. 52–53",
+   "place": "Pardubice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 59,
+   "type": "O",
+   "year": 1745,
+   "months": "I–II",
+   "page": "fol. 53–54",
+   "place": "Pardubice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 60,
+   "type": "O",
+   "year": 1745,
+   "months": "I–II",
+   "page": "fol. 54–55",
+   "place": "Pardubice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 61,
+   "type": "O",
+   "year": 1745,
+   "months": "II–VII",
+   "page": "fol. 55–56",
+   "place": "Pardubice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 62,
+   "type": "O",
+   "year": 1745,
+   "months": "VII–IX",
+   "page": "fol. 56–57",
+   "place": "Pardubice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 63,
+   "type": "O",
+   "year": 1745,
+   "months": "X–XI",
+   "page": "fol. 57–58",
+   "place": "Pardubice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 64,
+   "type": "O",
+   "year": 1745,
+   "year_to": 1746,
+   "months": "XI–I",
+   "page": "fol. 58–59",
+   "place": "Pardubice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 65,
+   "type": "O",
+   "year": 1746,
+   "months": "I–II",
+   "page": "fol. 59–60",
+   "place": "Pardubice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 66,
+   "type": "O",
+   "year": 1746,
+   "months": "II",
+   "page": "fol. 60–61",
+   "place": "Pardubice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 82,
+   "type": "O",
+   "year": 1748,
+   "year_to": 1749,
+   "months": "IX–I",
+   "page": "fol. 77",
+   "place": "Pardubice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 84,
+   "type": "O",
+   "year": 1749,
+   "months": "II–V",
+   "page": "fol. 79",
+   "place": "Pardubice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 124,
+   "type": "O",
+   "year": 1756,
+   "months": "II–V",
+   "page": "fol. 117",
+   "place": "Pardubice",
+   "by": "HonzinaThor"
   },
   {
    "scan": 125,
@@ -109,6 +608,15 @@
    "by": "ochaloup"
   },
   {
+   "scan": 223,
+   "type": "O",
+   "year": 1769,
+   "months": "I–IV",
+   "page": "fol. 215",
+   "place": "Pardubice",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 248,
    "type": "O",
    "year": 1771,
@@ -136,6 +644,24 @@
    "by": "matriky-index"
   },
   {
+   "scan": 261,
+   "type": "O",
+   "year": 1774,
+   "months": "I",
+   "page": "fol. 252",
+   "place": "Pardubice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 267,
+   "type": "O",
+   "year": 1775,
+   "months": "II",
+   "page": "fol. 258",
+   "place": "Pardubice",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 284,
    "type": "O",
    "year": 1778,
@@ -155,6 +681,15 @@
    "year": 1779,
    "months": "I",
    "by": "ochaloup"
+  },
+  {
+   "scan": 286,
+   "type": "O",
+   "year": 1779,
+   "months": "I–VI",
+   "page": "fol. 277",
+   "place": "Pardubice",
+   "by": "HonzinaThor"
   }
  ],
  "sources": [
@@ -169,6 +704,10 @@
   {
    "by": "ochaloup",
    "date": "2026-12-21"
+  },
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-25"
   }
  ],
  "district": "Pardubice",

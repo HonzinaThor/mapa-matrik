@@ -38,6 +38,16 @@
  "scans": 138,
  "points": [
   {
+   "scan": 21,
+   "type": "O",
+   "year": 1833,
+   "year_to": 1834,
+   "months": "VII–XI",
+   "page": "36–37",
+   "place": "Žerovice",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 46,
    "type": "N",
    "year": 1813,
@@ -53,6 +63,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-25"
   }
  ]
 }

@@ -11,6 +11,56 @@
  },
  "points": [
   {
+   "scan": 9,
+   "type": "Z",
+   "year": 1856,
+   "year_to": 1859,
+   "months": "II–VI",
+   "page": "fol. 6",
+   "place": "Řitonice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 15,
+   "type": "Z",
+   "year": 1872,
+   "year_to": 1873,
+   "months": "IV–II",
+   "page": "fol. 12",
+   "place": "Řitonice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 21,
+   "type": "Z",
+   "year": 1888,
+   "year_to": 1891,
+   "months": "VIII–XII",
+   "page": "fol. 18",
+   "place": "Řitonice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 22,
+   "type": "Z",
+   "year": 1892,
+   "year_to": 1895,
+   "months": "IV–IX",
+   "page": "fol. 19",
+   "place": "Řitonice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 31,
+   "type": "Z",
+   "year": 1904,
+   "year_to": 1907,
+   "months": "VII–V",
+   "page": "fol. 28",
+   "place": "Petkovy",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 75,
    "type": "Z",
    "year": 1841,
@@ -21,6 +71,10 @@
   {
    "by": "schranka",
    "date": "2026-12-21"
+  },
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-25"
   }
  ]
 }

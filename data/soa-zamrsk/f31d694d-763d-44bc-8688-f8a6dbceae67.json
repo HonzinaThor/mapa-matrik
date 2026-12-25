@@ -12,6 +12,45 @@
  "scans": 220,
  "points": [
   {
+   "scan": 65,
+   "type": "Z",
+   "year": 1799,
+   "months": "II–VIII",
+   "page": "124–125",
+   "place": "Hořice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 98,
+   "type": "Z",
+   "year": 1790,
+   "year_to": 1791,
+   "months": "V–VIII",
+   "page": "190–191",
+   "place": "Bašnice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 99,
+   "type": "Z",
+   "year": 1791,
+   "year_to": 1793,
+   "months": "IX–XI",
+   "page": "192–193",
+   "place": "Bašnice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 102,
+   "type": "Z",
+   "year": 1796,
+   "year_to": 1799,
+   "months": "XII–VIII",
+   "page": "198–199",
+   "place": "Bašnice",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 210,
    "type": "Z",
    "year": 1790,
@@ -34,6 +73,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-19"
+  },
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-25"
   }
  ]
 }

@@ -27,6 +27,14 @@
    "by": "pe-pan"
   },
   {
+   "scan": 77,
+   "type": "N",
+   "year": 1732,
+   "months": "I–II",
+   "page": "74–75",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 141,
    "type": "N",
    "year": 1725,
@@ -39,6 +47,15 @@
    "year": 1725,
    "year_to": 1742,
    "by": "pe-pan"
+  },
+  {
+   "scan": 186,
+   "type": "O",
+   "year": 1731,
+   "year_to": 1732,
+   "months": "XI–VI",
+   "page": "182–183",
+   "by": "HonzinaThor"
   },
   {
    "scan": 195,
@@ -353,6 +370,10 @@
   {
    "by": "matriky-index",
    "date": "2026-11-13"
+  },
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-25"
   }
  ],
  "notes": [

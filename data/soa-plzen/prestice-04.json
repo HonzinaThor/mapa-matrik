@@ -33,6 +33,30 @@
  "scans": 86,
  "points": [
   {
+   "scan": 4,
+   "type": "O",
+   "year": 1756,
+   "months": "V",
+   "page": "1",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1756,
+   "months": "VI–XI",
+   "page": "2–3",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 9,
+   "type": "O",
+   "year": 1758,
+   "months": "I–V",
+   "page": "10–11",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 35,
    "type": "O",
    "year": 1765,
@@ -73,6 +97,10 @@
   {
    "by": "BorgDogCZ",
    "date": "2026-12-24"
+  },
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-25"
   }
  ]
 }

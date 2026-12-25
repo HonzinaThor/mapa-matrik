@@ -24,12 +24,56 @@
    "year": 1792,
    "months": "VI",
    "by": "rudakvapil"
+  },
+  {
+   "scan": 112,
+   "type": "N",
+   "year": 1801,
+   "year_to": 1802,
+   "months": "V–VIII",
+   "page": "168",
+   "place": "Rakov",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 135,
+   "type": "N",
+   "year": 1794,
+   "year_to": 1795,
+   "months": "IX–X",
+   "page": "213",
+   "place": "Hřmenín",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 136,
+   "type": "N",
+   "year": 1795,
+   "year_to": 1796,
+   "months": "XI–VIII",
+   "page": "214",
+   "place": "Hřmenín",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 137,
+   "type": "N",
+   "year": 1796,
+   "year_to": 1797,
+   "months": "IX–VIII",
+   "page": "215",
+   "place": "Hřmenín",
+   "by": "HonzinaThor"
   }
  ],
  "sources": [
   {
    "by": "rudakvapil",
    "date": "2026-12-20"
+  },
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-25"
   }
  ]
 }

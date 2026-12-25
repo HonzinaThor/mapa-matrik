@@ -12,6 +12,96 @@
  "scans": 47,
  "points": [
   {
+   "scan": 4,
+   "type": "Z",
+   "year": 1784,
+   "year_to": 1786,
+   "months": "IX–V",
+   "place": "Nezdice na Šumavě",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 5,
+   "type": "Z",
+   "year": 1786,
+   "months": "VII–XI",
+   "page": "4",
+   "place": "Nezdice na Šumavě",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 6,
+   "type": "Z",
+   "year": 1786,
+   "year_to": 1787,
+   "months": "XII–VII",
+   "page": "5",
+   "place": "Nezdice na Šumavě",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 7,
+   "type": "Z",
+   "year": 1787,
+   "months": "VII–IX",
+   "page": "6",
+   "place": "Nezdice na Šumavě",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 8,
+   "type": "Z",
+   "year": 1787,
+   "months": "IX–XII",
+   "place": "Nezdice na Šumavě",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 9,
+   "type": "Z",
+   "year": 1788,
+   "months": "III–X",
+   "page": "8",
+   "place": "Nezdice na Šumavě",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 10,
+   "type": "Z",
+   "year": 1788,
+   "year_to": 1789,
+   "months": "X–I",
+   "place": "Nezdice na Šumavě",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 11,
+   "type": "Z",
+   "year": 1789,
+   "months": "I–VI",
+   "page": "10",
+   "place": "Nezdice na Šumavě",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 12,
+   "type": "Z",
+   "year": 1789,
+   "year_to": 1790,
+   "months": "IX–V",
+   "place": "Nezdice na Šumavě",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 14,
+   "type": "Z",
+   "year": 1790,
+   "year_to": 1791,
+   "months": "X–II",
+   "place": "Nezdice na Šumavě",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 15,
    "type": "Z",
    "year": 1791,
@@ -19,11 +109,98 @@
    "by": "rudakvapil"
   },
   {
+   "scan": 16,
+   "type": "Z",
+   "year": 1791,
+   "year_to": 1792,
+   "months": "XII–VI",
+   "place": "Nezdice na Šumavě",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 17,
+   "type": "Z",
+   "year": 1792,
+   "months": "VII–XI",
+   "page": "16",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 18,
+   "type": "Z",
+   "year": 1792,
+   "year_to": 1793,
+   "months": "XI–VI",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 22,
    "type": "Z",
    "year": 1788,
    "months": "X",
    "by": "rudakvapil"
+  },
+  {
+   "scan": 25,
+   "type": "Z",
+   "year": 1784,
+   "year_to": 1788,
+   "months": "IX–II",
+   "place": "Rozsedly",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 26,
+   "type": "Z",
+   "year": 1788,
+   "months": "II",
+   "page": "38",
+   "place": "Rozsedly",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 38,
+   "type": "Z",
+   "year": 1791,
+   "year_to": 1793,
+   "months": "XII–VIII",
+   "page": "62",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 42,
+   "type": "Z",
+   "year": 1784,
+   "year_to": 1785,
+   "months": "V–IV",
+   "place": "Žihobce",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 43,
+   "type": "Z",
+   "year": 1785,
+   "months": "V–XI",
+   "page": "78",
+   "place": "Žihobce",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 45,
+   "type": "Z",
+   "year": 1789,
+   "year_to": 1793,
+   "months": "IV–IV",
+   "page": "80",
+   "place": "Maleč",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 46,
+   "type": "Z",
+   "year": 1793,
+   "months": "IV–VII",
+   "by": "HonzinaThor"
   }
  ],
  "notes": [
@@ -33,6 +210,10 @@
   {
    "by": "rudakvapil",
    "date": "2026-12-20"
+  },
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-25"
   }
  ]
 }

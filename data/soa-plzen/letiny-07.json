@@ -13,6 +13,50 @@
  },
  "points": [
   {
+   "scan": 4,
+   "type": "O",
+   "year": 1767,
+   "year_to": 1769,
+   "months": "II–VII",
+   "page": "2–3",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1769,
+   "year_to": 1770,
+   "months": "XI–V",
+   "page": "4–5",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1770,
+   "year_to": 1771,
+   "months": "X–XI",
+   "page": "6–7",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 7,
+   "type": "O",
+   "year": 1772,
+   "months": "I–XI",
+   "page": "8–9",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1773,
+   "year_to": 1774,
+   "months": "I–XI",
+   "page": "10–11",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 10,
    "type": "O",
    "year": 1777,
@@ -25,6 +69,23 @@
    "year": 1783,
    "months": "V",
    "by": "pe-pan"
+  },
+  {
+   "scan": 65,
+   "type": "Z",
+   "year": 1768,
+   "year_to": 1769,
+   "months": "VIII–II",
+   "page": "6–7",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 66,
+   "type": "Z",
+   "year": 1769,
+   "months": "II–IV",
+   "page": "8–9",
+   "by": "HonzinaThor"
   },
   {
    "scan": 81,
@@ -45,6 +106,10 @@
   {
    "by": "matriky-index",
    "date": "2026-11-13"
+  },
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-25"
   }
  ],
  "notes": [

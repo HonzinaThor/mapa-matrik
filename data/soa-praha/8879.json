@@ -30,6 +30,15 @@
    "year": 1780,
    "months": "VII–X",
    "by": "vmachek"
+  },
+  {
+   "scan": 187,
+   "type": "N",
+   "year": 1790,
+   "year_to": 1791,
+   "months": "II–IV",
+   "page": "442–443",
+   "by": "HonzinaThor"
   }
  ],
  "sources": [
@@ -40,6 +49,10 @@
   {
    "by": "vmachek",
    "date": "2026-11-14"
+  },
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-25"
   }
  ],
  "scans": 232
