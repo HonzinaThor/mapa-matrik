@@ -103,6 +103,26 @@
    "by": "agentperi1492-cell"
   },
   {
+   "scan": 40,
+   "type": "O",
+   "year": 1788,
+   "year_to": 1792,
+   "months": "VI–XI",
+   "page": "38",
+   "place": "Chříč",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 41,
+   "type": "O",
+   "year": 1793,
+   "year_to": 1796,
+   "months": "IX–X",
+   "page": "39",
+   "place": "Chříč",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 42,
    "type": "O",
    "place": "Chříč",
@@ -110,6 +130,16 @@
    "year_to": 1799,
    "page": "40",
    "by": "kosarlukascz"
+  },
+  {
+   "scan": 43,
+   "type": "O",
+   "year": 1799,
+   "year_to": 1800,
+   "months": "VI–X",
+   "page": "41",
+   "place": "Chříč",
+   "by": "HonzinaThor"
   },
   {
    "scan": 44,
@@ -120,14 +150,14 @@
   {
    "scan": 45,
    "type": "O",
-   "place": "Chříč",
-   "by": "kosarlukascz"
+   "year": 1806,
+   "by": "schranka"
   },
   {
    "scan": 45,
    "type": "O",
-   "year": 1806,
-   "by": "schranka"
+   "place": "Chříč",
+   "by": "kosarlukascz"
   },
   {
    "scan": 46,
@@ -194,17 +224,17 @@
   {
    "scan": 65,
    "type": "O",
-   "place": "Chříč",
-   "year": 1837,
-   "year_to": 1838,
-   "by": "kosarlukascz"
+   "year": 1838,
+   "months": "II",
+   "by": "matriky-index"
   },
   {
    "scan": 65,
    "type": "O",
-   "year": 1838,
-   "months": "II",
-   "by": "matriky-index"
+   "place": "Chříč",
+   "year": 1837,
+   "year_to": 1838,
+   "by": "kosarlukascz"
   },
   {
    "scan": 66,
@@ -263,13 +293,34 @@
    "by": "agentperi1492-cell"
   },
   {
-   "scan": 111,
+   "scan": 103,
    "type": "O",
+   "year": 1790,
+   "year_to": 1794,
+   "months": "V–X",
+   "page": "104",
    "place": "Slatina",
-   "year": 1823,
-   "year_to": 1825,
-   "page": "112",
-   "by": "kosarlukascz"
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 104,
+   "type": "O",
+   "year": 1796,
+   "year_to": 1798,
+   "months": "X–VII",
+   "page": "105",
+   "place": "Slatina",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 105,
+   "type": "O",
+   "year": 1798,
+   "year_to": 1802,
+   "months": "X–VI",
+   "page": "106",
+   "place": "Slatina",
+   "by": "HonzinaThor"
   },
   {
    "scan": 111,
@@ -277,6 +328,15 @@
    "year": 1825,
    "months": "VIII",
    "by": "matriky-index"
+  },
+  {
+   "scan": 111,
+   "type": "O",
+   "place": "Slatina",
+   "year": 1823,
+   "year_to": 1825,
+   "page": "112",
+   "by": "kosarlukascz"
   },
   {
    "scan": 113,
@@ -325,6 +385,10 @@
   {
    "by": "schranka",
    "date": "2026-12-21"
+  },
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-25"
   }
  ]
 }

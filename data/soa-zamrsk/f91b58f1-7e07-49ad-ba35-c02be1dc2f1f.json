@@ -12,17 +12,120 @@
  "scans": 87,
  "points": [
   {
+   "scan": 30,
+   "type": "N",
+   "year": 1827,
+   "year_to": 1829,
+   "months": "II–V",
+   "page": "2–3",
+   "place": "Záhuby",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 31,
+   "type": "N",
+   "year": 1829,
+   "year_to": 1831,
+   "months": "V–X",
+   "page": "4–5",
+   "place": "Záhuby",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 32,
+   "type": "N",
+   "year": 1831,
+   "year_to": 1832,
+   "months": "X–XII",
+   "page": "6–7",
+   "place": "Záhuby",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 33,
+   "type": "N",
+   "year": 1833,
+   "year_to": 1835,
+   "months": "I–II",
+   "page": "8–9",
+   "place": "Záhuby",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 36,
    "type": "N",
    "year": 1841,
    "months": "XII",
    "by": "rudakvapil"
+  },
+  {
+   "scan": 38,
+   "type": "N",
+   "year": 1844,
+   "year_to": 1846,
+   "months": "X–V",
+   "page": "18–19",
+   "place": "Záhuby",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 39,
+   "type": "N",
+   "year": 1846,
+   "year_to": 1848,
+   "months": "V–IV",
+   "page": "20–21",
+   "place": "Záhuby",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1848,
+   "year_to": 1849,
+   "months": "V–VIII",
+   "page": "22–23",
+   "place": "Záhuby",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 41,
+   "type": "N",
+   "year": 1849,
+   "year_to": 1850,
+   "months": "IX–IX",
+   "page": "24–25",
+   "place": "Záhuby",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 42,
+   "type": "N",
+   "year": 1851,
+   "months": "I–XI",
+   "page": "26",
+   "place": "Záhuby",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 43,
+   "type": "N",
+   "year": 1823,
+   "year_to": 1824,
+   "months": "XI–I",
+   "page": "1",
+   "place": "Staré Hrady",
+   "by": "HonzinaThor"
   }
  ],
  "sources": [
   {
    "by": "rudakvapil",
    "date": "2026-12-20"
+  },
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-25"
   }
  ]
 }
