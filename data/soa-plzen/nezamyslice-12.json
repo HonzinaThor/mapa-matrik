@@ -111,6 +111,16 @@
    "by": "ondrnovy"
   },
   {
+   "scan": 154,
+   "type": "Z",
+   "year": 1702,
+   "year_to": 1708,
+   "months": "VI–I",
+   "page": "fol. 158v–159",
+   "place": "Kejnice",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 155,
    "type": "Z",
    "year": 1712,
@@ -123,6 +133,56 @@
    "year": 1720,
    "months": "IX",
    "by": "rudakvapil"
+  },
+  {
+   "scan": 170,
+   "type": "Z",
+   "year": 1698,
+   "year_to": 1702,
+   "months": "VIII–III",
+   "page": "fol. 175v–176",
+   "place": "Frymburk",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 171,
+   "type": "Z",
+   "year": 1702,
+   "year_to": 1704,
+   "months": "III–VIII",
+   "page": "fol. 176v–177",
+   "place": "Frymburk",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 173,
+   "type": "Z",
+   "year": 1707,
+   "year_to": 1711,
+   "months": "VII–XII",
+   "page": "fol. 178v–179",
+   "place": "Frymburk",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 174,
+   "type": "Z",
+   "year": 1711,
+   "year_to": 1713,
+   "months": "XII–V",
+   "page": "fol. 179v–180",
+   "place": "Frymburk",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 175,
+   "type": "Z",
+   "year": 1713,
+   "year_to": 1715,
+   "months": "VI–I",
+   "page": "fol. 180v–181",
+   "place": "Frymburk",
+   "by": "HonzinaThor"
   },
   {
    "scan": 178,
@@ -166,6 +226,10 @@
   },
   {
    "by": "schranka",
+   "date": "2026-12-25"
+  },
+  {
+   "by": "HonzinaThor",
    "date": "2026-12-25"
   }
  ]

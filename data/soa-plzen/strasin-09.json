@@ -27,12 +27,6 @@
    "by": "jindraj"
   },
   {
-   "scan": 296,
-   "type": "N",
-   "year": 1820,
-   "by": "schranka"
-  },
-  {
    "scan": 149,
    "type": "N",
    "year": 1817,
@@ -52,6 +46,150 @@
    "year": 1812,
    "months": "IV",
    "by": "rudakvapil"
+  },
+  {
+   "scan": 284,
+   "type": "N",
+   "year": 1817,
+   "months": "V–VII",
+   "page": "584–585",
+   "place": "Strašín",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 285,
+   "type": "N",
+   "year": 1817,
+   "months": "VII–X",
+   "page": "586–587",
+   "place": "Strašín",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 286,
+   "type": "N",
+   "year": 1817,
+   "months": "X–XII",
+   "page": "588–589",
+   "place": "Strašín",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 287,
+   "type": "N",
+   "year": 1818,
+   "months": "II–III",
+   "page": "590–591",
+   "place": "Strašín",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 288,
+   "type": "N",
+   "year": 1818,
+   "months": "V–VIII",
+   "page": "592–593",
+   "place": "Strašín",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 289,
+   "type": "N",
+   "year": 1818,
+   "months": "IX–XI",
+   "page": "594–595",
+   "place": "Strašín",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 290,
+   "type": "N",
+   "year": 1818,
+   "year_to": 1819,
+   "months": "XI–I",
+   "page": "596–597",
+   "place": "Strašín",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 292,
+   "type": "N",
+   "year": 1819,
+   "months": "II–V",
+   "page": "600–601",
+   "place": "Strašín",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 293,
+   "type": "N",
+   "year": 1819,
+   "months": "VII–VIII",
+   "page": "602–603",
+   "place": "Strašín",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 294,
+   "type": "N",
+   "year": 1819,
+   "months": "VIII–XI",
+   "page": "604–605",
+   "place": "Strašín",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 295,
+   "type": "N",
+   "year": 1819,
+   "year_to": 1820,
+   "months": "XI–I",
+   "page": "606–607",
+   "place": "Strašín",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 296,
+   "type": "N",
+   "year": 1820,
+   "by": "schranka"
+  },
+  {
+   "scan": 297,
+   "type": "N",
+   "year": 1820,
+   "months": "IV–VI",
+   "page": "610–611",
+   "place": "Strašín",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 298,
+   "type": "N",
+   "year": 1820,
+   "months": "IX–XI",
+   "page": "612–613",
+   "place": "Strašín",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 299,
+   "type": "N",
+   "year": 1820,
+   "year_to": 1821,
+   "months": "XI–II",
+   "page": "614–615",
+   "place": "Strašín",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 300,
+   "type": "N",
+   "year": 1821,
+   "months": "IV–VI",
+   "page": "616–617",
+   "place": "Strašín",
+   "by": "HonzinaThor"
   }
  ],
  "sources": [
@@ -66,6 +204,10 @@
   {
    "by": "rudakvapil",
    "date": "2026-12-20"
+  },
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-25"
   }
  ]
 }

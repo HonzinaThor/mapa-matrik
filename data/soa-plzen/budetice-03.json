@@ -41,6 +41,24 @@
    "by": "schranka"
   },
   {
+   "scan": 17,
+   "type": "O",
+   "year": 1726,
+   "year_to": 1727,
+   "months": "IX–XI",
+   "page": "fol. 14v–15",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 21,
+   "type": "O",
+   "year": 1732,
+   "year_to": 1734,
+   "months": "IX–II",
+   "page": "fol. 18v–19",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 48,
    "type": "N",
    "year": 1714,
@@ -60,10 +78,44 @@
    "by": "rudakvapil"
   },
   {
+   "scan": 68,
+   "type": "N",
+   "year": 1726,
+   "months": "IV–VII",
+   "page": "fol. 65v–66",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 69,
+   "type": "N",
+   "year": 1726,
+   "months": "VIII–XII",
+   "page": "fol. 66v–67",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 81,
+   "type": "Z",
+   "year": 1705,
+   "year_to": 1707,
+   "months": "V–IX",
+   "page": "fol. 78v–79",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 86,
    "type": "Z",
    "year": 1713,
    "by": "schranka"
+  },
+  {
+   "scan": 94,
+   "type": "Z",
+   "year": 1723,
+   "year_to": 1724,
+   "months": "I–VII",
+   "page": "fol. 91v–92",
+   "by": "HonzinaThor"
   },
   {
    "scan": 99,
@@ -99,6 +151,10 @@
   },
   {
    "by": "schranka",
+   "date": "2026-12-25"
+  },
+  {
+   "by": "HonzinaThor",
    "date": "2026-12-25"
   }
  ]

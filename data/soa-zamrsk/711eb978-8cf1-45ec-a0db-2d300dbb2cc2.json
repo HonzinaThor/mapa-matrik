@@ -74,6 +74,24 @@
    "by": "ochaloup"
   },
   {
+   "scan": 176,
+   "type": "N",
+   "year": 1749,
+   "months": "VIII–IX",
+   "page": "fol. 160v–161",
+   "place": "Pardubice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 177,
+   "type": "N",
+   "year": 1749,
+   "months": "IX–XI",
+   "page": "fol. 161v–162",
+   "place": "Pardubice",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 180,
    "type": "N",
    "year": 1750,
@@ -116,11 +134,66 @@
    "by": "ochaloup"
   },
   {
+   "scan": 191,
+   "type": "N",
+   "year": 1750,
+   "year_to": 1751,
+   "months": "XII–I",
+   "page": "fol. 172v–173",
+   "place": "Pardubice",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 200,
    "type": "N",
    "year": 1751,
    "months": "X–XII",
    "by": "ochaloup"
+  },
+  {
+   "scan": 209,
+   "type": "N",
+   "year": 1752,
+   "months": "V–VI",
+   "page": "fol. 190",
+   "place": "Pardubice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 211,
+   "type": "N",
+   "year": 1752,
+   "months": "VIII–IX",
+   "page": "fol. 192",
+   "place": "Pardubice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 213,
+   "type": "N",
+   "year": 1752,
+   "months": "IX–X",
+   "page": "fol. 193v–194",
+   "place": "Pardubice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 214,
+   "type": "N",
+   "year": 1752,
+   "months": "X",
+   "page": "fol. 194v–195",
+   "place": "Pardubice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 227,
+   "type": "N",
+   "year": 1753,
+   "months": "XI–XII",
+   "page": "fol. 207",
+   "place": "Pardubice",
+   "by": "HonzinaThor"
   },
   {
    "scan": 228,
@@ -811,6 +884,10 @@
   {
    "by": "ochaloup",
    "date": "2026-12-24"
+  },
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-25"
   }
  ],
  "district": "Pardubice",

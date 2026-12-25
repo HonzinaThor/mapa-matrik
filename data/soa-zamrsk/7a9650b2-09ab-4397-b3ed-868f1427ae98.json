@@ -26,17 +26,46 @@
    "by": "rudakvapil"
   },
   {
+   "scan": 54,
+   "type": "N",
+   "year": 1759,
+   "months": "IV–IX",
+   "page": "98–99",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 59,
    "type": "N",
    "year": 1761,
    "months": "VII",
    "by": "rudakvapil"
+  },
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1761,
+   "year_to": 1762,
+   "months": "X–II",
+   "page": "110–111",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 61,
+   "type": "N",
+   "year": 1762,
+   "months": "II–III",
+   "page": "112–113",
+   "by": "HonzinaThor"
   }
  ],
  "sources": [
   {
    "by": "rudakvapil",
    "date": "2026-12-20"
+  },
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-25"
   }
  ]
 }

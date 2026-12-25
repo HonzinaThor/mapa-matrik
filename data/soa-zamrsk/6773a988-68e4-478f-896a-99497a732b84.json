@@ -246,6 +246,38 @@
    "by": "ochaloup"
   },
   {
+   "scan": 138,
+   "type": "N",
+   "year": 1788,
+   "months": "II–VI",
+   "page": "173",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 143,
+   "type": "N",
+   "year": 1789,
+   "months": "VII–X",
+   "page": "178",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 148,
+   "type": "N",
+   "year": 1790,
+   "months": "VII–IX",
+   "page": "182",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 149,
+   "type": "N",
+   "year": 1790,
+   "months": "X–XII",
+   "page": "183",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 150,
    "type": "N",
    "year": 1790,
@@ -303,6 +335,10 @@
   {
    "by": "ochaloup",
    "date": "2026-12-23"
+  },
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-25"
   }
  ]
 }

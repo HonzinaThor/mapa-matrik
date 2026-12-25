@@ -66,6 +66,15 @@
  "order": "chronological",
  "points": [
   {
+   "scan": 7,
+   "type": "N",
+   "year": 1766,
+   "months": "II",
+   "page": "6–7",
+   "place": "Pardubice",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 29,
    "type": "N",
    "year": 1767,
@@ -92,6 +101,15 @@
    "year": 1768,
    "months": "VI",
    "by": "ochaloup"
+  },
+  {
+   "scan": 69,
+   "type": "N",
+   "year": 1768,
+   "months": "XII",
+   "page": "130–131",
+   "place": "Pardubice",
+   "by": "HonzinaThor"
   },
   {
    "scan": 94,
@@ -906,6 +924,10 @@
   {
    "by": "ochaloup",
    "date": "2026-12-24"
+  },
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-25"
   }
  ]
 }

@@ -37,6 +37,34 @@
  "order": "mixed",
  "points": [
   {
+   "scan": 7,
+   "type": "N",
+   "year": 1779,
+   "year_to": 1780,
+   "months": "XI–I",
+   "page": "8–9",
+   "place": "Pardubice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1781,
+   "months": "IV–VII",
+   "page": "22–23",
+   "place": "Pardubice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 25,
+   "type": "N",
+   "year": 1783,
+   "months": "IV–VI",
+   "page": "44–45",
+   "place": "Pardubice",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 36,
    "type": "N",
    "year": 1779,
@@ -219,6 +247,10 @@
   {
    "by": "ochaloup",
    "date": "2026-12-23"
+  },
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-25"
   }
  ]
 }

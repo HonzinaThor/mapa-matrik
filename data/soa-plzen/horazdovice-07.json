@@ -19,6 +19,22 @@
  },
  "points": [
   {
+   "scan": 17,
+   "type": "N",
+   "year": 1751,
+   "months": "I–V",
+   "page": "fol. 14",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 18,
+   "type": "N",
+   "year": 1751,
+   "months": "V–VIII",
+   "page": "fol. 15",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 125,
    "type": "N",
    "year": 1775,
@@ -52,6 +68,10 @@
   {
    "by": "BorgDogCZ",
    "date": "2026-12-24"
+  },
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-25"
   }
  ]
 }

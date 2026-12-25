@@ -48,6 +48,14 @@
    "by": "matriky-index"
   },
   {
+   "scan": 230,
+   "type": "Z",
+   "year": 1741,
+   "months": "V–XI",
+   "page": "487–488",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 271,
    "type": "Z",
    "year": 1763,
@@ -59,6 +67,10 @@
   {
    "by": "matriky-index",
    "date": "2026-11-15"
+  },
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-25"
   }
  ],
  "notes": [

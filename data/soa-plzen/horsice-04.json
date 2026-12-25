@@ -14,6 +14,72 @@
  ],
  "points": [
   {
+   "scan": 3,
+   "type": "Z",
+   "year": 1783,
+   "months": "I–III",
+   "page": "1",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 4,
+   "type": "Z",
+   "year": 1783,
+   "year_to": 1784,
+   "months": "III–V",
+   "page": "2–3",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 30,
+   "type": "Z",
+   "year": 1784,
+   "year_to": 1786,
+   "months": "XI–VI",
+   "page": "1",
+   "place": "Horšice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 31,
+   "type": "Z",
+   "year": 1786,
+   "year_to": 1788,
+   "months": "VII–V",
+   "page": "2–3",
+   "place": "Horšice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 32,
+   "type": "Z",
+   "year": 1788,
+   "year_to": 1789,
+   "months": "VI–IX",
+   "page": "4–5",
+   "place": "Horšice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 33,
+   "type": "Z",
+   "year": 1789,
+   "year_to": 1790,
+   "months": "XI–VI",
+   "page": "6–7",
+   "place": "Horšice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 40,
+   "type": "Z",
+   "year": 1797,
+   "months": "V–VII",
+   "page": "20–21",
+   "place": "Horšice",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 44,
    "type": "Z",
    "year": 1801,
@@ -34,6 +100,10 @@
   {
    "by": "jindraj",
    "date": "2026-12-14"
+  },
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-25"
   }
  ]
 }

@@ -39,6 +39,15 @@
    "by": "BorgDogCZ"
   },
   {
+   "scan": 53,
+   "type": "Z",
+   "year": 1765,
+   "year_to": 1766,
+   "months": "XI–I",
+   "page": "100–101",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 55,
    "type": "Z",
    "year": 1766,
@@ -60,6 +69,22 @@
    "by": "BorgDogCZ"
   },
   {
+   "scan": 70,
+   "type": "Z",
+   "year": 1770,
+   "months": "I–IV",
+   "page": "135–136",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 71,
+   "type": "Z",
+   "year": 1770,
+   "months": "IV–IX",
+   "page": "137–138",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 84,
    "type": "Z",
    "year": 1772,
@@ -67,6 +92,15 @@
    "by": "BorgDogCZ"
   },
   {
+   "scan": 95,
+   "type": "Z",
+   "year": 1773,
+   "year_to": 1774,
+   "months": "VIII–I",
+   "page": "185–186",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 103,
    "type": "Z",
    "year": 1776,
@@ -93,6 +127,21 @@
    "year": 1776,
    "months": "VIII",
    "by": "BorgDogCZ"
+  },
+  {
+   "scan": 120,
+   "type": "Z",
+   "year": 1780,
+   "months": "VIII–XI",
+   "page": "235–236",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 124,
+   "type": "Z",
+   "year": 1781,
+   "months": "IV–V",
+   "by": "HonzinaThor"
   }
  ],
  "sources": [
@@ -103,6 +152,10 @@
   {
    "by": "BorgDogCZ",
    "date": "2026-12-24"
+  },
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-25"
   }
  ],
  "notes": [

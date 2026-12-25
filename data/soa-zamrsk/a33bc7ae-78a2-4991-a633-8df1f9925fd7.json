@@ -12,10 +12,34 @@
  },
  "points": [
   {
+   "scan": 27,
+   "type": "N",
+   "year": 1764,
+   "months": "V–VI",
+   "page": "fol. 21v–22",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 37,
    "type": "N",
    "year": 1765,
    "by": "schranka"
+  },
+  {
+   "scan": 58,
+   "type": "N",
+   "year": 1768,
+   "months": "VII–IX",
+   "page": "fol. 52v–53",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 83,
+   "type": "N",
+   "year": 1772,
+   "months": "X–XII",
+   "page": "fol. 77v–78",
+   "by": "HonzinaThor"
   },
   {
    "scan": 132,
@@ -34,6 +58,10 @@
   {
    "by": "schranka",
    "date": "2026-12-23"
+  },
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-25"
   }
  ],
  "scans": 253

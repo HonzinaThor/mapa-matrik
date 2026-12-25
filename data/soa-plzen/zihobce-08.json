@@ -11,17 +11,106 @@
  },
  "points": [
   {
+   "scan": 4,
+   "type": "Z",
+   "year": 1833,
+   "months": "II–X",
+   "page": "2–3",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 5,
+   "type": "Z",
+   "year": 1833,
+   "months": "II–X",
+   "page": "2–3",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 6,
+   "type": "Z",
+   "year": 1833,
+   "year_to": 1834,
+   "months": "VIII–III",
+   "page": "4–5",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 7,
+   "type": "Z",
+   "year": 1834,
+   "months": "III–XI",
+   "page": "6–7",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 8,
+   "type": "Z",
+   "year": 1834,
+   "year_to": 1835,
+   "months": "XI–V",
+   "page": "8–9",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 9,
+   "type": "Z",
+   "year": 1835,
+   "months": "VI–XII",
+   "page": "10–11",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 10,
+   "type": "Z",
+   "year": 1836,
+   "year_to": 1837,
+   "months": "I–III",
+   "page": "12–13",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 11,
+   "type": "Z",
+   "year": 1837,
+   "months": "III–XII",
+   "page": "14–15",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 12,
+   "type": "Z",
+   "year": 1838,
+   "year_to": 1839,
+   "months": "I–V",
+   "page": "16–17",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 13,
    "type": "Z",
    "year": 1839,
    "months": "IX",
    "by": "matriky-index"
+  },
+  {
+   "scan": 14,
+   "type": "Z",
+   "year": 1840,
+   "year_to": 1842,
+   "months": "XII–III",
+   "page": "20–21",
+   "by": "HonzinaThor"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-12-11"
+  },
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-25"
   }
  ],
  "notes": [

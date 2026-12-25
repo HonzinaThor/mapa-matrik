@@ -173,6 +173,15 @@
    "by": "ochaloup"
   },
   {
+   "scan": 74,
+   "type": "O",
+   "year": 1803,
+   "year_to": 1804,
+   "months": "V–IV",
+   "page": "84",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 78,
    "type": "O",
    "year": 1806,
@@ -207,6 +216,10 @@
   {
    "by": "ochaloup",
    "date": "2026-12-23"
+  },
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-25"
   }
  ]
 }

@@ -11,17 +11,39 @@
  },
  "points": [
   {
+   "scan": 5,
+   "type": "O",
+   "year": 1867,
+   "months": "II",
+   "page": "2",
+   "place": "Skuteč",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 8,
    "type": "O",
    "year": 1867,
    "months": "V",
    "by": "matriky-index"
+  },
+  {
+   "scan": 166,
+   "type": "O",
+   "year": 1887,
+   "months": "II–V",
+   "page": "161",
+   "place": "Skuteč",
+   "by": "HonzinaThor"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-12-11"
+  },
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-25"
   }
  ]
 }

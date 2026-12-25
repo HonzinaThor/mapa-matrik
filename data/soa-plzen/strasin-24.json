@@ -11,6 +11,22 @@
  },
  "points": [
   {
+   "scan": 16,
+   "type": "Z",
+   "year": 1839,
+   "months": "II–III",
+   "page": "24–25",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 17,
+   "type": "Z",
+   "year": 1839,
+   "months": "III–VII",
+   "page": "26–27",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 32,
    "type": "Z",
    "year": 1843,
@@ -31,6 +47,14 @@
    "by": "rudakvapil"
   },
   {
+   "scan": 126,
+   "type": "Z",
+   "year": 1855,
+   "months": "IX–X",
+   "page": "246–247",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 133,
    "type": "Z",
    "year": 1856,
@@ -46,11 +70,808 @@
    "by": "jindraj"
   },
   {
+   "scan": 150,
+   "type": "Z",
+   "year": 1859,
+   "months": "V–XI",
+   "page": "294–295",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 161,
+   "type": "Z",
+   "year": 1862,
+   "year_to": 1863,
+   "months": "XII–IV",
+   "page": "316–317",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 162,
+   "type": "Z",
+   "year": 1863,
+   "months": "IV–IX",
+   "page": "318–319",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 167,
    "type": "Z",
    "year": 1865,
    "months": "I–IV",
    "by": "matriky-index"
+  },
+  {
+   "scan": 168,
+   "type": "Z",
+   "year": 1865,
+   "months": "IV–VIII",
+   "page": "330–331",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 171,
+   "type": "Z",
+   "year": 1866,
+   "months": "I–II",
+   "page": "336–337",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 173,
+   "type": "Z",
+   "year": 1866,
+   "months": "V–VIII",
+   "page": "340–341",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 178,
+   "type": "Z",
+   "year": 1867,
+   "year_to": 1868,
+   "months": "XI–IV",
+   "page": "350–351",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 197,
+   "type": "Z",
+   "year": 1874,
+   "months": "I–IV",
+   "page": "389",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 202,
+   "type": "Z",
+   "year": 1875,
+   "year_to": 1876,
+   "months": "VIII–I",
+   "page": "398",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 205,
+   "type": "Z",
+   "year": 1877,
+   "months": "II–VIII",
+   "page": "404–405",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 206,
+   "type": "Z",
+   "year": 1877,
+   "year_to": 1878,
+   "months": "VIII–I",
+   "page": "406–407",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 207,
+   "type": "Z",
+   "year": 1878,
+   "months": "II–V",
+   "page": "408–409",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 208,
+   "type": "Z",
+   "year": 1878,
+   "months": "V–VIII",
+   "page": "410",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 209,
+   "type": "Z",
+   "year": 1878,
+   "months": "VIII–X",
+   "page": "412–413",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 210,
+   "type": "Z",
+   "year": 1878,
+   "months": "X–XII",
+   "page": "414–415",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 211,
+   "type": "Z",
+   "year": 1878,
+   "year_to": 1879,
+   "months": "XII–II",
+   "page": "416–417",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 212,
+   "type": "Z",
+   "year": 1879,
+   "months": "II–III",
+   "page": "418–419",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 213,
+   "type": "Z",
+   "year": 1879,
+   "months": "III–V",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 214,
+   "type": "Z",
+   "year": 1879,
+   "months": "V–VI",
+   "page": "422",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 215,
+   "type": "Z",
+   "year": 1879,
+   "months": "VII–IX",
+   "page": "424",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 216,
+   "type": "Z",
+   "year": 1879,
+   "months": "IX–XII",
+   "page": "426–427",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 217,
+   "type": "Z",
+   "year": 1879,
+   "year_to": 1880,
+   "months": "XII–I",
+   "page": "428",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 218,
+   "type": "Z",
+   "year": 1880,
+   "page": "430–431",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 219,
+   "type": "Z",
+   "year": 1880,
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 220,
+   "type": "Z",
+   "year": 1880,
+   "months": "V–VI",
+   "page": "435",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 221,
+   "type": "Z",
+   "year": 1880,
+   "months": "VI",
+   "page": "436",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 222,
+   "type": "Z",
+   "year": 1880,
+   "months": "VI–IX",
+   "page": "438–439",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 223,
+   "type": "Z",
+   "year": 1880,
+   "months": "IX–X",
+   "page": "440–441",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 224,
+   "type": "Z",
+   "year": 1880,
+   "months": "X–XI",
+   "page": "442–443",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 226,
+   "type": "Z",
+   "year": 1880,
+   "year_to": 1881,
+   "months": "XII–I",
+   "page": "446–447",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 227,
+   "type": "Z",
+   "year": 1881,
+   "months": "I–II",
+   "page": "448–449",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 228,
+   "type": "Z",
+   "year": 1881,
+   "months": "II–III",
+   "page": "450–451",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 229,
+   "type": "Z",
+   "year": 1881,
+   "months": "III–IV",
+   "page": "452–453",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 230,
+   "type": "Z",
+   "year": 1881,
+   "months": "IV–VI",
+   "page": "454–455",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 231,
+   "type": "Z",
+   "year": 1881,
+   "months": "VI–VIII",
+   "page": "456–457",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 232,
+   "type": "Z",
+   "year": 1881,
+   "months": "VIII–X",
+   "page": "458–459",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 233,
+   "type": "Z",
+   "year": 1881,
+   "months": "X–XI",
+   "page": "460–461",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 234,
+   "type": "Z",
+   "year": 1881,
+   "year_to": 1882,
+   "months": "XII–I",
+   "page": "462–463",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 235,
+   "type": "Z",
+   "year": 1882,
+   "months": "II–III",
+   "page": "464–465",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 236,
+   "type": "Z",
+   "year": 1882,
+   "months": "III–V",
+   "page": "466–467",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 237,
+   "type": "Z",
+   "year": 1882,
+   "months": "V–VI",
+   "page": "468–469",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 238,
+   "type": "Z",
+   "year": 1882,
+   "months": "VI–VII",
+   "page": "470–471",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 239,
+   "type": "Z",
+   "year": 1882,
+   "months": "VII–IX",
+   "page": "472–473",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 240,
+   "type": "Z",
+   "year": 1882,
+   "months": "IX–X",
+   "page": "474–475",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 241,
+   "type": "Z",
+   "year": 1882,
+   "months": "X–XII",
+   "page": "476–477",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 242,
+   "type": "Z",
+   "year": 1882,
+   "year_to": 1883,
+   "months": "XII–I",
+   "page": "478–479",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 243,
+   "type": "Z",
+   "year": 1883,
+   "months": "I–III",
+   "page": "480–481",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 244,
+   "type": "Z",
+   "year": 1883,
+   "months": "III–V",
+   "page": "482–483",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 245,
+   "type": "Z",
+   "year": 1883,
+   "months": "V–VII",
+   "page": "484–485",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 246,
+   "type": "Z",
+   "year": 1883,
+   "months": "VII–X",
+   "page": "486–487",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 247,
+   "type": "Z",
+   "year": 1883,
+   "months": "X–XII",
+   "page": "488–489",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 248,
+   "type": "Z",
+   "year": 1883,
+   "year_to": 1884,
+   "months": "XII–I",
+   "page": "490–491",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 249,
+   "type": "Z",
+   "year": 1884,
+   "months": "I–III",
+   "page": "492–493",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 250,
+   "type": "Z",
+   "year": 1884,
+   "months": "III–IV",
+   "page": "494–495",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 251,
+   "type": "Z",
+   "year": 1884,
+   "months": "IV–V",
+   "page": "496–497",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 252,
+   "type": "Z",
+   "year": 1884,
+   "months": "V–VI",
+   "page": "498–499",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 256,
+   "type": "Z",
+   "year": 1884,
+   "year_to": 1885,
+   "months": "XII–I",
+   "page": "506–507",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 265,
+   "type": "Z",
+   "year": 1886,
+   "months": "III",
+   "page": "524–525",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 267,
+   "type": "Z",
+   "year": 1886,
+   "months": "V–IX",
+   "page": "528–529",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 275,
+   "type": "Z",
+   "year": 1887,
+   "year_to": 1888,
+   "months": "XI–II",
+   "page": "544–545",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 287,
+   "type": "Z",
+   "year": 1889,
+   "months": "V–VI",
+   "page": "568–569",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 288,
+   "type": "Z",
+   "year": 1889,
+   "months": "VI–VIII",
+   "page": "570–571",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 289,
+   "type": "Z",
+   "year": 1889,
+   "months": "VIII–X",
+   "page": "572–573",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 290,
+   "type": "Z",
+   "year": 1889,
+   "months": "X–XII",
+   "page": "574–575",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 291,
+   "type": "Z",
+   "year": 1889,
+   "year_to": 1890,
+   "months": "XII–I",
+   "page": "576–577",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 292,
+   "type": "Z",
+   "year": 1890,
+   "months": "I–III",
+   "page": "578–579",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 293,
+   "type": "Z",
+   "year": 1890,
+   "months": "III–IV",
+   "page": "580–581",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 294,
+   "type": "Z",
+   "year": 1890,
+   "months": "IV–VI",
+   "page": "582–583",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 295,
+   "type": "Z",
+   "year": 1890,
+   "months": "VI–VII",
+   "page": "584–585",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 296,
+   "type": "Z",
+   "year": 1890,
+   "months": "VII–IX",
+   "page": "586–587",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 298,
+   "type": "Z",
+   "year": 1890,
+   "year_to": 1891,
+   "months": "XII–I",
+   "page": "590–591",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 299,
+   "type": "Z",
+   "year": 1891,
+   "months": "II–III",
+   "page": "592–593",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 300,
+   "type": "Z",
+   "year": 1891,
+   "months": "III–IV",
+   "page": "594–595",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 301,
+   "type": "Z",
+   "year": 1891,
+   "months": "IV–V",
+   "page": "596–597",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 302,
+   "type": "Z",
+   "year": 1891,
+   "months": "V–VIII",
+   "page": "598–599",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 303,
+   "type": "Z",
+   "year": 1891,
+   "months": "VIII–IX",
+   "page": "600–601",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 304,
+   "type": "Z",
+   "year": 1891,
+   "months": "IX–XI",
+   "page": "602–603",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 305,
+   "type": "Z",
+   "year": 1891,
+   "year_to": 1892,
+   "months": "XI–I",
+   "page": "604–605",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 306,
+   "type": "Z",
+   "year": 1892,
+   "months": "I–II",
+   "page": "606–607",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 307,
+   "type": "Z",
+   "year": 1892,
+   "months": "II–III",
+   "page": "608–609",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 308,
+   "type": "Z",
+   "year": 1892,
+   "months": "III–IV",
+   "page": "610–611",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 309,
+   "type": "Z",
+   "year": 1892,
+   "months": "IV",
+   "page": "612–613",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 310,
+   "type": "Z",
+   "year": 1892,
+   "months": "IV–VI",
+   "page": "614–615",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 311,
+   "type": "Z",
+   "year": 1892,
+   "months": "VI–VIII",
+   "page": "616–617",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 312,
+   "type": "Z",
+   "year": 1892,
+   "months": "VIII–IX",
+   "page": "618–619",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 313,
+   "type": "Z",
+   "year": 1892,
+   "months": "IX–X",
+   "page": "620–621",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 314,
+   "type": "Z",
+   "year": 1892,
+   "months": "X–XII",
+   "page": "622–623",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 315,
+   "type": "Z",
+   "year": 1892,
+   "year_to": 1893,
+   "months": "XII–I",
+   "page": "624–625",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 316,
+   "type": "Z",
+   "year": 1893,
+   "months": "I–II",
+   "page": "626–627",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 317,
+   "type": "Z",
+   "year": 1893,
+   "months": "III–IV",
+   "page": "628–629",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 318,
+   "type": "Z",
+   "year": 1893,
+   "months": "IV–V",
+   "page": "630–631",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 319,
+   "type": "Z",
+   "year": 1893,
+   "months": "V–VII",
+   "page": "632–633",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 320,
+   "type": "Z",
+   "year": 1893,
+   "months": "VIII",
+   "page": "634–635",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 321,
+   "type": "Z",
+   "year": 1893,
+   "months": "IX–XI",
+   "page": "636–637",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 322,
+   "type": "Z",
+   "year": 1893,
+   "year_to": 1894,
+   "months": "XI–I",
+   "page": "638–639",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 326,
+   "type": "Z",
+   "year": 1894,
+   "months": "V–VI",
+   "page": "646–647",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 331,
+   "type": "Z",
+   "year": 1894,
+   "year_to": 1895,
+   "months": "XII–III",
+   "page": "656–657",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 374,
+   "type": "Z",
+   "year": 1900,
+   "months": "III–IV",
+   "by": "HonzinaThor"
   }
  ],
  "sources": [
@@ -69,6 +890,10 @@
   {
    "by": "rudakvapil",
    "date": "2026-12-20"
+  },
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-25"
   }
  ],
  "notes": [

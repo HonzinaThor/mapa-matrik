@@ -11,11 +11,330 @@
  },
  "points": [
   {
+   "scan": 11,
+   "type": "N",
+   "year": 1717,
+   "year_to": 1718,
+   "months": "XI–II",
+   "page": "fol. 5",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 27,
+   "type": "N",
+   "year": 1721,
+   "months": "I–IV",
+   "page": "fol. 21",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 54,
+   "type": "N",
+   "year": 1725,
+   "months": "X–XII",
+   "page": "fol. 47v–48",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 55,
+   "type": "N",
+   "year": 1726,
+   "months": "I–II",
+   "page": "fol. 48v–49",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 56,
+   "type": "N",
+   "year": 1726,
+   "months": "II–IV",
+   "page": "fol. 49v–50",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 57,
+   "type": "N",
+   "year": 1726,
+   "months": "IV–VI",
+   "page": "fol. 50v–51",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 58,
+   "type": "N",
+   "year": 1726,
+   "months": "VI–VIII",
+   "page": "fol. 51v–52",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 59,
+   "type": "N",
+   "year": 1726,
+   "months": "VIII–X",
+   "page": "fol. 52v–53",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1726,
+   "year_to": 1727,
+   "months": "X–I",
+   "page": "fol. 53v–54",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 61,
+   "type": "N",
+   "year": 1727,
+   "months": "I–III",
+   "page": "fol. 54v–55",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 62,
+   "type": "N",
+   "year": 1727,
+   "months": "III–VI",
+   "page": "fol. 55v–56",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 63,
+   "type": "N",
+   "year": 1727,
+   "months": "VI–VIII",
+   "page": "fol. 56v–57",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 64,
+   "type": "N",
+   "year": 1727,
+   "months": "VIII–XI",
+   "page": "fol. 57v–58",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 65,
+   "type": "N",
+   "year": 1727,
+   "year_to": 1728,
+   "months": "XI–I",
+   "page": "fol. 58v–59",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 66,
+   "type": "N",
+   "year": 1728,
+   "months": "II–IV",
+   "page": "fol. 59v–60",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 67,
+   "type": "N",
+   "year": 1728,
+   "months": "IV–VI",
+   "page": "fol. 60v–61",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 68,
+   "type": "N",
+   "year": 1728,
+   "months": "VI–VIII",
+   "page": "fol. 61v–62",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 69,
+   "type": "N",
+   "year": 1728,
+   "months": "VIII–X",
+   "page": "fol. 62v–63",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 70,
+   "type": "N",
+   "year": 1728,
+   "months": "X–XII",
+   "page": "fol. 63v–64",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 71,
+   "type": "N",
+   "year": 1728,
+   "year_to": 1729,
+   "months": "XII–I",
+   "page": "fol. 64v–65",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 72,
+   "type": "N",
+   "year": 1729,
+   "months": "I–III",
+   "page": "fol. 65v–66",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 73,
+   "type": "N",
+   "year": 1729,
+   "months": "III–IV",
+   "page": "fol. 66v–67",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 74,
+   "type": "N",
+   "year": 1729,
+   "months": "V–VI",
+   "page": "fol. 67v–68",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 75,
+   "type": "N",
+   "year": 1729,
+   "months": "VI–IX",
+   "page": "fol. 68v–69",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 76,
+   "type": "N",
+   "year": 1729,
+   "months": "IX–XI",
+   "page": "fol. 69v–70",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 77,
+   "type": "N",
+   "year": 1729,
+   "year_to": 1730,
+   "months": "XI–I",
+   "page": "fol. 70v–71",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 78,
+   "type": "N",
+   "year": 1730,
+   "months": "I–III",
+   "page": "fol. 71v–72",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 79,
+   "type": "N",
+   "year": 1730,
+   "months": "III–IV",
+   "page": "fol. 72v–73",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 80,
+   "type": "N",
+   "year": 1730,
+   "months": "IV–V",
+   "page": "fol. 73v–74",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 81,
+   "type": "N",
+   "year": 1730,
+   "months": "VI–VII",
+   "page": "fol. 74v–75",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 82,
    "type": "N",
    "year": 1730,
    "months": "VIII",
    "by": "matriky-index"
+  },
+  {
+   "scan": 83,
+   "type": "N",
+   "year": 1730,
+   "months": "IX–XI",
+   "page": "fol. 76v–77",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 84,
+   "type": "N",
+   "year": 1730,
+   "year_to": 1731,
+   "months": "XI–II",
+   "page": "fol. 77v–78",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 85,
+   "type": "N",
+   "year": 1731,
+   "months": "II–IV",
+   "page": "fol. 78v–79",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 86,
+   "type": "N",
+   "year": 1731,
+   "months": "IV–VI",
+   "page": "fol. 79v–80",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 87,
+   "type": "N",
+   "year": 1731,
+   "months": "VI–IX",
+   "page": "fol. 80v–81",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 88,
+   "type": "N",
+   "year": 1731,
+   "months": "IX–XI",
+   "page": "fol. 81v–82",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 89,
+   "type": "N",
+   "year": 1731,
+   "year_to": 1732,
+   "months": "XI–I",
+   "page": "fol. 82v–83",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 90,
+   "type": "N",
+   "year": 1732,
+   "months": "I–II",
+   "page": "fol. 83v–84",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 91,
+   "type": "N",
+   "year": 1732,
+   "months": "II–III",
+   "page": "fol. 84v–85",
+   "by": "HonzinaThor"
   },
   {
    "scan": 92,
@@ -25,10 +344,229 @@
    "by": "matriky-index"
   },
   {
+   "scan": 93,
+   "type": "N",
+   "year": 1732,
+   "months": "V–VII",
+   "page": "fol. 86v–87",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 94,
+   "type": "N",
+   "year": 1732,
+   "months": "VII–IX",
+   "page": "fol. 87v–88",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 95,
+   "type": "N",
+   "year": 1732,
+   "months": "IX–XII",
+   "page": "fol. 88v–89",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 96,
+   "type": "N",
+   "year": 1733,
+   "months": "I–III",
+   "page": "fol. 89v–90",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 97,
+   "type": "N",
+   "year": 1733,
+   "months": "III–IV",
+   "page": "fol. 90v–91",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 98,
+   "type": "N",
+   "year": 1733,
+   "months": "V–VI",
+   "page": "fol. 91v–92",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 99,
+   "type": "N",
+   "year": 1733,
+   "months": "VI–VIII",
+   "page": "fol. 92v–93",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 100,
+   "type": "N",
+   "year": 1733,
+   "months": "IX–XI",
+   "page": "fol. 93v–94",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 101,
+   "type": "N",
+   "year": 1733,
+   "months": "XI–XII",
+   "page": "fol. 94v–95",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 102,
+   "type": "N",
+   "year": 1733,
+   "year_to": 1734,
+   "months": "XII–I",
+   "page": "fol. 95v–96",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 103,
+   "type": "N",
+   "year": 1734,
+   "months": "II–III",
+   "page": "fol. 96v–97",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 104,
+   "type": "N",
+   "year": 1734,
+   "months": "III–V",
+   "page": "fol. 97v–98",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 105,
+   "type": "N",
+   "year": 1734,
+   "months": "V–VII",
+   "page": "fol. 98v–99",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 106,
+   "type": "N",
+   "year": 1734,
+   "months": "VII–X",
+   "page": "fol. 99v–100",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 107,
+   "type": "N",
+   "year": 1734,
+   "months": "X–XII",
+   "page": "fol. 100v–101",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 108,
+   "type": "N",
+   "year": 1734,
+   "year_to": 1735,
+   "months": "XII–V",
+   "page": "fol. 101v–102",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 109,
+   "type": "N",
+   "year": 1735,
+   "months": "V–VII",
+   "page": "fol. 102v–103",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 110,
+   "type": "N",
+   "year": 1735,
+   "months": "VII–IX",
+   "page": "fol. 103v–104",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 111,
+   "type": "N",
+   "year": 1735,
+   "months": "IX–X",
+   "page": "fol. 104v–105",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 112,
+   "type": "N",
+   "year": 1735,
+   "months": "X–XI",
+   "page": "fol. 105v–106",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 113,
+   "type": "N",
+   "year": 1735,
+   "year_to": 1736,
+   "months": "XII–I",
+   "page": "fol. 106v–107",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 114,
+   "type": "N",
+   "year": 1736,
+   "months": "I–II",
+   "page": "fol. 107v–108",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 115,
+   "type": "N",
+   "year": 1736,
+   "months": "III–IV",
+   "page": "fol. 108v–109",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 116,
+   "type": "N",
+   "year": 1736,
+   "months": "IV–VI",
+   "page": "fol. 109v–110",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 117,
+   "type": "N",
+   "year": 1736,
+   "months": "VI–IX",
+   "page": "fol. 110v–111",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 118,
    "type": "N",
    "year": 1736,
    "by": "schranka"
+  },
+  {
+   "scan": 119,
+   "type": "N",
+   "year": 1736,
+   "page": "fol. 112v–113",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 120,
+   "type": "N",
+   "year": 1736,
+   "year_to": 1737,
+   "months": "XII–I",
+   "page": "fol. 113v–114",
+   "by": "HonzinaThor"
   },
   {
    "scan": 122,
@@ -38,11 +576,570 @@
    "by": "matriky-index"
   },
   {
+   "scan": 125,
+   "type": "N",
+   "year": 1737,
+   "page": "fol. 118v–119",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 132,
    "type": "N",
    "year": 1738,
    "months": "X",
    "by": "matriky-index"
+  },
+  {
+   "scan": 133,
+   "type": "N",
+   "year": 1738,
+   "year_to": 1739,
+   "months": "XI–I",
+   "page": "fol. 126v–127",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 134,
+   "type": "N",
+   "year": 1739,
+   "months": "I–II",
+   "page": "fol. 127v–128",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 135,
+   "type": "N",
+   "year": 1739,
+   "months": "II–III",
+   "page": "fol. 128v–129",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 136,
+   "type": "N",
+   "year": 1739,
+   "months": "III–IV",
+   "page": "fol. 129v–130",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 137,
+   "type": "N",
+   "year": 1739,
+   "months": "IV–V",
+   "page": "fol. 130v–131",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 138,
+   "type": "N",
+   "year": 1739,
+   "months": "V–VI",
+   "page": "fol. 131v–132",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 139,
+   "type": "N",
+   "year": 1739,
+   "months": "VII–VIII",
+   "page": "fol. 132v–133",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 140,
+   "type": "N",
+   "year": 1739,
+   "months": "VIII–IX",
+   "page": "fol. 133v–134",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 141,
+   "type": "N",
+   "year": 1739,
+   "months": "IX–X",
+   "page": "fol. 134v–135",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 142,
+   "type": "N",
+   "year": 1739,
+   "months": "XI",
+   "page": "fol. 135v–136",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 143,
+   "type": "N",
+   "year": 1739,
+   "year_to": 1740,
+   "months": "XI–I",
+   "page": "fol. 136v–137",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 144,
+   "type": "N",
+   "year": 1740,
+   "months": "I–II",
+   "page": "fol. 137v–138",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 145,
+   "type": "N",
+   "year": 1740,
+   "months": "II–III",
+   "page": "fol. 138v–139",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 153,
+   "type": "N",
+   "year": 1740,
+   "year_to": 1741,
+   "months": "XII–I",
+   "page": "fol. 146v–147",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 154,
+   "type": "N",
+   "year": 1741,
+   "months": "I–III",
+   "page": "fol. 147v–148",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 155,
+   "type": "N",
+   "year": 1741,
+   "months": "III–IV",
+   "page": "fol. 148v–149",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 156,
+   "type": "N",
+   "year": 1741,
+   "months": "IV–V",
+   "page": "fol. 149v–150",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 157,
+   "type": "N",
+   "year": 1741,
+   "months": "V–VI",
+   "page": "fol. 150v–151",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 158,
+   "type": "N",
+   "year": 1741,
+   "months": "VI–VII",
+   "page": "fol. 151v–152",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 159,
+   "type": "N",
+   "year": 1741,
+   "months": "VII–IX",
+   "page": "fol. 152v–153",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 160,
+   "type": "N",
+   "year": 1741,
+   "months": "IX",
+   "page": "fol. 153v–154",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 161,
+   "type": "N",
+   "year": 1741,
+   "months": "IX–X",
+   "page": "fol. 154v–155",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 162,
+   "type": "N",
+   "year": 1741,
+   "months": "XI–XII",
+   "page": "fol. 155v–156",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 163,
+   "type": "N",
+   "year": 1741,
+   "year_to": 1742,
+   "months": "XII–I",
+   "page": "fol. 156v–157",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 164,
+   "type": "N",
+   "year": 1742,
+   "months": "I–II",
+   "page": "fol. 157v–158",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 165,
+   "type": "N",
+   "year": 1742,
+   "months": "II–III",
+   "page": "fol. 158v–159",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 166,
+   "type": "N",
+   "year": 1742,
+   "months": "III–IV",
+   "page": "fol. 159v–160",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 167,
+   "type": "N",
+   "year": 1742,
+   "months": "V–VI",
+   "page": "fol. 160v–161",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 168,
+   "type": "N",
+   "year": 1742,
+   "months": "VI–VII",
+   "page": "fol. 161v–162",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 169,
+   "type": "N",
+   "year": 1742,
+   "months": "VII–VIII",
+   "page": "fol. 162v–163",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 170,
+   "type": "N",
+   "year": 1742,
+   "months": "VIII–IX",
+   "page": "fol. 163v–164",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 171,
+   "type": "N",
+   "year": 1742,
+   "months": "IX–XI",
+   "page": "fol. 164v–165",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 172,
+   "type": "N",
+   "year": 1742,
+   "months": "XI–XII",
+   "page": "fol. 165v–166",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 173,
+   "type": "N",
+   "year": 1742,
+   "year_to": 1743,
+   "months": "XII–II",
+   "page": "fol. 166v–167",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 174,
+   "type": "N",
+   "year": 1743,
+   "months": "II–III",
+   "page": "fol. 167v–168",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 175,
+   "type": "N",
+   "year": 1743,
+   "months": "III–IV",
+   "page": "fol. 168v–169",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 176,
+   "type": "N",
+   "year": 1743,
+   "months": "IV–V",
+   "page": "fol. 169v–170",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 177,
+   "type": "N",
+   "year": 1743,
+   "months": "V–VI",
+   "page": "fol. 170v–171",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 178,
+   "type": "N",
+   "year": 1743,
+   "months": "VII–VIII",
+   "page": "fol. 171v–171",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 179,
+   "type": "N",
+   "year": 1743,
+   "months": "VIII–IX",
+   "page": "fol. 171v–172",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 180,
+   "type": "N",
+   "year": 1743,
+   "months": "X–XI",
+   "page": "fol. 172v–173",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 181,
+   "type": "N",
+   "year": 1743,
+   "year_to": 1744,
+   "months": "XI–I",
+   "page": "fol. 173v–174",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 182,
+   "type": "N",
+   "year": 1744,
+   "months": "I–II",
+   "page": "fol. 174v–175",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 183,
+   "type": "N",
+   "year": 1744,
+   "months": "II–III",
+   "page": "fol. 175v–176",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 184,
+   "type": "N",
+   "year": 1744,
+   "months": "III–IV",
+   "page": "fol. 176v–177",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 185,
+   "type": "N",
+   "year": 1744,
+   "months": "IV–V",
+   "page": "fol. 177v–178",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 186,
+   "type": "N",
+   "year": 1744,
+   "months": "V–VIII",
+   "page": "fol. 178v–179",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 187,
+   "type": "N",
+   "year": 1744,
+   "months": "VIII",
+   "page": "fol. 179v–180",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 188,
+   "type": "N",
+   "year": 1744,
+   "months": "IX–X",
+   "page": "fol. 180v–181",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 189,
+   "type": "N",
+   "year": 1744,
+   "months": "X–XI",
+   "page": "fol. 181v–182",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 190,
+   "type": "N",
+   "year": 1744,
+   "months": "XI–XII",
+   "page": "fol. 182v–183",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 191,
+   "type": "N",
+   "year": 1744,
+   "year_to": 1745,
+   "months": "XII–I",
+   "page": "fol. 183v–184",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 192,
+   "type": "N",
+   "year": 1745,
+   "months": "I–II",
+   "page": "fol. 184v–185",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 193,
+   "type": "N",
+   "year": 1745,
+   "months": "II–IV",
+   "page": "fol. 185v–186",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 194,
+   "type": "N",
+   "year": 1745,
+   "months": "IV",
+   "page": "fol. 186v–187",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 195,
+   "type": "N",
+   "year": 1745,
+   "months": "IV–V",
+   "page": "fol. 187v–188",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 196,
+   "type": "N",
+   "year": 1745,
+   "months": "V–VII",
+   "page": "fol. 188v–189",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 197,
+   "type": "N",
+   "year": 1745,
+   "months": "VII–IX",
+   "page": "fol. 189v–190",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 198,
+   "type": "N",
+   "year": 1745,
+   "months": "IX–X",
+   "page": "fol. 190v–191",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 199,
+   "type": "N",
+   "year": 1745,
+   "months": "X–XI",
+   "page": "fol. 191v–192",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 200,
+   "type": "N",
+   "year": 1745,
+   "months": "XI–XII",
+   "page": "fol. 192v–193",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 201,
+   "type": "N",
+   "year": 1745,
+   "year_to": 1746,
+   "months": "XII–I",
+   "page": "fol. 193v–194",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 202,
+   "type": "N",
+   "year": 1746,
+   "months": "I–III",
+   "page": "fol. 194v–195",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 203,
+   "type": "N",
+   "year": 1746,
+   "months": "III–V",
+   "page": "fol. 195v–196",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 204,
+   "type": "N",
+   "year": 1746,
+   "months": "V–VI",
+   "page": "fol. 196v–197",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 205,
+   "type": "N",
+   "year": 1746,
+   "months": "VI–VIII",
+   "page": "fol. 197v–198",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 206,
+   "type": "N",
+   "year": 1746,
+   "months": "VIII–IX",
+   "page": "fol. 198v–199",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 207,
+   "type": "N",
+   "year": 1746,
+   "months": "IX–XI",
+   "page": "fol. 199v–200",
+   "by": "HonzinaThor"
   },
   {
    "scan": 208,
@@ -52,11 +1149,59 @@
    "by": "matriky-index"
   },
   {
+   "scan": 209,
+   "type": "N",
+   "year": 1747,
+   "months": "I–II",
+   "page": "fol. 201v–202",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 210,
    "type": "N",
    "year": 1747,
    "months": "II",
    "by": "matriky-index"
+  },
+  {
+   "scan": 211,
+   "type": "N",
+   "year": 1747,
+   "months": "III–IV",
+   "page": "fol. 203v–204",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 213,
+   "type": "N",
+   "year": 1747,
+   "months": "IV–V",
+   "page": "fol. 205v–206",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 214,
+   "type": "N",
+   "year": 1747,
+   "months": "V–VI",
+   "page": "fol. 206v–207",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 215,
+   "type": "N",
+   "year": 1747,
+   "months": "VII–VIII",
+   "page": "fol. 207v–208",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 216,
+   "type": "N",
+   "year": 1747,
+   "months": "VIII–X",
+   "page": "fol. 208v–209",
+   "by": "HonzinaThor"
   }
  ],
  "sources": [
@@ -67,6 +1212,10 @@
   {
    "by": "schranka",
    "date": "2026-12-23"
+  },
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-25"
   }
  ]
 }

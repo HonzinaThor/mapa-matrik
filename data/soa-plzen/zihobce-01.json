@@ -11,6 +11,180 @@
  },
  "points": [
   {
+   "scan": 67,
+   "type": "Z",
+   "year": 1786,
+   "year_to": 1787,
+   "months": "I–II",
+   "page": "65",
+   "place": "Žihobce",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 68,
+   "type": "Z",
+   "year": 1787,
+   "months": "III–VIII",
+   "page": "66",
+   "place": "Žihobce",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 69,
+   "type": "Z",
+   "year": 1787,
+   "months": "VIII–XI",
+   "page": "67",
+   "place": "Žihobce",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 70,
+   "type": "Z",
+   "year": 1787,
+   "year_to": 1788,
+   "months": "XII–VI",
+   "page": "68",
+   "place": "Žihobce",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 71,
+   "type": "Z",
+   "year": 1788,
+   "year_to": 1789,
+   "months": "VII–I",
+   "page": "69",
+   "place": "Žihobce",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 72,
+   "type": "Z",
+   "year": 1789,
+   "months": "III",
+   "page": "70",
+   "place": "Žihobce",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 73,
+   "type": "Z",
+   "year": 1789,
+   "months": "III–VII",
+   "page": "71",
+   "place": "Žihobce",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 74,
+   "type": "Z",
+   "year": 1789,
+   "year_to": 1790,
+   "months": "XI–V",
+   "page": "72",
+   "place": "Žihobce",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 75,
+   "type": "Z",
+   "year": 1790,
+   "year_to": 1791,
+   "months": "IX–III",
+   "page": "73",
+   "place": "Žihobce",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 76,
+   "type": "Z",
+   "year": 1791,
+   "months": "III–VII",
+   "page": "74",
+   "place": "Žihobce",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 77,
+   "type": "Z",
+   "year": 1791,
+   "year_to": 1792,
+   "months": "XII–VIII",
+   "page": "75",
+   "place": "Žihobce",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 78,
+   "type": "Z",
+   "year": 1792,
+   "year_to": 1793,
+   "months": "X–II",
+   "page": "76",
+   "place": "Žihobce",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 79,
+   "type": "Z",
+   "year": 1793,
+   "months": "II–IV",
+   "page": "77",
+   "place": "Žihobce",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 80,
+   "type": "Z",
+   "year": 1793,
+   "year_to": 1794,
+   "months": "V–VII",
+   "page": "78",
+   "place": "Žihobce",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 81,
+   "type": "Z",
+   "year": 1794,
+   "year_to": 1795,
+   "months": "X–IV",
+   "page": "79",
+   "place": "Žihobce",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 82,
+   "type": "Z",
+   "year": 1795,
+   "year_to": 1796,
+   "months": "IV–I",
+   "page": "80",
+   "place": "Žihobce",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 83,
+   "type": "Z",
+   "year": 1796,
+   "year_to": 1797,
+   "months": "I–II",
+   "page": "81",
+   "place": "Žihobce",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 84,
+   "type": "Z",
+   "year": 1797,
+   "year_to": 1798,
+   "months": "III–II",
+   "page": "82",
+   "place": "Žihobce",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 109,
    "type": "O",
    "year": 1809,
@@ -32,6 +206,10 @@
   {
    "by": "schranka",
    "date": "2026-12-18"
+  },
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-25"
   }
  ],
  "notes": [

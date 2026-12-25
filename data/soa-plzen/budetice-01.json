@@ -12,6 +12,25 @@
  },
  "points": [
   {
+   "scan": 19,
+   "type": "N",
+   "year": 1672,
+   "months": "IV–XI",
+   "page": "fol. 18v–19",
+   "place": "Rabí",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1673,
+   "year_to": 1674,
+   "months": "XII–II",
+   "page": "fol. 19v–20",
+   "place": "Rabí",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 28,
    "type": "N",
    "year": 1657,
@@ -22,11 +41,24 @@
    "type": "Z",
    "year": 1690,
    "by": "schranka"
+  },
+  {
+   "scan": 73,
+   "type": "Z",
+   "year": 1696,
+   "year_to": 1699,
+   "months": "IV–VI",
+   "page": "fol. 73v",
+   "by": "HonzinaThor"
   }
  ],
  "sources": [
   {
    "by": "schranka",
+   "date": "2026-12-25"
+  },
+  {
+   "by": "HonzinaThor",
    "date": "2026-12-25"
   }
  ],

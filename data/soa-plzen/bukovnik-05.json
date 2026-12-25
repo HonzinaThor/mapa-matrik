@@ -42,6 +42,14 @@
    "by": "rudakvapil"
   },
   {
+   "scan": 63,
+   "type": "N",
+   "year": 1720,
+   "months": "I–VIII",
+   "page": "fol. 62",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 64,
    "type": "N",
    "year": 1721,
@@ -52,6 +60,15 @@
    "type": "N",
    "year": 1723,
    "by": "schranka"
+  },
+  {
+   "scan": 66,
+   "type": "N",
+   "year": 1723,
+   "year_to": 1724,
+   "months": "II–II",
+   "page": "fol. 64v–65",
+   "by": "HonzinaThor"
   },
   {
    "scan": 74,
@@ -166,6 +183,10 @@
   },
   {
    "by": "schranka",
+   "date": "2026-12-25"
+  },
+  {
+   "by": "HonzinaThor",
    "date": "2026-12-25"
   }
  ]

@@ -11,6 +11,16 @@
  },
  "points": [
   {
+   "scan": 19,
+   "type": "O",
+   "year": 1873,
+   "year_to": 1874,
+   "months": "II–II",
+   "page": "fol. 16",
+   "place": "Řitonice",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 60,
    "type": "O",
    "year": 1846,
@@ -21,6 +31,10 @@
   {
    "by": "schranka",
    "date": "2026-12-21"
+  },
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-25"
   }
  ]
 }

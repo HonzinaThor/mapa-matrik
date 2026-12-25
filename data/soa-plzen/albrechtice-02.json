@@ -19,6 +19,31 @@
    "by": "matriky-index"
   },
   {
+   "scan": 59,
+   "type": "N",
+   "year": 1722,
+   "year_to": 1723,
+   "months": "XI–IV",
+   "page": "107–108",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 62,
+   "type": "N",
+   "year": 1724,
+   "months": "I–IV",
+   "page": "113–114",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 63,
+   "type": "N",
+   "year": 1724,
+   "months": "IV–IX",
+   "page": "115–116",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 106,
    "type": "N",
    "year": 1741,
@@ -54,6 +79,24 @@
    "by": "matriky-index"
   },
   {
+   "scan": 134,
+   "type": "O",
+   "year": 1711,
+   "year_to": 1714,
+   "months": "V–XI",
+   "page": "245–246",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 135,
+   "type": "O",
+   "year": 1715,
+   "year_to": 1716,
+   "months": "I–XI",
+   "page": "247–248",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 145,
    "type": "O",
    "year": 1733,
@@ -72,6 +115,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-11"
+  },
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-25"
   }
  ],
  "notes": [
