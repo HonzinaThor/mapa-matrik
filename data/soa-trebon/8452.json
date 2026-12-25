@@ -1,0 +1,43 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "8452",
+ "url": "https://digi.ceskearchivy.cz/8452",
+ "signature": "Vodňany 45",
+ "parish": "Vodňany",
+ "records": {
+  "iO": "1662–1785"
+ },
+ "district": "Strakonice",
+ "scans": 55,
+ "notes": [
+  "Uvnitř písmene od nejmladších svateb k nejstarším."
+ ],
+ "points": [
+  {
+   "scan": 12,
+   "type": "iO",
+   "year": 1757,
+   "year_to": 1784,
+   "page": "13",
+   "letters": "F",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 13,
+   "type": "iO",
+   "year": 1662,
+   "year_to": 1756,
+   "page": "14–15",
+   "letters": "F",
+   "by": "BorgDogCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "BorgDogCZ",
+   "date": "2026-12-25"
+  }
+ ]
+}

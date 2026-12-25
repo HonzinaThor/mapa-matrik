@@ -1,0 +1,155 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "5855",
+ "url": "https://digi.ceskearchivy.cz/5855",
+ "signature": "Netolice 60",
+ "parish": "Netolice",
+ "records": {
+  "iN": "1700–1790",
+  "iO": "1700–1790",
+  "iZ": "1700–1790"
+ },
+ "district": "Prachatice",
+ "scans": 382,
+ "notes": [
+  "Křty, svatby a úmrtí v jednom seznamu, druh rozliší čárka ve sloupci."
+ ],
+ "points": [
+  {
+   "scan": 30,
+   "type": "iN",
+   "year": 1777,
+   "year_to": 1779,
+   "letters": "B",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 33,
+   "type": "iN",
+   "year": 1784,
+   "year_to": 1786,
+   "letters": "B",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 34,
+   "type": "iN",
+   "year": 1786,
+   "year_to": 1789,
+   "letters": "B",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 53,
+   "type": "iN",
+   "year": 1700,
+   "year_to": 1707,
+   "letters": "F",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 54,
+   "type": "iN",
+   "year": 1707,
+   "year_to": 1716,
+   "letters": "F",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 55,
+   "type": "iN",
+   "year": 1716,
+   "year_to": 1725,
+   "letters": "F",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 56,
+   "type": "iN",
+   "year": 1725,
+   "year_to": 1735,
+   "letters": "F",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 57,
+   "type": "iN",
+   "year": 1735,
+   "year_to": 1743,
+   "letters": "F",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 58,
+   "type": "iN",
+   "year": 1743,
+   "year_to": 1751,
+   "letters": "F",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 59,
+   "type": "iN",
+   "year": 1751,
+   "year_to": 1759,
+   "letters": "F",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 60,
+   "type": "iN",
+   "year": 1759,
+   "year_to": 1766,
+   "letters": "F",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 254,
+   "type": "iN",
+   "year": 1769,
+   "year_to": 1770,
+   "letters": "P",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 262,
+   "type": "iN",
+   "year": 1783,
+   "year_to": 1785,
+   "letters": "P",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 263,
+   "type": "iN",
+   "year": 1785,
+   "year_to": 1787,
+   "letters": "P",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 264,
+   "type": "iN",
+   "year": 1787,
+   "year_to": 1789,
+   "letters": "P",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 267,
+   "type": "iN",
+   "year": 1707,
+   "year_to": 1717,
+   "letters": "R–Ř",
+   "by": "BorgDogCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "BorgDogCZ",
+   "date": "2026-12-25"
+  }
+ ]
+}

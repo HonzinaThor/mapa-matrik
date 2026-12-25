@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "8409",
+ "url": "https://digi.ceskearchivy.cz/8409",
+ "signature": "Vodňany 2",
+ "parish": "Vodňany",
+ "records": {
+  "N": "1680–1756"
+ },
+ "district": "Strakonice",
+ "order": "chronological",
+ "index": {
+  "volume": "soa-trebon/8450"
+ },
+ "points": [
+  {
+   "scan": 156,
+   "type": "N",
+   "year": 1702,
+   "months": "IX–XI",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 303,
+   "type": "N",
+   "year": 1723,
+   "months": "XI–XII",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 304,
+   "type": "N",
+   "year": 1723,
+   "year_to": 1724,
+   "months": "XII–I",
+   "page": "fol. 309",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 305,
+   "type": "N",
+   "year": 1724,
+   "months": "II–IV",
+   "by": "BorgDogCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "BorgDogCZ",
+   "date": "2026-12-25"
+  }
+ ]
+}
