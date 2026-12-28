@@ -1,0 +1,69 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "zinkovy-04",
+ "url": "https://www.portafontium.eu/register/soap-pn/zinkovy-04",
+ "signature": "Žinkovy 04",
+ "parish": "Žinkovy",
+ "records": {
+  "N": "1740–1754",
+  "O": "1740–1753",
+  "Z": "1740–1754"
+ },
+ "scans": 169,
+ "places": [
+  "Březí",
+  "Kokořov",
+  "Partoltice",
+  "Radochovy",
+  "Žinkovy"
+ ],
+ "place_codes": {
+  "Březí": 197084,
+  "Kokořov": 197106,
+  "Partoltice": 118117,
+  "Radochovy": 138193,
+  "Žinkovy": 197114
+ },
+ "points": [
+  {
+   "scan": 33,
+   "type": "N",
+   "year": 1745,
+   "months": "XI–XII",
+   "page": "29v–30",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 43,
+   "type": "N",
+   "year": 1748,
+   "months": "IV–VII",
+   "page": "39v–40",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1752,
+   "months": "II–IV",
+   "page": "56v–57",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 61,
+   "type": "N",
+   "year": 1752,
+   "months": "IV–VI",
+   "page": "57v–58",
+   "by": "HonzinaThor"
+  }
+ ],
+ "sources": [
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-28"
+  }
+ ]
+}

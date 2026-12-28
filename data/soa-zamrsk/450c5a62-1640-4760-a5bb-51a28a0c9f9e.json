@@ -313,6 +313,38 @@
    "by": "HonzinaThor"
   },
   {
+   "scan": 93,
+   "type": "N",
+   "year": 1698,
+   "months": "VI–VIII",
+   "page": "fol. 87v–88",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 94,
+   "type": "N",
+   "year": 1698,
+   "months": "VIII–X",
+   "page": "fol. 88v–89",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 95,
+   "type": "N",
+   "year": 1698,
+   "months": "X–XII",
+   "page": "fol. 89v–90",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 96,
+   "type": "N",
+   "year": 1699,
+   "months": "I–II",
+   "page": "fol. 90v–91",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 98,
    "type": "N",
    "year": 1699,
@@ -342,6 +374,14 @@
    "year_to": 1700,
    "months": "XII–II",
    "page": "fol. 95v–96",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 102,
+   "type": "N",
+   "year": 1700,
+   "months": "II–V",
+   "page": "fol. 96v–97",
    "by": "HonzinaThor"
   },
   {
@@ -416,6 +456,30 @@
    "year_to": 1703,
    "months": "XI–I",
    "page": "fol. 108v–109",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 115,
+   "type": "N",
+   "year": 1703,
+   "months": "I–III",
+   "page": "fol. 109v–110",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 116,
+   "type": "N",
+   "year": 1703,
+   "months": "III–V",
+   "page": "fol. 110v–111",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 117,
+   "type": "N",
+   "year": 1703,
+   "months": "V–VII",
+   "page": "fol. 111v–112",
    "by": "HonzinaThor"
   },
   {
@@ -1528,6 +1592,10 @@
   {
    "by": "schranka",
    "date": "2026-12-26"
+  },
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-28"
   }
  ]
 }

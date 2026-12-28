@@ -299,6 +299,15 @@
    "by": "schranka"
   },
   {
+   "scan": 101,
+   "type": "Z",
+   "year": 1733,
+   "year_to": 1735,
+   "months": "IX–IV",
+   "page": "fol. 98v–99",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 102,
    "type": "Z",
    "year": 1736,
@@ -313,6 +322,15 @@
    "year_to": 1741,
    "page": "fol. 103",
    "by": "ondrnovy"
+  },
+  {
+   "scan": 111,
+   "type": "Z",
+   "year": 1746,
+   "year_to": 1747,
+   "months": "IV–X",
+   "page": "fol. 108v–109",
+   "by": "HonzinaThor"
   }
  ],
  "sources": [
@@ -335,6 +353,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-27"
+  },
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-28"
   }
  ]
 }

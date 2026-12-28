@@ -17,6 +17,84 @@
    "year": 1785,
    "months": "V",
    "by": "rudakvapil"
+  },
+  {
+   "scan": 28,
+   "type": "N",
+   "year": 1785,
+   "year_to": 1786,
+   "months": "VI–IV",
+   "page": "34",
+   "place": "Pohorsko",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1787,
+   "year_to": 1788,
+   "months": "VI–IV",
+   "page": "36",
+   "place": "Pohorsko",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 31,
+   "type": "N",
+   "year": 1788,
+   "year_to": 1789,
+   "months": "V–XII",
+   "page": "37",
+   "place": "Pohorsko",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 32,
+   "type": "N",
+   "year": 1790,
+   "months": "I–VII",
+   "page": "38",
+   "place": "Pohorsko",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 33,
+   "type": "N",
+   "year": 1790,
+   "year_to": 1791,
+   "months": "IX–VIII",
+   "page": "39",
+   "place": "Pohorsko",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 34,
+   "type": "N",
+   "year": 1791,
+   "year_to": 1792,
+   "months": "XI–V",
+   "page": "40",
+   "place": "Pohorsko",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 35,
+   "type": "N",
+   "year": 1792,
+   "year_to": 1793,
+   "months": "V–X",
+   "page": "41",
+   "place": "Pohorsko",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 59,
+   "type": "N",
+   "year": 1790,
+   "year_to": 1792,
+   "months": "III–XI",
+   "page": "68",
+   "by": "HonzinaThor"
   }
  ],
  "notes": [
@@ -26,6 +104,10 @@
   {
    "by": "rudakvapil",
    "date": "2026-12-20"
+  },
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-28"
   }
  ]
 }

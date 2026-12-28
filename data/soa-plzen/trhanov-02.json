@@ -50,6 +50,26 @@
    "by": "ondrnovy"
   },
   {
+   "scan": 44,
+   "type": "O",
+   "year": 1791,
+   "year_to": 1792,
+   "months": "II–II",
+   "page": "1–2",
+   "place": "Chodov",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 45,
+   "type": "O",
+   "year": 1793,
+   "year_to": 1796,
+   "months": "II–I",
+   "page": "3–4",
+   "place": "Chodov",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 79,
    "type": "Z",
    "place": "Újezd",
@@ -141,6 +161,10 @@
  "sources": [
   {
    "by": "ondrnovy",
+   "date": "2026-12-28"
+  },
+  {
+   "by": "HonzinaThor",
    "date": "2026-12-28"
   }
  ]

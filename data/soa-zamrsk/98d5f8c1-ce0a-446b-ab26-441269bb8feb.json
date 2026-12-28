@@ -33,6 +33,15 @@
    "by": "RadekSourek"
   },
   {
+   "scan": 79,
+   "type": "O",
+   "year": 1795,
+   "year_to": 1796,
+   "months": "VIII–XI",
+   "page": "75",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 162,
    "type": "O",
    "year": 1794,
@@ -52,6 +61,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-27"
+  },
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-28"
   }
  ],
  "scans": 177,

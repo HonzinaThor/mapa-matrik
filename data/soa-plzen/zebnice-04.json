@@ -13,12 +13,88 @@
  },
  "points": [
   {
+   "scan": 181,
+   "type": "O",
+   "year": 1741,
+   "months": "V",
+   "page": "354",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 182,
+   "type": "O",
+   "year": 1741,
+   "months": "V–X",
+   "page": "355–356",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 183,
+   "type": "O",
+   "year": 1741,
+   "year_to": 1742,
+   "months": "X–VI",
+   "page": "357–358",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 184,
+   "type": "O",
+   "year": 1742,
+   "months": "VII–X",
+   "page": "359–360",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 185,
+   "type": "O",
+   "year": 1742,
+   "year_to": 1743,
+   "months": "XI–IV",
+   "page": "361–362",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 186,
+   "type": "O",
+   "year": 1743,
+   "months": "V–X",
+   "page": "363–364",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 187,
+   "type": "O",
+   "year": 1743,
+   "months": "X",
+   "page": "365–366",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 188,
+   "type": "O",
+   "year": 1743,
+   "year_to": 1744,
+   "months": "XI–VI",
+   "page": "367–368",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 189,
    "type": "O",
    "year": 1744,
    "months": "XI",
    "page": "369",
    "by": "jindraj"
+  },
+  {
+   "scan": 190,
+   "type": "O",
+   "year": 1744,
+   "year_to": 1745,
+   "months": "XI–XI",
+   "page": "371–372",
+   "by": "HonzinaThor"
   },
   {
    "scan": 255,
@@ -35,6 +111,10 @@
   },
   {
    "by": "ondrnovy",
+   "date": "2026-12-28"
+  },
+  {
+   "by": "HonzinaThor",
    "date": "2026-12-28"
   }
  ]

@@ -60,6 +60,14 @@
    "by": "ondrnovy"
   },
   {
+   "scan": 170,
+   "type": "O",
+   "year": 1741,
+   "months": "V",
+   "page": "78–79",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 172,
    "type": "O",
    "year": 1661,
@@ -85,6 +93,10 @@
   },
   {
    "by": "ondrnovy",
+   "date": "2026-12-28"
+  },
+  {
+   "by": "HonzinaThor",
    "date": "2026-12-28"
   }
  ]

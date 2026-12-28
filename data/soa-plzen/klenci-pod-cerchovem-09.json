@@ -1,0 +1,67 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "klenci-pod-cerchovem-09",
+ "url": "https://www.portafontium.eu/register/soap-pn/klenci-pod-cerchovem-09",
+ "signature": "Klenčí pod Čerchovem 09",
+ "parish": "Klenčí pod Čerchovem",
+ "records": {
+  "N": "1835–1843"
+ },
+ "scans": 170,
+ "places": [
+  "Draženov",
+  "Klenčí pod Čerchovem",
+  "Mlýnec",
+  "Postřekov",
+  "Ždánov"
+ ],
+ "place_codes": {
+  "Draženov": 32115,
+  "Klenčí pod Čerchovem": 66061,
+  "Mlýnec": 126152,
+  "Postřekov": 126161,
+  "Ždánov": 194999
+ },
+ "points": [
+  {
+   "scan": 31,
+   "type": "N",
+   "year": 1837,
+   "months": "II",
+   "page": "fol. 17",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 32,
+   "type": "N",
+   "year": 1837,
+   "months": "II–III",
+   "page": "fol. 18",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 33,
+   "type": "N",
+   "year": 1837,
+   "months": "III–IV",
+   "page": "fol. 19",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 34,
+   "type": "N",
+   "year": 1837,
+   "months": "IV",
+   "page": "fol. 20",
+   "by": "HonzinaThor"
+  }
+ ],
+ "sources": [
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-28"
+  }
+ ]
+}

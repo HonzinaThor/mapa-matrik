@@ -1,0 +1,52 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "maly-bor-08",
+ "url": "https://www.portafontium.eu/register/soap-pn/maly-bor-08",
+ "signature": "Malý Bor 08",
+ "parish": "Malý Bor",
+ "records": {
+  "O": "1778–1793",
+  "iO": "1784–1791"
+ },
+ "scans": 89,
+ "places": [
+  "Břežany",
+  "Hliněný Újezd",
+  "Malý Bor",
+  "Třebomyslice",
+  "Týnec"
+ ],
+ "place_codes": {
+  "Břežany": 14893,
+  "Hliněný Újezd": 39209,
+  "Malý Bor": 91391,
+  "Třebomyslice": 170224,
+  "Týnec": 39225
+ },
+ "points": [
+  {
+   "scan": 29,
+   "type": "O",
+   "year": 1792,
+   "months": "V–X",
+   "page": "28–29",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 30,
+   "type": "O",
+   "year": 1792,
+   "months": "XI",
+   "page": "30",
+   "by": "HonzinaThor"
+  }
+ ],
+ "sources": [
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-28"
+  }
+ ]
+}

@@ -32,11 +32,35 @@
    "by": "mpeterka"
   },
   {
+   "scan": 53,
+   "type": "N",
+   "year": 1737,
+   "months": "IV–VI",
+   "page": "fol. 51–52",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 54,
+   "type": "N",
+   "year": 1737,
+   "months": "VI–VIII",
+   "page": "fol. 52–53",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 77,
    "type": "N",
    "year": 1739,
    "months": "IX",
    "by": "RadekSourek"
+  },
+  {
+   "scan": 246,
+   "type": "N",
+   "year": 1754,
+   "months": "V–VI",
+   "page": "fol. 242–243",
+   "by": "HonzinaThor"
   }
  ],
  "sources": [
@@ -47,6 +71,10 @@
   {
    "by": "RadekSourek",
    "date": "2026-12-26"
+  },
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-28"
   }
  ],
  "scans": 309,

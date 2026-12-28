@@ -25,6 +25,14 @@
    "by": "schranka"
   },
   {
+   "scan": 50,
+   "type": "N",
+   "year": 1761,
+   "months": "XI",
+   "page": "68–69",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 59,
    "type": "N",
    "year": 1763,
@@ -65,6 +73,10 @@
   {
    "by": "schranka",
    "date": "2026-11-19"
+  },
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-28"
   }
  ]
 }

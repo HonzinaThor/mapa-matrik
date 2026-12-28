@@ -453,6 +453,15 @@
    "months": "I–V",
    "page": "164–165",
    "by": "HonzinaThor"
+  },
+  {
+   "scan": 306,
+   "type": "Z",
+   "year": 1750,
+   "year_to": 1751,
+   "months": "X–II",
+   "page": "291",
+   "by": "HonzinaThor"
   }
  ],
  "notes": [
@@ -466,6 +475,10 @@
   {
    "by": "HonzinaThor",
    "date": "2026-12-25"
+  },
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-28"
   }
  ]
 }

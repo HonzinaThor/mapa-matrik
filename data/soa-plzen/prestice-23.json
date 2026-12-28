@@ -1,0 +1,176 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "prestice-23",
+ "url": "https://www.portafontium.eu/register/soap-pn/prestice-23",
+ "signature": "Přeštice 23",
+ "parish": "Přeštice",
+ "records": {
+  "N": "1800–1836",
+  "iN": "1800–1836",
+  "O": "1800–1835",
+  "iO": "1800–1835",
+  "Z": "1800–1836",
+  "iZ": "1800–1836"
+ },
+ "places": [
+  "Příchovice"
+ ],
+ "place_codes": {
+  "Příchovice": 135941
+ },
+ "points": [
+  {
+   "scan": 11,
+   "type": "O",
+   "year": 1816,
+   "year_to": 1818,
+   "months": "I–VI",
+   "page": "16–17",
+   "place": "Příchovice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 12,
+   "type": "O",
+   "year": 1818,
+   "months": "VI–XI",
+   "page": "18–19",
+   "place": "Příchovice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 13,
+   "type": "O",
+   "year": 1819,
+   "year_to": 1822,
+   "months": "XI–V",
+   "page": "20–21",
+   "place": "Příchovice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 14,
+   "type": "O",
+   "year": 1823,
+   "year_to": 1824,
+   "months": "VII–IX",
+   "page": "22–23",
+   "place": "Příchovice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 15,
+   "type": "O",
+   "year": 1825,
+   "year_to": 1826,
+   "months": "VII–VII",
+   "page": "24–25",
+   "place": "Příchovice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 16,
+   "type": "O",
+   "year": 1827,
+   "year_to": 1829,
+   "months": "II–I",
+   "page": "26–27",
+   "place": "Příchovice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 17,
+   "type": "O",
+   "year": 1829,
+   "months": "II–XI",
+   "page": "28–29",
+   "place": "Příchovice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 18,
+   "type": "O",
+   "year": 1830,
+   "year_to": 1831,
+   "months": "V–I",
+   "page": "30–31",
+   "place": "Příchovice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 19,
+   "type": "O",
+   "year": 1831,
+   "year_to": 1832,
+   "months": "II–II",
+   "page": "32–33",
+   "place": "Příchovice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 20,
+   "type": "O",
+   "year": 1832,
+   "months": "II–X",
+   "page": "34–35",
+   "place": "Příchovice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 21,
+   "type": "O",
+   "year": 1832,
+   "year_to": 1833,
+   "months": "XI–V",
+   "page": "36–37",
+   "place": "Příchovice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 22,
+   "type": "O",
+   "year": 1833,
+   "months": "VIII–XI",
+   "page": "38–39",
+   "place": "Příchovice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 23,
+   "type": "O",
+   "year": 1834,
+   "year_to": 1835,
+   "months": "X–II",
+   "page": "40–41",
+   "place": "Příchovice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 119,
+   "type": "Z",
+   "year": 1805,
+   "months": "II–XII",
+   "page": "238–239",
+   "place": "Příchovice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 127,
+   "type": "Z",
+   "year": 1813,
+   "year_to": 1815,
+   "months": "V–V",
+   "page": "254–255",
+   "place": "Příchovice",
+   "by": "HonzinaThor"
+  }
+ ],
+ "sources": [
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-28"
+  }
+ ]
+}

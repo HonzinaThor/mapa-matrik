@@ -25,6 +25,24 @@
    "by": "gadamcz"
   },
   {
+   "scan": 49,
+   "type": "O",
+   "year": 1738,
+   "year_to": 1740,
+   "months": "XI–XI",
+   "page": "78–79",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 53,
+   "type": "O",
+   "year": 1744,
+   "year_to": 1745,
+   "months": "I–VI",
+   "page": "86–87",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 65,
    "type": "N",
    "year": 1695,
@@ -235,6 +253,15 @@
    "months": "XII–III",
    "page": "362",
    "by": "gadamcz"
+  },
+  {
+   "scan": 276,
+   "type": "N",
+   "year": 1745,
+   "year_to": 1746,
+   "months": "XII–IV",
+   "page": "440–441",
+   "by": "HonzinaThor"
   }
  ],
  "sources": [
@@ -249,6 +276,10 @@
   {
    "by": "gadamcz",
    "date": "2026-12-26"
+  },
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-28"
   }
  ]
 }

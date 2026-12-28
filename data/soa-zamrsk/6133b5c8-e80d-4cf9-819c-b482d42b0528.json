@@ -42,12 +42,66 @@
    "months": "XI–II",
    "page": "32",
    "by": "HonzinaThor"
+  },
+  {
+   "scan": 185,
+   "type": "O",
+   "year": 1801,
+   "year_to": 1805,
+   "months": "IX–XI",
+   "page": "44",
+   "place": "Háje nad Jizerou",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 274,
+   "type": "Z",
+   "year": 1789,
+   "year_to": 1792,
+   "months": "XI–II",
+   "page": "41",
+   "place": "Háje nad Jizerou",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 275,
+   "type": "Z",
+   "year": 1792,
+   "year_to": 1795,
+   "months": "VIII–VI",
+   "page": "42",
+   "place": "Háje nad Jizerou",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 276,
+   "type": "Z",
+   "year": 1796,
+   "year_to": 1799,
+   "months": "V–VII",
+   "page": "42",
+   "place": "Háje nad Jizerou",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 279,
+   "type": "Z",
+   "year": 1805,
+   "year_to": 1808,
+   "months": "V–XII",
+   "page": "44",
+   "place": "Háje nad Jizerou",
+   "by": "HonzinaThor"
   }
  ],
  "sources": [
   {
    "by": "HonzinaThor",
    "date": "2026-12-25"
+  },
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-28"
   }
  ]
 }

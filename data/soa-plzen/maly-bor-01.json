@@ -41,6 +41,14 @@
    "by": "pe-pan"
   },
   {
+   "scan": 33,
+   "type": "N",
+   "year": 1670,
+   "months": "II",
+   "page": "63–64",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 34,
    "type": "N",
    "year": 1670,
@@ -76,6 +84,14 @@
    "by": "pe-pan"
   },
   {
+   "scan": 39,
+   "type": "N",
+   "year": 1670,
+   "months": "VII–VIII",
+   "page": "75–76",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 40,
    "type": "N",
    "year": 1670,
@@ -109,6 +125,14 @@
    "year": 1670,
    "months": "XII",
    "by": "pe-pan"
+  },
+  {
+   "scan": 45,
+   "type": "N",
+   "year": 1671,
+   "months": "I",
+   "page": "87–88",
+   "by": "HonzinaThor"
   },
   {
    "scan": 46,
@@ -193,6 +217,15 @@
    "year": 1671,
    "months": "XI",
    "by": "pe-pan"
+  },
+  {
+   "scan": 58,
+   "type": "N",
+   "year": 1671,
+   "year_to": 1672,
+   "months": "XII–II",
+   "page": "113–114",
+   "by": "HonzinaThor"
   },
   {
    "scan": 59,
@@ -1376,6 +1409,10 @@
   {
    "by": "HonzinaThor",
    "date": "2026-12-25"
+  },
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-28"
   }
  ]
 }

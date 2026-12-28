@@ -536,6 +536,16 @@
    "by": "rudakvapil"
   },
   {
+   "scan": 113,
+   "type": "Z",
+   "year": 1794,
+   "year_to": 1795,
+   "months": "III–XII",
+   "page": "304–305",
+   "place": "Pohorsko",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 114,
    "type": "Z",
    "year": 1796,
@@ -1158,6 +1168,10 @@
   {
    "by": "HonzinaThor",
    "date": "2026-12-25"
+  },
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-28"
   }
  ]
 }

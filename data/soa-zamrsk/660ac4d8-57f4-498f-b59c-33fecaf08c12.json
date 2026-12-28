@@ -32,12 +32,26 @@
    "months": "VI–XI",
    "page": "fol. 238",
    "by": "HonzinaThor"
+  },
+  {
+   "scan": 265,
+   "type": "Z",
+   "year": 1830,
+   "year_to": 1837,
+   "months": "IX–I",
+   "page": "260–261",
+   "place": "Háje nad Jizerou",
+   "by": "HonzinaThor"
   }
  ],
  "sources": [
   {
    "by": "HonzinaThor",
    "date": "2026-12-25"
+  },
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-28"
   }
  ]
 }

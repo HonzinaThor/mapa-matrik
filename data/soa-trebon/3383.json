@@ -13,16 +13,36 @@
  },
  "points": [
   {
+   "scan": 116,
+   "type": "N",
+   "year": 1711,
+   "months": "III–VI",
+   "page": "249–250",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 193,
    "type": "O",
    "year": 1723,
    "by": "schranka"
+  },
+  {
+   "scan": 280,
+   "type": "N",
+   "year": 1718,
+   "months": "I–II",
+   "page": "580–581",
+   "by": "HonzinaThor"
   }
  ],
  "sources": [
   {
    "by": "schranka",
    "date": "2026-11-19"
+  },
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-28"
   }
  ]
 }

@@ -286,6 +286,15 @@
    "by": "ondrnovy"
   },
   {
+   "scan": 147,
+   "type": "N",
+   "year": 1744,
+   "year_to": 1746,
+   "months": "VI–VIII",
+   "page": "147–148",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 148,
    "type": "N",
    "year": 1696,
@@ -380,6 +389,10 @@
   {
    "by": "ondrnovy",
    "date": "2026-12-27"
+  },
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-28"
   }
  ]
 }

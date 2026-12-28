@@ -11,6 +11,15 @@
  },
  "points": [
   {
+   "scan": 25,
+   "type": "N",
+   "year": 1672,
+   "year_to": 1674,
+   "months": "X–V",
+   "page": "fol. 22–23",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 203,
    "type": "O",
    "year": 1662,
@@ -316,6 +325,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-27"
+  },
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-28"
   }
  ]
 }

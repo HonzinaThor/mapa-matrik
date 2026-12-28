@@ -1,0 +1,289 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "hora-svateho-vaclava-02",
+ "url": "https://www.portafontium.eu/register/soap-pn/hora-svateho-vaclava-02",
+ "signature": "Hora Svatého Václava 02",
+ "parish": "Hora Svatého Václava",
+ "records": {
+  "Z": "1719–1750"
+ },
+ "scans": 46,
+ "places": [
+  "Drahotín",
+  "Hora Svatého Václava",
+  "Hvožďany",
+  "Načetín",
+  "Šidlákov"
+ ],
+ "place_codes": {
+  "Drahotín": 31887,
+  "Hora Svatého Václava": 31895,
+  "Hvožďany": 97454,
+  "Načetín": 31909,
+  "Šidlákov": 31933
+ },
+ "points": [
+  {
+   "scan": 3,
+   "type": "Z",
+   "year": 1719,
+   "year_to": 1720,
+   "months": "VI–I",
+   "page": "1",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 4,
+   "type": "Z",
+   "year": 1720,
+   "year_to": 1721,
+   "months": "II–I",
+   "page": "2–3",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 5,
+   "type": "Z",
+   "year": 1721,
+   "year_to": 1722,
+   "months": "I–X",
+   "page": "4–5",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 6,
+   "type": "Z",
+   "year": 1722,
+   "year_to": 1724,
+   "months": "XII–V",
+   "page": "6–7",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 7,
+   "type": "Z",
+   "year": 1724,
+   "year_to": 1725,
+   "months": "V–X",
+   "page": "8–9",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 8,
+   "type": "Z",
+   "year": 1725,
+   "year_to": 1726,
+   "months": "X–VIII",
+   "page": "10–11",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 9,
+   "type": "Z",
+   "year": 1726,
+   "year_to": 1727,
+   "months": "VIII–III",
+   "page": "12–13",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 10,
+   "type": "Z",
+   "year": 1727,
+   "year_to": 1728,
+   "months": "III–III",
+   "page": "14–15",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 11,
+   "type": "Z",
+   "year": 1728,
+   "year_to": 1729,
+   "months": "IV–II",
+   "page": "16–17",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 12,
+   "type": "Z",
+   "year": 1729,
+   "year_to": 1730,
+   "months": "III–IV",
+   "page": "18–19",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 13,
+   "type": "Z",
+   "year": 1730,
+   "year_to": 1731,
+   "months": "V–IX",
+   "page": "20–21",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 14,
+   "type": "Z",
+   "year": 1731,
+   "year_to": 1732,
+   "months": "X–XII",
+   "page": "22–23",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 15,
+   "type": "Z",
+   "year": 1732,
+   "year_to": 1733,
+   "months": "XII–VI",
+   "page": "24–25",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 16,
+   "type": "Z",
+   "year": 1733,
+   "year_to": 1734,
+   "months": "VI–VIII",
+   "page": "26–27",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 17,
+   "type": "Z",
+   "year": 1734,
+   "year_to": 1735,
+   "months": "IX–X",
+   "page": "28–29",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 18,
+   "type": "Z",
+   "year": 1735,
+   "year_to": 1736,
+   "months": "XI–X",
+   "page": "30–31",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 19,
+   "type": "Z",
+   "year": 1736,
+   "year_to": 1737,
+   "months": "XI–VIII",
+   "page": "32–33",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 20,
+   "type": "Z",
+   "year": 1737,
+   "year_to": 1738,
+   "months": "VIII–II",
+   "page": "34–35",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 21,
+   "type": "Z",
+   "year": 1738,
+   "months": "II–VIII",
+   "page": "36–37",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 22,
+   "type": "Z",
+   "year": 1738,
+   "year_to": 1739,
+   "months": "VIII–V",
+   "page": "38–39",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 23,
+   "type": "Z",
+   "year": 1739,
+   "months": "V–X",
+   "page": "40–41",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 24,
+   "type": "Z",
+   "year": 1739,
+   "year_to": 1740,
+   "months": "XI–III",
+   "page": "42–43",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 25,
+   "type": "Z",
+   "year": 1740,
+   "months": "III–X",
+   "page": "44–45",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 26,
+   "type": "Z",
+   "year": 1740,
+   "year_to": 1741,
+   "months": "XI–III",
+   "page": "46–47",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 27,
+   "type": "Z",
+   "year": 1741,
+   "months": "III–VII",
+   "page": "48–49",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 43,
+   "type": "Z",
+   "year": 1749,
+   "months": "I–VIII",
+   "page": "74–75",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 44,
+   "type": "Z",
+   "year": 1749,
+   "year_to": 1750,
+   "months": "VIII–III",
+   "page": "76–77",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 45,
+   "type": "Z",
+   "year": 1750,
+   "months": "III–VI",
+   "page": "78–79",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 46,
+   "type": "Z",
+   "year": 1750,
+   "months": "VI–XII",
+   "page": "80–81",
+   "by": "HonzinaThor"
+  }
+ ],
+ "sources": [
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-28"
+  }
+ ]
+}

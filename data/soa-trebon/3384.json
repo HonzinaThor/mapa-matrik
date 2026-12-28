@@ -25,6 +25,14 @@
    "by": "schranka"
   },
   {
+   "scan": 97,
+   "type": "N",
+   "year": 1736,
+   "months": "IX–XI",
+   "page": "188–189",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 191,
    "type": "N",
    "year": 1752,
@@ -37,6 +45,15 @@
    "by": "schranka"
   },
   {
+   "scan": 259,
+   "type": "O",
+   "year": 1740,
+   "year_to": 1741,
+   "months": "XI–VII",
+   "page": "58–59",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 263,
    "type": "O",
    "year": 1743,
@@ -47,12 +64,24 @@
    "type": "O",
    "year": 1751,
    "by": "schranka"
+  },
+  {
+   "scan": 287,
+   "type": "O",
+   "year": 1760,
+   "months": "VII–XI",
+   "page": "114–115",
+   "by": "HonzinaThor"
   }
  ],
  "sources": [
   {
    "by": "schranka",
    "date": "2026-11-19"
+  },
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-28"
   }
  ]
 }

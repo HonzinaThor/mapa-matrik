@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "hora-svateho-vaclava-33",
+ "url": "https://www.portafontium.eu/register/soap-pn/hora-svateho-vaclava-33",
+ "signature": "Hora Svatého Václava 33",
+ "parish": "Hora Svatého Václava",
+ "records": {
+  "O": "1719–1770",
+  "iO": "1719–1770"
+ },
+ "places": [
+  "Drahotín",
+  "Hora Svatého Václava",
+  "Hvožďany",
+  "Načetín",
+  "Šibanov",
+  "Šidlákov"
+ ],
+ "place_codes": {
+  "Drahotín": 31887,
+  "Hora Svatého Václava": 31895,
+  "Hvožďany": 97454,
+  "Načetín": 31909,
+  "Šibanov": 31925,
+  "Šidlákov": 31933
+ },
+ "points": [
+  {
+   "scan": 13,
+   "type": "O",
+   "year": 1737,
+   "months": "VI–VII",
+   "page": "20–21",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 23,
+   "type": "O",
+   "year": 1747,
+   "months": "V–XI",
+   "page": "40–41",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 24,
+   "type": "O",
+   "year": 1748,
+   "months": "XI",
+   "page": "42–43",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 30,
+   "type": "O",
+   "year": 1752,
+   "months": "VI",
+   "page": "54–55",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 41,
+   "type": "O",
+   "year": 1759,
+   "year_to": 1760,
+   "months": "V–II",
+   "page": "76–77",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 55,
+   "type": "O",
+   "year": 1770,
+   "months": "IX–XI",
+   "page": "104",
+   "by": "HonzinaThor"
+  }
+ ],
+ "sources": [
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-28"
+  }
+ ]
+}

@@ -38,6 +38,127 @@
    "by": "gadamcz"
   },
   {
+   "scan": 86,
+   "type": "N",
+   "year": 1754,
+   "months": "V–VI",
+   "page": "162–163",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 87,
+   "type": "N",
+   "year": 1754,
+   "months": "VI–VII",
+   "page": "164–165",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 88,
+   "type": "N",
+   "year": 1754,
+   "months": "VII",
+   "page": "166–167",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 90,
+   "type": "N",
+   "year": 1754,
+   "months": "IX–X",
+   "page": "170–171",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 91,
+   "type": "N",
+   "year": 1754,
+   "months": "X",
+   "page": "172–173",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 92,
+   "type": "N",
+   "year": 1754,
+   "months": "X–XII",
+   "page": "174–175",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 93,
+   "type": "N",
+   "year": 1754,
+   "year_to": 1755,
+   "months": "XII–I",
+   "page": "176–177",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 94,
+   "type": "N",
+   "year": 1755,
+   "months": "I–II",
+   "page": "178–179",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 95,
+   "type": "N",
+   "year": 1755,
+   "months": "II–III",
+   "page": "180–181",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 96,
+   "type": "N",
+   "year": 1755,
+   "months": "III–V",
+   "page": "182–183",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 97,
+   "type": "N",
+   "year": 1755,
+   "months": "V–VI",
+   "page": "184–185",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 98,
+   "type": "N",
+   "year": 1755,
+   "months": "VI–VIII",
+   "page": "186–187",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 99,
+   "type": "N",
+   "year": 1755,
+   "months": "VIII–IX",
+   "page": "188–189",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 100,
+   "type": "N",
+   "year": 1755,
+   "months": "IX–X",
+   "page": "190–191",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 101,
+   "type": "N",
+   "year": 1755,
+   "months": "X–XII",
+   "page": "192–193",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 325,
    "type": "O",
    "year": 1763,
@@ -70,6 +191,10 @@
   {
    "by": "gadamcz",
    "date": "2026-12-26"
+  },
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-28"
   }
  ]
 }

@@ -272,6 +272,33 @@
    "by": "ondrnovy"
   },
   {
+   "scan": 124,
+   "type": "Z",
+   "year": 1694,
+   "year_to": 1695,
+   "months": "VII–IV",
+   "page": "fol. 128v–129",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 125,
+   "type": "Z",
+   "year": 1695,
+   "year_to": 1697,
+   "months": "VI–XII",
+   "page": "fol. 129v–130",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 126,
+   "type": "Z",
+   "year": 1698,
+   "year_to": 1700,
+   "months": "I–III",
+   "page": "fol. 130v–131",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 153,
    "type": "Z",
    "year": 1695,
@@ -395,6 +422,26 @@
    "by": "schranka"
   },
   {
+   "scan": 198,
+   "type": "Z",
+   "year": 1696,
+   "year_to": 1702,
+   "months": "II–IV",
+   "page": "fol. 204v–205",
+   "place": "Domoraz",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 211,
+   "type": "Z",
+   "year": 1698,
+   "year_to": 1701,
+   "months": "IV–XI",
+   "page": "fol. 217v–218",
+   "place": "Čimice",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 223,
    "type": "Z",
    "year": 1730,
@@ -421,6 +468,10 @@
   {
    "by": "ondrnovy",
    "date": "2026-12-27"
+  },
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-28"
   }
  ]
 }

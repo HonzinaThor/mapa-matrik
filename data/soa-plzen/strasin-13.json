@@ -11,6 +11,70 @@
  },
  "points": [
   {
+   "scan": 22,
+   "type": "N",
+   "year": 1832,
+   "months": "III–IX",
+   "page": "40–41",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 31,
+   "type": "N",
+   "year": 1836,
+   "months": "III–VI",
+   "page": "58–59",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 32,
+   "type": "N",
+   "year": 1836,
+   "months": "VIII–XII",
+   "page": "60–61",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 33,
+   "type": "N",
+   "year": 1837,
+   "months": "I–III",
+   "page": "62–63",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 34,
+   "type": "N",
+   "year": 1837,
+   "months": "IV–V",
+   "page": "64–65",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 38,
+   "type": "N",
+   "year": 1839,
+   "months": "V–VII",
+   "page": "72–73",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 41,
+   "type": "N",
+   "year": 1840,
+   "months": "III–VI",
+   "page": "78–79",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 42,
+   "type": "N",
+   "year": 1840,
+   "months": "VII–IX",
+   "page": "80–81",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 59,
    "type": "N",
    "year": 1845,
@@ -21,6 +85,10 @@
   {
    "by": "schranka",
    "date": "2026-11-19"
+  },
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-28"
   }
  ]
 }

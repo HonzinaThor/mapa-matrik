@@ -362,6 +362,16 @@
    "by": "HonzinaThor"
   },
   {
+   "scan": 76,
+   "type": "N",
+   "year": 1700,
+   "year_to": 1706,
+   "months": "II–VI",
+   "page": "fol. 71v–72",
+   "place": "Damíč",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 77,
    "type": "N",
    "year": 1706,
@@ -392,6 +402,15 @@
    "by": "HonzinaThor"
   },
   {
+   "scan": 80,
+   "type": "N",
+   "year": 1719,
+   "months": "II–X",
+   "page": "fol. 75v",
+   "place": "Damíč",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 133,
    "type": "O",
    "year": 1706,
@@ -412,6 +431,10 @@
   {
    "by": "HonzinaThor",
    "date": "2026-12-25"
+  },
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-28"
   }
  ]
 }

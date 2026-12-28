@@ -1,0 +1,84 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "janovice-nad-uhlavou-02",
+ "url": "https://www.portafontium.eu/register/soap-pn/janovice-nad-uhlavou-02",
+ "signature": "Janovice nad Úhlavou 02",
+ "parish": "Janovice nad Úhlavou",
+ "records": {
+  "N": "1729–1783",
+  "iN": "1729–1783",
+  "O": "1729–1772",
+  "iO": "1729–1772",
+  "Z": "1729–1784",
+  "iZ": "1729–1784"
+ },
+ "scans": 451,
+ "places": [
+  "Dolní Lhota",
+  "Hvízdalka",
+  "Janovice",
+  "Klenová",
+  "Ondřejovice",
+  "Petrovice nad Úhlavou",
+  "Rohozno",
+  "Soustov",
+  "Spůle",
+  "Veselí"
+ ],
+ "place_codes": {
+  "Dolní Lhota": 29483,
+  "Hvízdalka": 57126,
+  "Janovice": 26549,
+  "Klenová": 172294,
+  "Ondřejovice": 57142,
+  "Petrovice nad Úhlavou": 17094,
+  "Rohozno": 57169,
+  "Soustov": 26361,
+  "Spůle": 57177,
+  "Veselí": 57185
+ },
+ "points": [
+  {
+   "scan": 415,
+   "type": "Z",
+   "year": 1776,
+   "months": "V–IX",
+   "page": "218–219",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 420,
+   "type": "Z",
+   "year": 1778,
+   "year_to": 1779,
+   "months": "VII–I",
+   "page": "228–229",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 424,
+   "type": "Z",
+   "year": 1780,
+   "year_to": 1781,
+   "months": "XII–II",
+   "page": "236–237",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 425,
+   "type": "Z",
+   "year": 1781,
+   "months": "III–V",
+   "page": "238–239",
+   "by": "HonzinaThor"
+  }
+ ],
+ "sources": [
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-28"
+  }
+ ]
+}

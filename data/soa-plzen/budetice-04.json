@@ -82,10 +82,36 @@
    "by": "matriky-index"
   },
   {
+   "scan": 26,
+   "type": "N",
+   "year": 1741,
+   "year_to": 1742,
+   "months": "VIII–II",
+   "page": "fol. 22v–23",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 27,
+   "type": "N",
+   "year": 1742,
+   "months": "III–IX",
+   "page": "fol. 23v–24",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 32,
    "type": "N",
    "year": 1745,
    "by": "schranka"
+  },
+  {
+   "scan": 34,
+   "type": "N",
+   "year": 1745,
+   "year_to": 1746,
+   "months": "XI–V",
+   "page": "fol. 30v–31",
+   "by": "HonzinaThor"
   },
   {
    "scan": 37,
@@ -228,6 +254,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-27"
+  },
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-28"
   }
  ]
 }

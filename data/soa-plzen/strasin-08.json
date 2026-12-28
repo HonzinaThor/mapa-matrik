@@ -134,11 +134,31 @@
    "by": "HonzinaThor"
   },
   {
+   "scan": 21,
+   "type": "Z",
+   "year": 1784,
+   "year_to": 1787,
+   "months": "X–VI",
+   "page": "25",
+   "place": "Pohorsko",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 22,
    "type": "Z",
    "year": 1788,
    "months": "X",
    "by": "rudakvapil"
+  },
+  {
+   "scan": 23,
+   "type": "Z",
+   "year": 1790,
+   "year_to": 1792,
+   "months": "XI–VII",
+   "page": "27",
+   "place": "Pohorsko",
+   "by": "HonzinaThor"
   },
   {
    "scan": 25,
@@ -156,6 +176,15 @@
    "months": "II",
    "page": "38",
    "place": "Rozsedly",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 28,
+   "type": "Z",
+   "year": 1786,
+   "year_to": 1787,
+   "months": "V–II",
+   "page": "48",
    "by": "HonzinaThor"
   },
   {
@@ -214,6 +243,10 @@
   {
    "by": "HonzinaThor",
    "date": "2026-12-25"
+  },
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-28"
   }
  ]
 }

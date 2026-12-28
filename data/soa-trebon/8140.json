@@ -325,6 +325,14 @@
    "by": "pe-pan"
   },
   {
+   "scan": 327,
+   "type": "O",
+   "year": 1744,
+   "months": "XI",
+   "page": "543–544",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 334,
    "type": "O",
    "year": 1746,
@@ -866,6 +874,10 @@
   {
    "by": "pavel-skopek",
    "date": "2026-12-25"
+  },
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-28"
   }
  ]
 }

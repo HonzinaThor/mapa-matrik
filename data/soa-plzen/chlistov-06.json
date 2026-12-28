@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "chlistov-06",
+ "url": "https://www.portafontium.eu/register/soap-pn/chlistov-06",
+ "signature": "Chlístov 06",
+ "parish": "Chlístov",
+ "records": {
+  "N": "1821–1868",
+  "iN": "1821–1868",
+  "O": "1812–1861",
+  "iO": "1812–1861",
+  "Z": "1820–1868",
+  "iZ": "1820–1868"
+ },
+ "scans": 168,
+ "places": [
+  "Srbice",
+  "Tržek"
+ ],
+ "points": [
+  {
+   "scan": 97,
+   "type": "O",
+   "year": 1818,
+   "year_to": 1825,
+   "months": "I–II",
+   "page": "191–192",
+   "place": "Tržek",
+   "by": "HonzinaThor"
+  }
+ ],
+ "sources": [
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-28"
+  }
+ ]
+}

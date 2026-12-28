@@ -18,6 +18,52 @@
  },
  "points": [
   {
+   "scan": 22,
+   "type": "N",
+   "year": 1857,
+   "year_to": 1858,
+   "months": "XII–I",
+   "page": "24–25",
+   "place": "Nezdice na Šumavě",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 23,
+   "type": "N",
+   "year": 1858,
+   "months": "I–III",
+   "page": "26–27",
+   "place": "Nezdice na Šumavě",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 24,
+   "type": "N",
+   "year": 1858,
+   "months": "IV–VI",
+   "page": "28–29",
+   "place": "Nezdice na Šumavě",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 25,
+   "type": "N",
+   "year": 1858,
+   "months": "VI–VII",
+   "page": "30–31",
+   "place": "Nezdice na Šumavě",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 26,
+   "type": "N",
+   "year": 1858,
+   "months": "VII–VIII",
+   "page": "32–33",
+   "place": "Nezdice na Šumavě",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 200,
    "type": "N",
    "year": 1877,
@@ -31,6 +77,10 @@
   {
    "by": "HonzinaThor",
    "date": "2026-12-25"
+  },
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-28"
   }
  ]
 }

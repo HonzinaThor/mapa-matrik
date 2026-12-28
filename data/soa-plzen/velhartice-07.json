@@ -11,6 +11,64 @@
  },
  "points": [
   {
+   "scan": 8,
+   "type": "N",
+   "year": 1728,
+   "months": "VI–IX",
+   "page": "fol. 5v–6",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 9,
+   "type": "N",
+   "year": 1728,
+   "year_to": 1729,
+   "months": "IX–I",
+   "page": "fol. 6v–7",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1729,
+   "months": "I–III",
+   "page": "fol. 7v–8",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1730,
+   "year_to": 1731,
+   "months": "XI–III",
+   "page": "fol. 17v–18",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 22,
+   "type": "N",
+   "year": 1731,
+   "months": "VI–IX",
+   "page": "fol. 19–20",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 23,
+   "type": "N",
+   "year": 1731,
+   "months": "IX–XI",
+   "page": "fol. 20–21",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1733,
+   "months": "IV–VII",
+   "page": "fol. 27v–28",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 60,
    "type": "O",
    "year": 1714,
@@ -288,6 +346,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-27"
+  },
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-28"
   }
  ]
 }

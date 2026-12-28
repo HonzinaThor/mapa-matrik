@@ -1,0 +1,62 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "milavce-01",
+ "url": "https://www.portafontium.eu/register/soap-pn/milavce-01",
+ "signature": "Milavče 01",
+ "parish": "Milavče",
+ "records": {
+  "N": "1784–1821",
+  "O": "1784–1849",
+  "Z": "1783–1852"
+ },
+ "scans": 140,
+ "places": [
+  "Milavče"
+ ],
+ "place_codes": {
+  "Milavče": 94501
+ },
+ "points": [
+  {
+   "scan": 39,
+   "type": "N",
+   "year": 1784,
+   "months": "V–VIII",
+   "page": "1",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1784,
+   "year_to": 1785,
+   "months": "IX–VII",
+   "page": "2–3",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 54,
+   "type": "N",
+   "year": 1798,
+   "months": "V–XI",
+   "page": "30–31",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 83,
+   "type": "N",
+   "year": 1816,
+   "months": "III–VIII",
+   "page": "88–89",
+   "by": "HonzinaThor"
+  }
+ ],
+ "sources": [
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-28"
+  }
+ ]
+}

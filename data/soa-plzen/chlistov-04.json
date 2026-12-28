@@ -1,0 +1,121 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "chlistov-04",
+ "url": "https://www.portafontium.eu/register/soap-pn/chlistov-04",
+ "signature": "Chlístov 04",
+ "parish": "Chlístov",
+ "records": {
+  "N": "1807–1868",
+  "iN": "1807–1868",
+  "O": "1811–1868",
+  "iO": "1811–1868",
+  "Z": "1809–1865",
+  "iZ": "1809–1865"
+ },
+ "scans": 227,
+ "places": [
+  "Dobrá Voda",
+  "Chlistov",
+  "Křištín"
+ ],
+ "place_codes": {
+  "Dobrá Voda": 406279,
+  "Chlistov": 51322,
+  "Křištín": 157597
+ },
+ "points": [
+  {
+   "scan": 44,
+   "type": "N",
+   "year": 1816,
+   "year_to": 1817,
+   "months": "IX–II",
+   "page": "84–85",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 51,
+   "type": "N",
+   "year": 1820,
+   "months": "IV–VIII",
+   "page": "98–99",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 56,
+   "type": "N",
+   "year": 1822,
+   "months": "II–XI",
+   "page": "108–109",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 61,
+   "type": "N",
+   "year": 1824,
+   "year_to": 1825,
+   "months": "X–II",
+   "page": "118–119",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 64,
+   "type": "N",
+   "year": 1826,
+   "months": "I–VI",
+   "page": "124–125",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 70,
+   "type": "N",
+   "year": 1828,
+   "year_to": 1829,
+   "months": "XI–I",
+   "page": "136–137",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 106,
+   "type": "Z",
+   "year": 1813,
+   "months": "I–XII",
+   "page": "208–209",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 112,
+   "type": "Z",
+   "year": 1817,
+   "year_to": 1819,
+   "months": "X–IV",
+   "page": "220–221",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 119,
+   "type": "Z",
+   "year": 1824,
+   "year_to": 1825,
+   "months": "X–V",
+   "page": "234–235",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 126,
+   "type": "Z",
+   "year": 1832,
+   "months": "I–IV",
+   "page": "248–249",
+   "by": "HonzinaThor"
+  }
+ ],
+ "sources": [
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-28"
+  }
+ ]
+}
