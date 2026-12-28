@@ -1,0 +1,141 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "8961",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/8961",
+ "signature": "Zbraslavice 12, Z 1808–1842",
+ "parish": "Zbraslavice",
+ "records": {
+  "Z": "1808–1842",
+  "iZ": "1808–1842"
+ },
+ "scans": 167,
+ "places": [
+  "Borová",
+  "Černíny",
+  "Chotěměřice",
+  "Hetlín",
+  "Hranice",
+  "Kateřinky",
+  "Malá Skalice",
+  "Radvančice",
+  "Rápošov",
+  "Štipoklasy",
+  "Útěšenovice",
+  "Velká Skalice",
+  "Zbraslavice"
+ ],
+ "place_codes": {
+  "Borová": 402389,
+  "Černíny": 20265,
+  "Hetlín": 20273,
+  "Hranice": 150410,
+  "Kateřinky": 191833,
+  "Malá Skalice": 191841,
+  "Radvančice": 191850,
+  "Rápošov": 191868,
+  "Štipoklasy": 20303,
+  "Útěšenovice": 191876,
+  "Velká Skalice": 191884,
+  "Zbraslavice": 191892
+ },
+ "points": [
+  {
+   "scan": 118,
+   "type": "Z",
+   "year": 1808,
+   "year_to": 1810,
+   "months": "IV–XII",
+   "page": "265",
+   "place": "Černíny",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 119,
+   "type": "Z",
+   "year": 1811,
+   "year_to": 1815,
+   "months": "I–V",
+   "page": "266–267",
+   "place": "Černíny",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 120,
+   "type": "Z",
+   "year": 1816,
+   "year_to": 1822,
+   "months": "I–X",
+   "page": "268–269",
+   "place": "Černíny",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 121,
+   "type": "Z",
+   "year": 1822,
+   "year_to": 1828,
+   "months": "XI–XII",
+   "page": "270–271",
+   "place": "Černíny",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 122,
+   "type": "Z",
+   "year": 1829,
+   "year_to": 1830,
+   "months": "I–IV",
+   "page": "272–273",
+   "place": "Černíny",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 123,
+   "type": "Z",
+   "year": 1830,
+   "year_to": 1834,
+   "months": "XII–IV",
+   "page": "274–275",
+   "place": "Černíny",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 124,
+   "type": "Z",
+   "year": 1834,
+   "year_to": 1837,
+   "months": "IV–II",
+   "page": "276–277",
+   "place": "Černíny",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 125,
+   "type": "Z",
+   "year": 1837,
+   "year_to": 1838,
+   "months": "II–VII",
+   "page": "278–279",
+   "place": "Černíny",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 126,
+   "type": "Z",
+   "year": 1838,
+   "year_to": 1841,
+   "months": "VIII–V",
+   "page": "280–281",
+   "place": "Černíny",
+   "by": "HonzinaThor"
+  }
+ ],
+ "sources": [
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-28"
+  }
+ ]
+}

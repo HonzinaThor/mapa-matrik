@@ -12,6 +12,15 @@
  },
  "points": [
   {
+   "scan": 18,
+   "type": "N",
+   "year": 1844,
+   "months": "XI–XII",
+   "page": "16",
+   "place": "Rozsedly",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 19,
    "type": "N",
    "year": 1785,
@@ -343,19 +352,19 @@
   {
    "scan": 84,
    "type": "Z",
+   "year": 1798,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 84,
+   "type": "Z",
    "year": 1797,
    "year_to": 1798,
    "months": "III–II",
    "page": "82",
    "place": "Žihobce",
    "by": "HonzinaThor"
-  },
-  {
-   "scan": 84,
-   "type": "Z",
-   "year": 1798,
-   "months": "II",
-   "by": "matriky-index"
   },
   {
    "scan": 109,

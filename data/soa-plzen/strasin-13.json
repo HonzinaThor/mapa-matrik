@@ -11,6 +11,23 @@
  },
  "points": [
   {
+   "scan": 8,
+   "type": "N",
+   "year": 1825,
+   "months": "V–VII",
+   "page": "12–13",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 9,
+   "type": "N",
+   "year": 1825,
+   "year_to": 1826,
+   "months": "IX–III",
+   "page": "14–15",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 19,
    "type": "N",
    "year": 1830,
@@ -23,6 +40,65 @@
    "year": 1832,
    "months": "III–IX",
    "page": "40–41",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 24,
+   "type": "N",
+   "year": 1833,
+   "months": "II–X",
+   "page": "44–45",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 25,
+   "type": "N",
+   "year": 1833,
+   "year_to": 1834,
+   "months": "X–II",
+   "page": "46–47",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 26,
+   "type": "N",
+   "year": 1834,
+   "months": "III–VII",
+   "page": "48–49",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 27,
+   "type": "N",
+   "year": 1834,
+   "months": "VII–XI",
+   "page": "50–51",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 28,
+   "type": "N",
+   "year": 1834,
+   "year_to": 1835,
+   "months": "XI–III",
+   "page": "52–53",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 29,
+   "type": "N",
+   "year": 1835,
+   "months": "III–VII",
+   "page": "54–55",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1835,
+   "year_to": 1836,
+   "months": "IX–III",
+   "page": "56–57",
    "by": "HonzinaThor"
   },
   {
@@ -55,6 +131,32 @@
    "year": 1837,
    "months": "IV–V",
    "page": "64–65",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 35,
+   "type": "N",
+   "year": 1837,
+   "months": "V–X",
+   "page": "66–67",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 36,
+   "type": "N",
+   "year": 1837,
+   "year_to": 1838,
+   "months": "X–VII",
+   "page": "68–69",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 37,
+   "type": "N",
+   "year": 1838,
+   "year_to": 1839,
+   "months": "IX–IV",
+   "page": "70–71",
    "by": "HonzinaThor"
   },
   {

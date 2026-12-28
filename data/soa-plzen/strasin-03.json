@@ -350,6 +350,25 @@
    "by": "HonzinaThor"
   },
   {
+   "scan": 134,
+   "type": "N",
+   "year": 1773,
+   "year_to": 1776,
+   "page": "297–298",
+   "place": "Rozsedly",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 135,
+   "type": "N",
+   "year": 1776,
+   "year_to": 1777,
+   "months": "I–V",
+   "page": "299–300",
+   "place": "Rozsedly",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 142,
    "type": "N",
    "year": 1770,
@@ -756,6 +775,10 @@
   {
    "by": "HonzinaThor",
    "date": "2026-12-25"
+  },
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-28"
   }
  ],
  "notes": [

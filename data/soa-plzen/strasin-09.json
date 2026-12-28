@@ -118,11 +118,71 @@
    "by": "rudakvapil"
   },
   {
+   "scan": 191,
+   "type": "N",
+   "year": 1801,
+   "year_to": 1803,
+   "months": "XII–VII",
+   "page": "392–393",
+   "place": "Pohorsko",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 192,
+   "type": "N",
+   "year": 1803,
+   "year_to": 1805,
+   "months": "X–X",
+   "page": "394–395",
+   "place": "Pohorsko",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 193,
+   "type": "N",
+   "year": 1805,
+   "year_to": 1809,
+   "months": "XII–VI",
+   "page": "396–397",
+   "place": "Pohorsko",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 194,
+   "type": "N",
+   "year": 1810,
+   "year_to": 1811,
+   "months": "II–II",
+   "page": "398–399",
+   "place": "Pohorsko",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 195,
    "type": "N",
    "year": 1812,
    "months": "IV",
    "by": "rudakvapil"
+  },
+  {
+   "scan": 196,
+   "type": "N",
+   "year": 1813,
+   "year_to": 1814,
+   "months": "V–VII",
+   "page": "402–403",
+   "place": "Pohorsko",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 197,
+   "type": "N",
+   "year": 1814,
+   "year_to": 1815,
+   "months": "X–III",
+   "page": "404–405",
+   "place": "Pohorsko",
+   "by": "HonzinaThor"
   },
   {
    "scan": 198,
@@ -465,6 +525,15 @@
    "months": "IV–VI",
    "page": "616–617",
    "place": "Strašín",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 312,
+   "type": "N",
+   "year": 1796,
+   "year_to": 1800,
+   "months": "XI–I",
+   "page": "640–641",
    "by": "HonzinaThor"
   }
  ],

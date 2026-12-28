@@ -30,6 +30,27 @@
  },
  "points": [
   {
+   "scan": 3,
+   "type": "N",
+   "year": 1690,
+   "page": "2–3",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 6,
+   "type": "N",
+   "year": 1690,
+   "page": "8–9",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 12,
+   "type": "N",
+   "year": 1691,
+   "page": "20–21",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 18,
    "type": "N",
    "year": 1691,
@@ -478,6 +499,10 @@
   {
    "by": "xerus",
    "date": "2026-12-25"
+  },
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-28"
   }
  ]
 }

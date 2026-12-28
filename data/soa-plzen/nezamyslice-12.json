@@ -416,6 +416,16 @@
    "by": "HonzinaThor"
   },
   {
+   "scan": 163,
+   "type": "Z",
+   "year": 1745,
+   "year_to": 1746,
+   "months": "II–VIII",
+   "page": "fol. 167v–168",
+   "place": "Kejnice",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 170,
    "type": "Z",
    "year": 1698,
@@ -445,19 +455,19 @@
   {
    "scan": 173,
    "type": "Z",
+   "year": 1708,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 173,
+   "type": "Z",
    "year": 1707,
    "year_to": 1711,
    "months": "VII–XII",
    "page": "fol. 178v–179",
    "place": "Frymburk",
    "by": "HonzinaThor"
-  },
-  {
-   "scan": 173,
-   "type": "Z",
-   "year": 1708,
-   "months": "IV",
-   "by": "matriky-index"
   },
   {
    "scan": 174,
@@ -486,6 +496,16 @@
    "by": "schranka"
   },
   {
+   "scan": 193,
+   "type": "Z",
+   "year": 1694,
+   "year_to": 1704,
+   "months": "IX–XI",
+   "page": "199",
+   "place": "Damětice",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 194,
    "type": "Z",
    "year": 1719,
@@ -502,6 +522,16 @@
    "type": "Z",
    "year": 1746,
    "by": "schranka"
+  },
+  {
+   "scan": 197,
+   "type": "Z",
+   "year": 1694,
+   "year_to": 1695,
+   "months": "III–XI",
+   "page": "204",
+   "place": "Domoraz",
+   "by": "HonzinaThor"
   },
   {
    "scan": 198,
@@ -528,6 +558,25 @@
    "type": "Z",
    "year": 1730,
    "by": "schranka"
+  },
+  {
+   "scan": 232,
+   "type": "Z",
+   "year": 1694,
+   "months": "II–VIII",
+   "page": "239",
+   "place": "Žichovice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 233,
+   "type": "Z",
+   "year": 1696,
+   "year_to": 1703,
+   "months": "IV–I",
+   "page": "240",
+   "place": "Žichovice",
+   "by": "HonzinaThor"
   }
  ],
  "sources": [

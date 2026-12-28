@@ -35,6 +35,14 @@
    "by": "schranka"
   },
   {
+   "scan": 35,
+   "type": "Z",
+   "year": 1844,
+   "year_to": 1849,
+   "page": "64–65",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 36,
    "type": "Z",
    "year": 1850,
@@ -45,6 +53,10 @@
   {
    "by": "schranka",
    "date": "2026-12-23"
+  },
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-28"
   }
  ]
 }

@@ -11,6 +11,13 @@
  },
  "points": [
   {
+   "scan": 4,
+   "type": "Z",
+   "year": 1852,
+   "months": "I–III",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 34,
    "type": "Z",
    "year": 1858,
@@ -21,6 +28,10 @@
  "sources": [
   {
    "by": "matriky-index",
+   "date": "2026-12-28"
+  },
+  {
+   "by": "HonzinaThor",
    "date": "2026-12-28"
   }
  ]

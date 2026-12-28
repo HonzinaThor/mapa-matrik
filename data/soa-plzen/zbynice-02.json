@@ -19,6 +19,15 @@
    "by": "pe-pan"
   },
   {
+   "scan": 56,
+   "type": "N",
+   "year": 1711,
+   "year_to": 1713,
+   "months": "IX–IV",
+   "page": "fol. 54v–55r",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 57,
    "type": "N",
    "year": 1713,
@@ -254,6 +263,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-27"
+  },
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-28"
   }
  ]
 }

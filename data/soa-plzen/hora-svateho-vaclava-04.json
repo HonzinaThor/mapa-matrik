@@ -119,6 +119,14 @@
    "by": "HonzinaThor"
   },
   {
+   "scan": 15,
+   "type": "Z",
+   "year": 1756,
+   "year_to": 1757,
+   "page": "22–23",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 16,
    "type": "Z",
    "year": 1756,
@@ -137,6 +145,15 @@
   },
   {
    "scan": 18,
+   "type": "Z",
+   "year": 1757,
+   "year_to": 1758,
+   "months": "XII–IV",
+   "page": "26–27",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 19,
    "type": "Z",
    "year": 1757,
    "year_to": 1758,
@@ -168,6 +185,15 @@
    "year": 1760,
    "months": "III–XI",
    "page": "32–33",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 24,
+   "type": "Z",
+   "year": 1760,
+   "year_to": 1761,
+   "months": "XII–X",
+   "page": "34–35",
    "by": "HonzinaThor"
   }
  ],

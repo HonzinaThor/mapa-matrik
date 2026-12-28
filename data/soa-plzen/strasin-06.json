@@ -12,6 +12,13 @@
  "scans": 80,
  "points": [
   {
+   "scan": 10,
+   "type": "N",
+   "year": 1788,
+   "place": "Nezdice na Šumavě",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 27,
    "type": "N",
    "year": 1785,
@@ -25,6 +32,14 @@
    "year_to": 1786,
    "months": "VI–IV",
    "page": "34",
+   "place": "Pohorsko",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 29,
+   "type": "N",
+   "year": 1786,
+   "year_to": 1787,
    "place": "Pohorsko",
    "by": "HonzinaThor"
   },
@@ -85,6 +100,35 @@
    "months": "V–X",
    "page": "41",
    "place": "Pohorsko",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 36,
+   "type": "N",
+   "year": 1784,
+   "year_to": 1787,
+   "place": "Rozsedly",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1786,
+   "months": "II–IV",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 41,
+   "type": "N",
+   "year": 1786,
+   "months": "V–IX",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 46,
+   "type": "N",
+   "year": 1788,
+   "months": "VII–XI",
    "by": "HonzinaThor"
   },
   {

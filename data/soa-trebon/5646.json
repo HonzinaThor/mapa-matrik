@@ -18,6 +18,15 @@
    "by": "matriky-index"
   },
   {
+   "scan": 20,
+   "type": "O",
+   "year": 1786,
+   "year_to": 1787,
+   "months": "II–I",
+   "page": "32–33",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 22,
    "type": "O",
    "year": 1788,
@@ -30,6 +39,13 @@
    "year": 1789,
    "months": "II",
    "by": "matriky-index"
+  },
+  {
+   "scan": 44,
+   "type": "O",
+   "year": 1811,
+   "page": "80–81",
+   "by": "HonzinaThor"
   },
   {
    "scan": 45,
@@ -63,6 +79,10 @@
  "sources": [
   {
    "by": "matriky-index",
+   "date": "2026-12-28"
+  },
+  {
+   "by": "HonzinaThor",
    "date": "2026-12-28"
   }
  ]

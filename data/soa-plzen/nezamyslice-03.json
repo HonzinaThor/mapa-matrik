@@ -272,12 +272,13 @@
    "by": "ondrnovy"
   },
   {
-   "scan": 174,
+   "scan": 173,
    "type": "Z",
-   "year": 1746,
-   "place": "Nezamyslice",
-   "note": "zemřelí Nezamyslic X 1746 – III 1748 (fol. 312v–313)",
-   "by": "ondrnovy"
+   "year": 1744,
+   "year_to": 1746,
+   "months": "XI–X",
+   "page": "312",
+   "by": "HonzinaThor"
   },
   {
    "scan": 174,
@@ -285,6 +286,14 @@
    "year": 1748,
    "months": "I",
    "by": "matriky-index"
+  },
+  {
+   "scan": 174,
+   "type": "Z",
+   "year": 1746,
+   "place": "Nezamyslice",
+   "note": "zemřelí Nezamyslic X 1746 – III 1748 (fol. 312v–313)",
+   "by": "ondrnovy"
   },
   {
    "scan": 175,
@@ -297,17 +306,17 @@
   {
    "scan": 176,
    "type": "Z",
+   "year": 1754,
+   "by": "schranka"
+  },
+  {
+   "scan": 176,
+   "type": "Z",
    "year": 1751,
    "year_to": 1755,
    "place": "Nezamyslice",
    "note": "Z Nezamyslice 1751–1755",
    "by": "ondrnovy"
-  },
-  {
-   "scan": 176,
-   "type": "Z",
-   "year": 1754,
-   "by": "schranka"
   },
   {
    "scan": 177,
@@ -327,18 +336,18 @@
   {
    "scan": 178,
    "type": "Z",
+   "year": 1762,
+   "months": "III",
+   "by": "rudakvapil"
+  },
+  {
+   "scan": 178,
+   "type": "Z",
    "year": 1757,
    "year_to": 1759,
    "place": "Nezamyslice",
    "note": "Z Nezamyslice 1757–1759",
    "by": "ondrnovy"
-  },
-  {
-   "scan": 178,
-   "type": "Z",
-   "year": 1762,
-   "months": "III",
-   "by": "rudakvapil"
   },
   {
    "scan": 181,
@@ -353,6 +362,55 @@
    "year": 1739,
    "months": "IV",
    "by": "rudakvapil"
+  },
+  {
+   "scan": 184,
+   "type": "Z",
+   "year": 1742,
+   "year_to": 1745,
+   "months": "VI–XI",
+   "page": "331",
+   "place": "Kejnice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 187,
+   "type": "Z",
+   "year": 1759,
+   "year_to": 1762,
+   "months": "II–XII",
+   "page": "334",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 196,
+   "type": "Z",
+   "year": 1743,
+   "year_to": 1744,
+   "months": "I–VI",
+   "page": "354",
+   "place": "Frymburk",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 198,
+   "type": "Z",
+   "year": 1747,
+   "year_to": 1748,
+   "months": "I–III",
+   "page": "356",
+   "place": "Frymburk",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 199,
+   "type": "Z",
+   "year": 1748,
+   "year_to": 1752,
+   "months": "III–II",
+   "page": "357",
+   "place": "Frymburk",
+   "by": "HonzinaThor"
   }
  ],
  "notes": [
@@ -377,6 +435,10 @@
   },
   {
    "by": "matriky-index",
+   "date": "2026-12-28"
+  },
+  {
+   "by": "HonzinaThor",
    "date": "2026-12-28"
   }
  ]

@@ -39,9 +39,24 @@
    "by": "ondrnovy"
   },
   {
+   "scan": 15,
+   "type": "N",
+   "year": 1660,
+   "months": "V–X",
+   "page": "30–31",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 16,
    "type": "N",
    "year": 1661,
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1661,
+   "page": "34",
    "by": "HonzinaThor"
   },
   {
@@ -1247,6 +1262,10 @@
   },
   {
    "by": "ondrnovy",
+   "date": "2026-12-28"
+  },
+  {
+   "by": "HonzinaThor",
    "date": "2026-12-28"
   }
  ]

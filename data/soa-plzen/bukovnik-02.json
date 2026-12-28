@@ -110,6 +110,36 @@
    "by": "HonzinaThor"
   },
   {
+   "scan": 23,
+   "type": "N",
+   "year": 1677,
+   "year_to": 1679,
+   "months": "XI–V",
+   "page": "fol. 20v–21",
+   "place": "Soběšice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 24,
+   "type": "N",
+   "year": 1679,
+   "year_to": 1681,
+   "months": "X–VIII",
+   "page": "fol. 21v–22",
+   "place": "Soběšice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 25,
+   "type": "N",
+   "year": 1681,
+   "year_to": 1683,
+   "months": "VIII–II",
+   "page": "fol. 22v–23",
+   "place": "Soběšice",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 26,
    "type": "N",
    "year": 1683,
@@ -199,6 +229,16 @@
    "by": "HonzinaThor"
   },
   {
+   "scan": 43,
+   "type": "N",
+   "year": 1677,
+   "year_to": 1678,
+   "months": "VI–IX",
+   "page": "fol. 39v–40",
+   "place": "Bílenice",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 47,
    "type": "N",
    "year": 1683,
@@ -216,6 +256,72 @@
    "months": "II–IX",
    "page": "fol. 44v–45",
    "place": "Bílenice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 50,
+   "type": "N",
+   "year": 1686,
+   "months": "I–X",
+   "page": "fol. 46v–47",
+   "place": "Bílenice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 51,
+   "type": "N",
+   "year": 1686,
+   "year_to": 1687,
+   "months": "XI–IV",
+   "page": "fol. 47v–48",
+   "place": "Bílenice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 52,
+   "type": "N",
+   "year": 1687,
+   "year_to": 1688,
+   "months": "VI–VIII",
+   "page": "fol. 48v–49",
+   "place": "Bílenice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 56,
+   "type": "N",
+   "year": 1687,
+   "year_to": 1689,
+   "months": "XII–X",
+   "page": "fol. 52v–53",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 63,
+   "type": "N",
+   "year": 1686,
+   "year_to": 1687,
+   "months": "V–III",
+   "page": "fol. 59v–60",
+   "place": "Dražovice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 64,
+   "type": "N",
+   "year": 1687,
+   "months": "III–XII",
+   "page": "fol. 60v–61",
+   "place": "Dražovice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 65,
+   "type": "N",
+   "year": 1688,
+   "months": "I–XII",
+   "page": "fol. 61v–62",
+   "place": "Dražovice",
    "by": "HonzinaThor"
   },
   {
@@ -286,12 +392,88 @@
    "by": "HonzinaThor"
   },
   {
+   "scan": 89,
+   "type": "N",
+   "year": 1685,
+   "months": "V–X",
+   "page": "fol. 85v–86",
+   "place": "Soběšice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 90,
+   "type": "N",
+   "year": 1685,
+   "year_to": 1686,
+   "months": "XI–IV",
+   "page": "fol. 86v–88",
+   "place": "Soběšice",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 91,
    "type": "N",
    "year": 1685,
    "year_to": 1686,
    "months": "XI–IV",
    "page": "fol. 87v–88",
+   "place": "Soběšice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 92,
+   "type": "N",
+   "year": 1686,
+   "year_to": 1687,
+   "months": "V–III",
+   "page": "fol. 88v–89",
+   "place": "Soběšice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 93,
+   "type": "N",
+   "year": 1687,
+   "months": "IV–X",
+   "page": "fol. 89v–90",
+   "place": "Soběšice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 94,
+   "type": "N",
+   "year": 1687,
+   "year_to": 1688,
+   "months": "XI–VII",
+   "page": "fol. 90v–91",
+   "place": "Soběšice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 95,
+   "type": "N",
+   "year": 1688,
+   "year_to": 1689,
+   "months": "VII–V",
+   "page": "fol. 91v–92",
+   "place": "Soběšice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 96,
+   "type": "N",
+   "year": 1689,
+   "months": "V–XII",
+   "page": "fol. 92v–93",
+   "place": "Soběšice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 97,
+   "type": "N",
+   "year": 1690,
+   "months": "I–VIII",
+   "page": "fol. 93v–94",
    "place": "Soběšice",
    "by": "HonzinaThor"
   }
@@ -304,6 +486,10 @@
   {
    "by": "HonzinaThor",
    "date": "2026-12-25"
+  },
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-28"
   }
  ]
 }

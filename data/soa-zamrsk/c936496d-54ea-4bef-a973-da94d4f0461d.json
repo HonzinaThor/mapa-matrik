@@ -1,0 +1,131 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "c936496d-54ea-4bef-a973-da94d4f0461d",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/c936496d-54ea-4bef-a973-da94d4f0461d",
+ "signature": "70-31",
+ "parish": "Jičín",
+ "records": {
+  "O": "1707–1729",
+  "Z": "1707–1748"
+ },
+ "scans": 113,
+ "places": [
+  "Jičín",
+  "Dílce",
+  "Kacákova Lhota",
+  "Kbelnice",
+  "Moravčice",
+  "Robousy",
+  "Studeňany",
+  "Zebín",
+  "Milíčeves",
+  "Nemyčeves",
+  "Vitiněves",
+  "Butoves",
+  "Hubálov",
+  "Popovice",
+  "Tuř",
+  "Bradlecká Lhota",
+  "Březka",
+  "Cidlina",
+  "Dolní Zámezí",
+  "Doubravice",
+  "Horní Zámezí",
+  "Kyje",
+  "Peklo",
+  "Pekloves",
+  "Podůlší",
+  "Těšín",
+  "Újezdec",
+  "Železnice"
+ ],
+ "place_codes": {
+  "Dílce": 124532,
+  "Kacákova Lhota": 171786,
+  "Kbelnice": 124575,
+  "Moravčice": 140210,
+  "Robousy": 140228,
+  "Studeňany": 137839,
+  "Milíčeves": 149845,
+  "Nemyčeves": 103276,
+  "Vitiněves": 182915,
+  "Butoves": 171760,
+  "Hubálov": 171778,
+  "Popovice": 125831,
+  "Tuř": 171794,
+  "Bradlecká Lhota": 8991,
+  "Březka": 17698,
+  "Cidlina": 17701,
+  "Doubravice": 17710,
+  "Kyje": 78409,
+  "Pekloves": 410314,
+  "Podůlší": 410284,
+  "Těšín": 151696,
+  "Újezdec": 161861,
+  "Železnice": 196126
+ },
+ "points": [
+  {
+   "scan": 22,
+   "type": "O",
+   "year": 1720,
+   "year_to": 1721,
+   "months": "IX–VI",
+   "page": "34–35",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 23,
+   "type": "O",
+   "year": 1721,
+   "year_to": 1722,
+   "months": "VII–II",
+   "page": "36–37",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 24,
+   "type": "O",
+   "year": 1722,
+   "year_to": 1723,
+   "months": "II–I",
+   "page": "38–39",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 27,
+   "type": "O",
+   "year": 1725,
+   "year_to": 1726,
+   "months": "V–X",
+   "page": "44–45",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 36,
+   "type": "Z",
+   "year": 1708,
+   "year_to": 1709,
+   "months": "V–XII",
+   "page": "222–223",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 38,
+   "type": "Z",
+   "year": 1710,
+   "year_to": 1712,
+   "months": "II–III",
+   "page": "226–227",
+   "by": "HonzinaThor"
+  }
+ ],
+ "sources": [
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-28"
+  }
+ ]
+}

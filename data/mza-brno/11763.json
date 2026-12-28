@@ -1,0 +1,49 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "11763",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/11763",
+ "signature": "17673",
+ "parish": "Brno-Obřany",
+ "records": {
+  "Z": "1894–1945"
+ },
+ "places": [
+  "Brno",
+  "Maloměřice",
+  "Soběšice",
+  "Řicmanice"
+ ],
+ "place_codes": {
+  "Maloměřice": 490377,
+  "Soběšice": 411728,
+  "Řicmanice": 145441
+ },
+ "points": [
+  {
+   "scan": 117,
+   "type": "Z",
+   "year": 1923,
+   "months": "I–IV",
+   "page": "230–231",
+   "place": "Maloměřice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 118,
+   "type": "Z",
+   "year": 1923,
+   "months": "V–VIII",
+   "page": "232–233",
+   "place": "Maloměřice",
+   "by": "HonzinaThor"
+  }
+ ],
+ "sources": [
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-28"
+  }
+ ]
+}

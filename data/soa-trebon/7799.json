@@ -11,6 +11,23 @@
  },
  "points": [
   {
+   "scan": 3,
+   "type": "O",
+   "year": 1797,
+   "year_to": 1798,
+   "months": "II–VIII",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1800,
+   "year_to": 1801,
+   "months": "I–VI",
+   "page": "4–5",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 38,
    "type": "O",
    "year": 1820,
@@ -22,6 +39,10 @@
   {
    "by": "matriky-index",
    "date": "2026-11-15"
+  },
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-28"
   }
  ]
 }

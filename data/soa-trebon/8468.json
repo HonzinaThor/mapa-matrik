@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "8468",
+ "url": "https://digi.ceskearchivy.cz/8468",
+ "signature": "Vojslavice 13, matrika Z 1711–1784",
+ "parish": "Vojslavice",
+ "records": {
+  "Z": "1711–1784"
+ },
+ "points": [
+  {
+   "scan": 44,
+   "type": "Z",
+   "year": 1741,
+   "year_to": 1743,
+   "months": "X–X",
+   "page": "26–27",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 45,
+   "type": "Z",
+   "year": 1743,
+   "year_to": 1746,
+   "months": "XI–IV",
+   "page": "28–29",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 46,
+   "type": "Z",
+   "year": 1746,
+   "year_to": 1747,
+   "months": "IV–V",
+   "page": "30–31",
+   "by": "HonzinaThor"
+  }
+ ],
+ "sources": [
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-28"
+  }
+ ]
+}

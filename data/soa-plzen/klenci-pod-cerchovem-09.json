@@ -26,6 +26,13 @@
  },
  "points": [
   {
+   "scan": 24,
+   "type": "N",
+   "year": 1836,
+   "months": "IX–X",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 31,
    "type": "N",
    "year": 1837,
@@ -55,6 +62,14 @@
    "year": 1837,
    "months": "IV",
    "page": "fol. 20",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1837,
+   "months": "VII",
+   "page": "fol. 14v–15",
    "by": "HonzinaThor"
   }
  ],
