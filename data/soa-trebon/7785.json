@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "7785",
+ "url": "https://digi.ceskearchivy.cz/7785",
+ "signature": "Ševětín 2",
+ "parish": "Ševětín",
+ "records": {
+  "N": "1739–1796"
+ },
+ "points": [
+  {
+   "scan": 146,
+   "type": "N",
+   "year": 1768,
+   "months": "VIII–IX",
+   "page": "286–287",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 177,
+   "type": "N",
+   "year": 1772,
+   "year_to": 1773,
+   "months": "IX–I",
+   "page": "348–349",
+   "by": "HonzinaThor"
+  }
+ ],
+ "sources": [
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-28"
+  }
+ ]
+}

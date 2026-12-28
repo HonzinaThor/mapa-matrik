@@ -115,11 +115,68 @@
    "by": "HonzinaThor"
   },
   {
+   "scan": 40,
+   "type": "N",
+   "year": 1764,
+   "months": "II–VII",
+   "page": "98–99",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 41,
+   "type": "N",
+   "year": 1764,
+   "year_to": 1765,
+   "months": "VII–I",
+   "page": "100–101",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 42,
+   "type": "N",
+   "year": 1765,
+   "months": "II–VIII",
+   "page": "102–103",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 43,
+   "type": "N",
+   "year": 1765,
+   "months": "VIII–XII",
+   "page": "104–105",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 44,
+   "type": "N",
+   "year": 1766,
+   "months": "II–VIII",
+   "page": "106–107",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 45,
    "type": "N",
    "year": 1766,
    "months": "XII",
    "by": "matriky-index"
+  },
+  {
+   "scan": 46,
+   "type": "N",
+   "year": 1767,
+   "months": "IV–XII",
+   "page": "110–111",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 47,
+   "type": "N",
+   "year": 1768,
+   "months": "I–IX",
+   "page": "112–113",
+   "by": "HonzinaThor"
   },
   {
    "scan": 48,
@@ -150,6 +207,10 @@
   },
   {
    "by": "matriky-index",
+   "date": "2026-12-28"
+  },
+  {
+   "by": "HonzinaThor",
    "date": "2026-12-28"
   }
  ]

@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "chlistov-02",
+ "url": "https://www.portafontium.eu/register/soap-pn/chlistov-02",
+ "signature": "Chlístov 02",
+ "parish": "Chlístov",
+ "records": {
+  "N": "1784–1825",
+  "iN": "1784–1825",
+  "O": "1787–1835",
+  "iO": "1787–1835",
+  "Z": "1786–1833",
+  "iZ": "1786–1833"
+ },
+ "scans": 186,
+ "places": [
+  "Chlistov",
+  "Křištín",
+  "Srbice",
+  "Tržek"
+ ],
+ "place_codes": {
+  "Chlistov": 51322,
+  "Křištín": 157597,
+  "Srbice": 98108,
+  "Tržek": 124249
+ },
+ "points": [
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1809,
+   "year_to": 1811,
+   "months": "II–V",
+   "page": "10–11",
+   "place": "Chlistov",
+   "by": "HonzinaThor"
+  }
+ ],
+ "sources": [
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-28"
+  }
+ ]
+}

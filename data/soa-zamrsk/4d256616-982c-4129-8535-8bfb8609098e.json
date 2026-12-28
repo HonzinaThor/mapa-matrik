@@ -1,0 +1,57 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "4d256616-982c-4129-8535-8bfb8609098e",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/4d256616-982c-4129-8535-8bfb8609098e",
+ "signature": "70-19",
+ "parish": "Jičín",
+ "records": {
+  "O": "1749–1770",
+  "Z": "1748–1770",
+  "N": "1744–1770"
+ },
+ "scans": 133,
+ "places": [
+  "Jičín",
+  "Dílce",
+  "Kacákova Lhota",
+  "Kbelnice",
+  "Moravčice",
+  "Robousy",
+  "Studeňany",
+  "Zebín"
+ ],
+ "place_codes": {
+  "Dílce": 124532,
+  "Kacákova Lhota": 171786,
+  "Kbelnice": 124575,
+  "Moravčice": 140210,
+  "Robousy": 140228,
+  "Studeňany": 137839
+ },
+ "points": [
+  {
+   "scan": 74,
+   "type": "N",
+   "year": 1770,
+   "months": "VIII–XI",
+   "page": "150–151",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 75,
+   "type": "N",
+   "year": 1770,
+   "months": "XI–XII",
+   "page": "152",
+   "by": "HonzinaThor"
+  }
+ ],
+ "sources": [
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-28"
+  }
+ ]
+}

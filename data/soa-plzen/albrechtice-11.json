@@ -107,6 +107,26 @@
    "by": "ondrnovy"
   },
   {
+   "scan": 97,
+   "type": "O",
+   "year": 1819,
+   "year_to": 1826,
+   "months": "XI–V",
+   "page": "239–240",
+   "place": "Ostružno",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 98,
+   "type": "O",
+   "year": 1826,
+   "year_to": 1828,
+   "months": "V–V",
+   "page": "241–242",
+   "place": "Ostružno",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 100,
    "type": "O",
    "year": 1831,
@@ -129,6 +149,10 @@
   {
    "by": "ondrnovy",
    "date": "2026-12-27"
+  },
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-28"
   }
  ]
 }

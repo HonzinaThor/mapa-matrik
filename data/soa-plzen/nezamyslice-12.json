@@ -361,12 +361,52 @@
    "by": "matriky-index"
   },
   {
+   "scan": 158,
+   "type": "Z",
+   "year": 1727,
+   "year_to": 1730,
+   "months": "IV–II",
+   "page": "fol. 162v–163",
+   "place": "Kejnice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 159,
+   "type": "Z",
+   "year": 1730,
+   "year_to": 1733,
+   "months": "III–X",
+   "page": "fol. 163v–164",
+   "place": "Kejnice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 160,
+   "type": "Z",
+   "year": 1733,
+   "year_to": 1735,
+   "months": "XI–IX",
+   "page": "fol. 164v–165",
+   "place": "Kejnice",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 161,
    "type": "Z",
    "year": 1736,
    "year_to": 1738,
    "place": "Kejnice",
    "by": "ondrnovy"
+  },
+  {
+   "scan": 162,
+   "type": "Z",
+   "year": 1738,
+   "year_to": 1744,
+   "months": "XI–VIII",
+   "page": "fol. 166v–167",
+   "place": "Kejnice",
+   "by": "HonzinaThor"
   },
   {
    "scan": 170,
@@ -398,19 +438,19 @@
   {
    "scan": 173,
    "type": "Z",
+   "year": 1708,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 173,
+   "type": "Z",
    "year": 1707,
    "year_to": 1711,
    "months": "VII–XII",
    "page": "fol. 178v–179",
    "place": "Frymburk",
    "by": "HonzinaThor"
-  },
-  {
-   "scan": 173,
-   "type": "Z",
-   "year": 1708,
-   "months": "IV",
-   "by": "matriky-index"
   },
   {
    "scan": 174,

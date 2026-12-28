@@ -1,0 +1,65 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "f413c386-9153-43bd-84a5-139233c8fd22",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/f413c386-9153-43bd-84a5-139233c8fd22",
+ "signature": "187-7",
+ "parish": "Železnice",
+ "records": {
+  "O": "1761–1789",
+  "Z": "1760–1779"
+ },
+ "scans": 150,
+ "places": [
+  "Železnice",
+  "Dolní Zámezí",
+  "Horní Zámezí",
+  "Těšín",
+  "Březka",
+  "Cidlina",
+  "Kyje",
+  "Podůlší",
+  "Bradlecká Lhota",
+  "Doubravice",
+  "Pekloves",
+  "Újezdec"
+ ],
+ "place_codes": {
+  "Železnice": 196126,
+  "Těšín": 151696,
+  "Březka": 17698,
+  "Cidlina": 17701,
+  "Kyje": 78409,
+  "Podůlší": 410284,
+  "Doubravice": 17710,
+  "Pekloves": 410314
+ },
+ "points": [
+  {
+   "scan": 27,
+   "type": "O",
+   "year": 1786,
+   "year_to": 1788,
+   "months": "IX–VI",
+   "page": "fol. 4–5",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 40,
+   "type": "O",
+   "year": 1787,
+   "year_to": 1789,
+   "months": "IX–II",
+   "page": "fol. 2–3",
+   "place": "Bradlecká Lhota",
+   "by": "HonzinaThor"
+  }
+ ],
+ "sources": [
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-28"
+  }
+ ]
+}

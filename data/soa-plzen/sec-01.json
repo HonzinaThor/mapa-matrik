@@ -1,0 +1,52 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "sec-01",
+ "url": "https://www.portafontium.eu/register/soap-pn/sec-01",
+ "signature": "Seč 01",
+ "parish": "Seč",
+ "records": {
+  "N": "1696–1765",
+  "O": "1696–1761",
+  "Z": "1696–1761"
+ },
+ "places": [
+  "Chlum",
+  "Chocenický Újezd",
+  "Seč",
+  "Únětice"
+ ],
+ "place_codes": {
+  "Chlum": 51519,
+  "Chocenický Újezd": 52019,
+  "Seč": 146439,
+  "Únětice": 174424
+ },
+ "points": [
+  {
+   "scan": 166,
+   "type": "O",
+   "year": 1744,
+   "year_to": 1745,
+   "months": "XI–XI",
+   "page": "160v–161",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 169,
+   "type": "O",
+   "year": 1748,
+   "year_to": 1750,
+   "months": "X–II",
+   "page": "163v–164",
+   "by": "HonzinaThor"
+  }
+ ],
+ "sources": [
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-28"
+  }
+ ]
+}

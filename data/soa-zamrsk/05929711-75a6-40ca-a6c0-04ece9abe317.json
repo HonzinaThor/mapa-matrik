@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "05929711-75a6-40ca-a6c0-04ece9abe317",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/05929711-75a6-40ca-a6c0-04ece9abe317",
+ "signature": "92-5841",
+ "parish": "Lochenice",
+ "records": {
+  "O": "1762–1784",
+  "N": "1762–1784",
+  "Z": "1762–1784"
+ },
+ "scans": 222,
+ "places": [
+  "Lochenice",
+  "Předměřice nad Labem"
+ ],
+ "place_codes": {
+  "Lochenice": 86410,
+  "Předměřice nad Labem": 134295
+ },
+ "points": [
+  {
+   "scan": 33,
+   "type": "N",
+   "year": 1771,
+   "months": "VII–IX",
+   "page": "fol. 73–74",
+   "by": "HonzinaThor"
+  }
+ ],
+ "sources": [
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-28"
+  }
+ ]
+}

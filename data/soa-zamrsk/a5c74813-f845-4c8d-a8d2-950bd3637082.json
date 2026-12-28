@@ -1,0 +1,146 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "a5c74813-f845-4c8d-a8d2-950bd3637082",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/a5c74813-f845-4c8d-a8d2-950bd3637082",
+ "signature": "5094",
+ "parish": "Poniklá",
+ "records": {
+  "O": "1700–1754",
+  "N": "1700–1773",
+  "iN": "1700–1773"
+ },
+ "scans": 203,
+ "places": [
+  "Křížlice",
+  "Roudnice",
+  "Vítkovice",
+  "Poniklá",
+  "Jestřabí v Krkonoších",
+  "Víchovská Lhota"
+ ],
+ "place_codes": {
+  "Křížlice": 76562,
+  "Roudnice": 59048,
+  "Vítkovice": 183121,
+  "Poniklá": 125687,
+  "Jestřabí v Krkonoších": 59021,
+  "Víchovská Lhota": 181790
+ },
+ "points": [
+  {
+   "scan": 5,
+   "type": "N",
+   "year": 1700,
+   "months": "III–XII",
+   "page": "fol. 2–3",
+   "place": "Křížlice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 41,
+   "type": "N",
+   "year": 1725,
+   "months": "I–VII",
+   "page": "fol. 73–74",
+   "place": "Křížlice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 48,
+   "type": "N",
+   "year": 1730,
+   "year_to": 1731,
+   "months": "V–III",
+   "page": "fol. 87–88",
+   "place": "Křížlice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 67,
+   "type": "N",
+   "year": 1743,
+   "year_to": 1744,
+   "months": "XI–VI",
+   "page": "fol. 125–126",
+   "place": "Křížlice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 71,
+   "type": "N",
+   "year": 1745,
+   "year_to": 1746,
+   "months": "XI–I",
+   "page": "fol. 133–134",
+   "place": "Křížlice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 96,
+   "type": "N",
+   "year": 1756,
+   "months": "IV–VI",
+   "page": "fol. 183–184",
+   "place": "Křížlice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 173,
+   "type": "O",
+   "year": 1738,
+   "year_to": 1739,
+   "months": "X–XI",
+   "page": "fol. 38–39",
+   "place": "Vítkovice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 174,
+   "type": "O",
+   "year": 1739,
+   "year_to": 1740,
+   "months": "XI–XI",
+   "page": "fol. 40–41",
+   "place": "Vítkovice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 175,
+   "type": "O",
+   "year": 1740,
+   "year_to": 1742,
+   "months": "XI–XI",
+   "page": "fol. 42–43",
+   "place": "Vítkovice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 177,
+   "type": "O",
+   "year": 1743,
+   "year_to": 1744,
+   "months": "XI–XI",
+   "page": "fol. 46–47",
+   "place": "Vítkovice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 182,
+   "type": "O",
+   "year": 1749,
+   "year_to": 1750,
+   "months": "V–II",
+   "page": "fol. 56–57",
+   "place": "Vítkovice",
+   "by": "HonzinaThor"
+  }
+ ],
+ "sources": [
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-28"
+  }
+ ]
+}

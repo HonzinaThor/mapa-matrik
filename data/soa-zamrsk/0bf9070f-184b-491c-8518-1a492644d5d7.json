@@ -1,0 +1,67 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "0bf9070f-184b-491c-8518-1a492644d5d7",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/0bf9070f-184b-491c-8518-1a492644d5d7",
+ "signature": "Sbírka matrik Východočeského kraje, sign. 4898, N+O Horní Štěpanice 1700–1776",
+ "parish": "Horní Štěpanice",
+ "records": {
+  "N": "1700–1765",
+  "O": "1700–1776"
+ },
+ "places": [
+  "Benecko",
+  "Dolní Štěpanice",
+  "Horní Štěpanice",
+  "Mrklov",
+  "Rychlov",
+  "Sychrov",
+  "Štěpanická Lhota",
+  "Zákoutí",
+  "Žalý"
+ ],
+ "place_codes": {
+  "Benecko": 2135,
+  "Dolní Štěpanice": 2143,
+  "Horní Štěpanice": 2151,
+  "Mrklov": 2160,
+  "Rychlov": 2178,
+  "Štěpanická Lhota": 2186,
+  "Zákoutí": 410811,
+  "Žalý": 410829
+ },
+ "points": [
+  {
+   "scan": 111,
+   "type": "N",
+   "year": 1730,
+   "months": "X–XII",
+   "page": "106–107",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 112,
+   "type": "N",
+   "year": 1730,
+   "year_to": 1731,
+   "months": "XII–III",
+   "page": "107–108",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 113,
+   "type": "N",
+   "year": 1731,
+   "months": "III–V",
+   "page": "108–109",
+   "by": "HonzinaThor"
+  }
+ ],
+ "sources": [
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-28"
+  }
+ ]
+}

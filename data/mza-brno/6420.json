@@ -1,0 +1,29 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6420",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6420",
+ "signature": "10470, O Jinošov 1739–1788",
+ "parish": "Jinošov",
+ "records": {
+  "O": "1739–1788"
+ },
+ "points": [
+  {
+   "scan": 38,
+   "type": "O",
+   "year": 1774,
+   "year_to": 1775,
+   "months": "V–XI",
+   "page": "72–73",
+   "by": "HonzinaThor"
+  }
+ ],
+ "sources": [
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-28"
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "5630",
+ "url": "https://digi.ceskearchivy.cz/5630",
+ "signature": "Mladá Vožice 3 1685-1733",
+ "parish": "Mladá Vožice",
+ "records": {
+  "N": "1685–1733",
+  "O": "1685–1733",
+  "Z": "1685–1733"
+ },
+ "points": [
+  {
+   "scan": 138,
+   "type": "N",
+   "year": 1717,
+   "months": "VI–X",
+   "page": "252–253",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 145,
+   "type": "N",
+   "year": 1719,
+   "months": "VIII–XII",
+   "page": "264–265",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 179,
+   "type": "O",
+   "year": 1707,
+   "year_to": 1709,
+   "months": "X–IX",
+   "page": "330–331",
+   "by": "HonzinaThor"
+  }
+ ],
+ "sources": [
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-28"
+  }
+ ]
+}

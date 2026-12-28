@@ -1,0 +1,29 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "3436",
+ "url": "https://digi.ceskearchivy.cz/3436",
+ "signature": "Dubné 54 1787-1863",
+ "parish": "Dubné",
+ "records": {
+  "O": "1787–1863"
+ },
+ "points": [
+  {
+   "scan": 20,
+   "type": "O",
+   "year": 1844,
+   "year_to": 1845,
+   "months": "X–II",
+   "page": "483",
+   "by": "HonzinaThor"
+  }
+ ],
+ "sources": [
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-28"
+  }
+ ]
+}

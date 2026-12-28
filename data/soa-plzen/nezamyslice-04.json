@@ -36,6 +36,63 @@
  "district": "Klatovy",
  "points": [
   {
+   "scan": 9,
+   "type": "O",
+   "year": 1764,
+   "months": "XI",
+   "page": "fol. 6",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1765,
+   "months": "I–V",
+   "page": "fol. 7",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 11,
+   "type": "O",
+   "year": 1765,
+   "months": "VI–XI",
+   "page": "fol. 8",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 12,
+   "type": "O",
+   "year": 1766,
+   "months": "I–X",
+   "page": "fol. 9",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 13,
+   "type": "O",
+   "year": 1766,
+   "months": "XI",
+   "page": "fol. 10",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 14,
+   "type": "O",
+   "year": 1766,
+   "year_to": 1767,
+   "months": "XI–V",
+   "page": "fol. 11",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 15,
+   "type": "O",
+   "year": 1767,
+   "months": "VI–X",
+   "page": "fol. 12",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 16,
    "type": "O",
    "year": 1767,
@@ -43,6 +100,22 @@
    "months": "XI-I",
    "page": "fol. 12-13 (Anno 1768 fol. 13)",
    "by": "ondrnovy"
+  },
+  {
+   "scan": 17,
+   "type": "O",
+   "year": 1768,
+   "months": "IV–VII",
+   "page": "fol. 14",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 18,
+   "type": "O",
+   "year": 1768,
+   "months": "IX–XI",
+   "page": "fol. 15",
+   "by": "HonzinaThor"
   },
   {
    "scan": 19,
@@ -61,6 +134,38 @@
    "by": "matriky-index"
   },
   {
+   "scan": 20,
+   "type": "O",
+   "year": 1769,
+   "months": "IV–X",
+   "page": "fol. 17",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 21,
+   "type": "O",
+   "year": 1769,
+   "months": "X–XI",
+   "page": "fol. 18",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 22,
+   "type": "O",
+   "year": 1769,
+   "months": "XI",
+   "page": "fol. 19",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 23,
+   "type": "O",
+   "year": 1769,
+   "months": "XI",
+   "page": "fol. 20",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 24,
    "type": "O",
    "year": 1769,
@@ -68,6 +173,14 @@
    "months": "XI-VIII",
    "page": "fol. 20-21 (Anno 1770 fol. 21)",
    "by": "ondrnovy"
+  },
+  {
+   "scan": 25,
+   "type": "O",
+   "year": 1770,
+   "months": "IX–X",
+   "page": "fol. 22",
+   "by": "HonzinaThor"
   },
   {
    "scan": 26,
@@ -154,6 +267,73 @@
    "by": "schranka"
   },
   {
+   "scan": 231,
+   "type": "Z",
+   "year": 1771,
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 234,
+   "type": "Z",
+   "year": 1771,
+   "year_to": 1772,
+   "page": "fol. 232",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 235,
+   "type": "Z",
+   "year": 1772,
+   "months": "I–II",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 240,
+   "type": "Z",
+   "year": 1772,
+   "page": "fol. 238",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 251,
+   "type": "Z",
+   "year": 1775,
+   "year_to": 1776,
+   "page": "fol. 249",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 252,
+   "type": "Z",
+   "year": 1776,
+   "months": "V–VII",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 253,
+   "type": "Z",
+   "year": 1776,
+   "months": "VIII–XI",
+   "page": "fol. 251",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 258,
+   "type": "Z",
+   "year": 1778,
+   "year_to": 1779,
+   "page": "fol. 256",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 259,
+   "type": "Z",
+   "year": 1779,
+   "months": "I–IV",
+   "page": "fol. 257",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 263,
    "type": "Z",
    "year": 1781,
@@ -184,6 +364,10 @@
   },
   {
    "by": "matriky-index",
+   "date": "2026-12-28"
+  },
+  {
+   "by": "HonzinaThor",
    "date": "2026-12-28"
   }
  ]
