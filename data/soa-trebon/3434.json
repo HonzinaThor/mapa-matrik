@@ -11,18 +11,23 @@
  },
  "points": [
   {
+   "scan": 4,
+   "type": "N",
+   "year": 1790,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
    "scan": 14,
    "type": "N",
    "year": 1800,
-   "year_to": 1801,
-   "months": "II–IV",
-   "page": "24–25",
-   "by": "HonzinaThor"
+   "months": "XI",
+   "by": "matriky-index"
   }
  ],
  "sources": [
   {
-   "by": "HonzinaThor",
+   "by": "matriky-index",
    "date": "2026-12-28"
   }
  ]

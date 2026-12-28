@@ -103,6 +103,13 @@
    "by": "HonzinaThor"
   },
   {
+   "scan": 71,
+   "type": "N",
+   "year": 1770,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
    "scan": 72,
    "type": "N",
    "year": 1770,
@@ -270,6 +277,10 @@
   },
   {
    "by": "HonzinaThor",
+   "date": "2026-12-28"
+  },
+  {
+   "by": "matriky-index",
    "date": "2026-12-28"
   }
  ]

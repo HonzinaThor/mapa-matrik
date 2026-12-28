@@ -7,26 +7,43 @@
  "signature": "Mladá Vožice 3 1685-1733",
  "parish": "Mladá Vožice",
  "records": {
-  "N": "1685–1733",
-  "O": "1685–1733",
-  "Z": "1685–1733"
+  "N": "1685–1733"
  },
  "points": [
   {
    "scan": 138,
    "type": "N",
    "year": 1717,
-   "months": "VI–X",
-   "page": "252–253",
-   "by": "HonzinaThor"
+   "months": "IX",
+   "by": "matriky-index"
   },
   {
    "scan": 145,
    "type": "N",
    "year": 1719,
-   "months": "VIII–XII",
-   "page": "264–265",
-   "by": "HonzinaThor"
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 151,
+   "type": "N",
+   "year": 1721,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 159,
+   "type": "N",
+   "year": 1723,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 166,
+   "type": "N",
+   "year": 1725,
+   "months": "VII",
+   "by": "matriky-index"
   },
   {
    "scan": 179,
@@ -36,9 +53,27 @@
    "months": "X–IX",
    "page": "330–331",
    "by": "HonzinaThor"
+  },
+  {
+   "scan": 216,
+   "type": "N",
+   "year": 1727,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 277,
+   "type": "N",
+   "year": 1733,
+   "months": "I",
+   "by": "matriky-index"
   }
  ],
  "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
+  },
   {
    "by": "HonzinaThor",
    "date": "2026-12-28"

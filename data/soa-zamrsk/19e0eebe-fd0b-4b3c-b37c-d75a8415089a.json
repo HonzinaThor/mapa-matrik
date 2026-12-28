@@ -8,33 +8,7 @@
  "parish": "Železnice",
  "records": {
   "N": "1751–1769",
-  "O": "1751–1761",
-  "Z": "1751–1759"
- },
- "scans": 142,
- "places": [
-  "Železnice",
-  "Bradlecká Lhota",
-  "Kyje",
-  "Podůlší",
-  "Dolní Zámezí",
-  "Horní Zámezí",
-  "Březka",
-  "Cidlina",
-  "Těšín",
-  "Újezdec",
-  "Doubravice",
-  "Pekloves"
- ],
- "place_codes": {
-  "Železnice": 196126,
-  "Kyje": 78409,
-  "Podůlší": 410284,
-  "Březka": 17698,
-  "Cidlina": 17701,
-  "Těšín": 151696,
-  "Doubravice": 17710,
-  "Pekloves": 410314
+  "O": "1751–1769"
  },
  "points": [
   {
@@ -80,12 +54,9 @@
   {
    "scan": 72,
    "type": "N",
-   "year": 1757,
-   "year_to": 1759,
-   "months": "II–IX",
-   "page": "125–126",
-   "place": "Dolní Zámezí",
-   "by": "HonzinaThor"
+   "year": 1758,
+   "months": "I",
+   "by": "matriky-index"
   },
   {
    "scan": 73,
@@ -110,12 +81,9 @@
   {
    "scan": 79,
    "type": "N",
-   "year": 1754,
-   "year_to": 1761,
-   "months": "XI–I",
-   "page": "137–138",
-   "place": "Horní Zámezí",
-   "by": "HonzinaThor"
+   "year": 1758,
+   "months": "V",
+   "by": "matriky-index"
   },
   {
    "scan": 80,
@@ -190,6 +158,13 @@
    "by": "HonzinaThor"
   },
   {
+   "scan": 113,
+   "type": "O",
+   "year": 1757,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
    "scan": 118,
    "type": "O",
    "year": 1760,
@@ -200,8 +175,36 @@
  ],
  "sources": [
   {
+   "by": "matriky-index",
+   "date": "2026-12-28"
+  },
+  {
    "by": "HonzinaThor",
    "date": "2026-12-28"
   }
- ]
+ ],
+ "places": [
+  "Železnice",
+  "Bradlecká Lhota",
+  "Kyje",
+  "Podůlší",
+  "Dolní Zámezí",
+  "Horní Zámezí",
+  "Březka",
+  "Cidlina",
+  "Těšín",
+  "Újezdec",
+  "Doubravice",
+  "Pekloves"
+ ],
+ "place_codes": {
+  "Železnice": 196126,
+  "Kyje": 78409,
+  "Podůlší": 410284,
+  "Březka": 17698,
+  "Cidlina": 17701,
+  "Těšín": 151696,
+  "Doubravice": 17710,
+  "Pekloves": 410314
+ }
 }

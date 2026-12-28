@@ -4,24 +4,10 @@
  "portal": "portafontium",
  "portal_id": "zvikovec-07",
  "url": "https://www.portafontium.eu/register/soap-pn/zvikovec-07",
- "signature": "Zvíkovec 07",
+ "signature": "Zvíkovec 07, Matrika oddaných Matrika zemřelých",
  "parish": "Zvíkovec",
  "records": {
-  "O": "1687–1765",
-  "Z": "1688–1754"
- },
- "scans": 110,
- "places": [
-  "Hradiště",
-  "Chlum",
-  "Podmokly",
-  "Zvíkovec"
- ],
- "place_codes": {
-  "Hradiště": 124061,
-  "Chlum": 51527,
-  "Podmokly": 124079,
-  "Zvíkovec": 193976
+  "O": "1687–1765"
  },
  "points": [
   {
@@ -256,17 +242,31 @@
   {
    "scan": 43,
    "type": "O",
-   "year": 1757,
-   "year_to": 1758,
-   "months": "XI–IX",
-   "page": "80–81",
-   "by": "HonzinaThor"
+   "year": 1758,
+   "months": "I",
+   "by": "matriky-index"
   }
  ],
  "sources": [
   {
+   "by": "matriky-index",
+   "date": "2026-12-28"
+  },
+  {
    "by": "HonzinaThor",
    "date": "2026-12-28"
   }
- ]
+ ],
+ "places": [
+  "Hradiště",
+  "Chlum",
+  "Podmokly",
+  "Zvíkovec"
+ ],
+ "place_codes": {
+  "Hradiště": 124061,
+  "Chlum": 51527,
+  "Podmokly": 124079,
+  "Zvíkovec": 193976
+ }
 }

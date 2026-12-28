@@ -22,13 +22,15 @@
    "scan": 177,
    "type": "N",
    "year": 1772,
-   "year_to": 1773,
-   "months": "IX–I",
-   "page": "348–349",
-   "by": "HonzinaThor"
+   "months": "X",
+   "by": "matriky-index"
   }
  ],
  "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
+  },
   {
    "by": "HonzinaThor",
    "date": "2026-12-28"

@@ -7,10 +7,50 @@
  "signature": "70-7",
  "parish": "Jičín",
  "records": {
-  "N": "1690–1706",
-  "Z": "1690–1706"
+  "N": "1690–1706"
  },
- "scans": 190,
+ "points": [
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1694,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 94,
+   "type": "N",
+   "year": 1699,
+   "months": "VI",
+   "page": "180–181",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 116,
+   "type": "N",
+   "year": 1701,
+   "months": "V–VII",
+   "page": "224–225",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 117,
+   "type": "N",
+   "year": 1701,
+   "months": "VIII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
+  },
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-28"
+  }
+ ],
  "places": [
   "Jičín",
   "Milíčeves",
@@ -96,37 +136,5 @@
   "Obora": 52442,
   "Robousy": 140228,
   "Staré Místo": 123757
- },
- "points": [
-  {
-   "scan": 40,
-   "type": "N",
-   "year": 1694,
-   "months": "III–VI",
-   "page": "72–73",
-   "by": "HonzinaThor"
-  },
-  {
-   "scan": 94,
-   "type": "N",
-   "year": 1699,
-   "months": "VI",
-   "page": "180–181",
-   "by": "HonzinaThor"
-  },
-  {
-   "scan": 116,
-   "type": "N",
-   "year": 1701,
-   "months": "V–VII",
-   "page": "224–225",
-   "by": "HonzinaThor"
-  }
- ],
- "sources": [
-  {
-   "by": "HonzinaThor",
-   "date": "2026-12-28"
-  }
- ]
+ }
 }

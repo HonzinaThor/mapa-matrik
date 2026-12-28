@@ -7,10 +7,35 @@
  "signature": "70-5",
  "parish": "Jičín",
  "records": {
-  "N": "1673–1688",
-  "O": "1674–1679"
+  "N": "1673–1688"
  },
- "scans": 169,
+ "points": [
+  {
+   "scan": 160,
+   "type": "N",
+   "year": 1688,
+   "months": "IX–X",
+   "page": "308–309",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 162,
+   "type": "N",
+   "year": 1688,
+   "months": "XII",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
+  },
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-28"
+  }
+ ],
  "places": [
   "Jičín",
   "Čejkovice",
@@ -129,21 +154,5 @@
   "Vesec": 178144,
   "Vokšice": 123773,
   "Zámostí": 146111
- },
- "points": [
-  {
-   "scan": 160,
-   "type": "N",
-   "year": 1688,
-   "months": "IX–X",
-   "page": "308–309",
-   "by": "HonzinaThor"
-  }
- ],
- "sources": [
-  {
-   "by": "HonzinaThor",
-   "date": "2026-12-28"
-  }
- ]
+ }
 }

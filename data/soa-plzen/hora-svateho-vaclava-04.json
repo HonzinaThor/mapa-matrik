@@ -4,26 +4,10 @@
  "portal": "portafontium",
  "portal_id": "hora-svateho-vaclava-04",
  "url": "https://www.portafontium.eu/register/soap-pn/hora-svateho-vaclava-04",
- "signature": "Hora Svatého Václava 04",
+ "signature": "Hora Svatého Václava 04, Matrika zemřelých",
  "parish": "Hora Svatého Václava",
  "records": {
   "Z": "1751–1784"
- },
- "places": [
-  "Drahotín",
-  "Hora Svatého Václava",
-  "Hvožďany",
-  "Načetín",
-  "Šibanov",
-  "Šidlákov"
- ],
- "place_codes": {
-  "Drahotín": 31887,
-  "Hora Svatého Václava": 31895,
-  "Hvožďany": 97454,
-  "Načetín": 31909,
-  "Šibanov": 31925,
-  "Šidlákov": 31933
  },
  "points": [
   {
@@ -45,11 +29,9 @@
   {
    "scan": 4,
    "type": "Z",
-   "year": 1751,
-   "year_to": 1752,
-   "months": "XI–II",
-   "page": "4–5",
-   "by": "HonzinaThor"
+   "year": 1752,
+   "months": "II",
+   "by": "matriky-index"
   },
   {
    "scan": 5,
@@ -64,9 +46,8 @@
    "scan": 6,
    "type": "Z",
    "year": 1752,
-   "months": "III–VII",
-   "page": "6–7",
-   "by": "HonzinaThor"
+   "months": "IV",
+   "by": "matriky-index"
   },
   {
    "scan": 7,
@@ -192,8 +173,28 @@
  ],
  "sources": [
   {
+   "by": "matriky-index",
+   "date": "2026-12-28"
+  },
+  {
    "by": "HonzinaThor",
    "date": "2026-12-28"
   }
- ]
+ ],
+ "places": [
+  "Drahotín",
+  "Hora Svatého Václava",
+  "Hvožďany",
+  "Načetín",
+  "Šibanov",
+  "Šidlákov"
+ ],
+ "place_codes": {
+  "Drahotín": 31887,
+  "Hora Svatého Václava": 31895,
+  "Hvožďany": 97454,
+  "Načetín": 31909,
+  "Šibanov": 31925,
+  "Šidlákov": 31933
+ }
 }

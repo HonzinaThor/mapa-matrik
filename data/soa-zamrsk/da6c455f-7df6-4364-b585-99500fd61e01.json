@@ -9,7 +9,40 @@
  "records": {
   "N": "1707–1743"
  },
- "scans": 305,
+ "points": [
+  {
+   "scan": 102,
+   "type": "N",
+   "year": 1735,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 117,
+   "type": "N",
+   "year": 1739,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 126,
+   "type": "N",
+   "year": 1741,
+   "months": "V–VII",
+   "page": "246–247",
+   "by": "HonzinaThor"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-28"
+  },
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-28"
+  }
+ ],
  "places": [
   "Bradlecká Lhota",
   "Březka",
@@ -61,39 +94,5 @@
   "Moravčice": 140210,
   "Robousy": 140228,
   "Studeňany": 137839
- },
- "points": [
-  {
-   "scan": 102,
-   "type": "N",
-   "year": 1734,
-   "year_to": 1735,
-   "months": "XII–III",
-   "page": "197–198",
-   "by": "HonzinaThor"
-  },
-  {
-   "scan": 117,
-   "type": "N",
-   "year": 1738,
-   "year_to": 1739,
-   "months": "XII–III",
-   "page": "227–228",
-   "by": "HonzinaThor"
-  },
-  {
-   "scan": 126,
-   "type": "N",
-   "year": 1741,
-   "months": "V–VII",
-   "page": "246–247",
-   "by": "HonzinaThor"
-  }
- ],
- "sources": [
-  {
-   "by": "HonzinaThor",
-   "date": "2026-12-28"
-  }
- ]
+ }
 }
