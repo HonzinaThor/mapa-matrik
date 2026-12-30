@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "4452",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/4452",
+ "signature": "Bykáň 09, N 1784–1858",
+ "parish": "Bykáň",
+ "records": {
+  "N": "1784–1858"
+ },
+ "scans": 101,
+ "places": [
+  "Bahno"
+ ],
+ "place_codes": {
+  "Bahno": 20257
+ },
+ "points": [
+  {
+   "scan": 46,
+   "type": "N",
+   "year": 1831,
+   "year_to": 1832,
+   "months": "V–II",
+   "page": "86–87",
+   "place": "Bahno",
+   "by": "HonzinaThor"
+  }
+ ],
+ "sources": [
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-30"
+  }
+ ]
+}

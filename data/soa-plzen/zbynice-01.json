@@ -13,6 +13,14 @@
  },
  "points": [
   {
+   "scan": 4,
+   "type": "N",
+   "year": 1658,
+   "months": "I–II",
+   "page": "fol. 2",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 5,
    "type": "N",
    "year": 1658,
@@ -76,6 +84,48 @@
    "by": "pe-pan"
   },
   {
+   "scan": 14,
+   "type": "N",
+   "year": 1662,
+   "months": "IV–VIII",
+   "page": "fol. 11v–12",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 15,
+   "type": "N",
+   "year": 1662,
+   "year_to": 1663,
+   "months": "IX–II",
+   "page": "fol. 12v–13",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 16,
+   "type": "N",
+   "year": 1663,
+   "months": "I–VIII",
+   "page": "fol. 13v–14",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1663,
+   "months": "IX–XI",
+   "page": "fol. 14v–15",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 18,
+   "type": "N",
+   "year": 1663,
+   "year_to": 1664,
+   "months": "XII–III",
+   "page": "fol. 15v–16",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 19,
    "type": "N",
    "year": 1664,
@@ -95,6 +145,15 @@
    "year": 1665,
    "months": "III",
    "by": "pe-pan"
+  },
+  {
+   "scan": 22,
+   "type": "N",
+   "year": 1665,
+   "year_to": 1668,
+   "months": "IV–I",
+   "page": "fol. 19v–20",
+   "by": "HonzinaThor"
   },
   {
    "scan": 23,
@@ -334,6 +393,24 @@
    "by": "pe-pan"
   },
   {
+   "scan": 164,
+   "type": "Z",
+   "year": 1674,
+   "year_to": 1675,
+   "months": "III–II",
+   "page": "fol. 178",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 170,
+   "type": "Z",
+   "year": 1678,
+   "year_to": 1679,
+   "months": "II–IV",
+   "page": "fol. 183v–184",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 171,
    "type": "Z",
    "year": 1679,
@@ -472,6 +549,15 @@
    "year": 1698,
    "months": "III–XI",
    "by": "pe-pan"
+  },
+  {
+   "scan": 201,
+   "type": "Z",
+   "year": 1698,
+   "year_to": 1699,
+   "months": "XII–I",
+   "page": "fol. 214v–215",
+   "by": "HonzinaThor"
   },
   {
    "scan": 203,
@@ -783,6 +869,10 @@
   {
    "by": "HonzinaThor",
    "date": "2026-12-28"
+  },
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-30"
   }
  ]
 }

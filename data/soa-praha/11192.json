@@ -22,12 +22,25 @@
    "year": 1758,
    "months": "X",
    "by": "divisvac"
+  },
+  {
+   "scan": 132,
+   "type": "O",
+   "year": 1794,
+   "year_to": 1795,
+   "months": "IX–II",
+   "page": "256–257",
+   "by": "HonzinaThor"
   }
  ],
  "sources": [
   {
    "by": "divisvac",
    "date": "2026-12-28"
+  },
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-30"
   }
  ]
 }

@@ -25,6 +25,24 @@
    "by": "matriky-index"
   },
   {
+   "scan": 41,
+   "type": "O",
+   "year": 1785,
+   "year_to": 1787,
+   "months": "I–II",
+   "place": "Osek",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 42,
+   "type": "O",
+   "year": 1787,
+   "months": "V–XI",
+   "page": "2–3",
+   "place": "Osek",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 45,
    "type": "O",
    "year": 1786,
@@ -43,6 +61,26 @@
    "by": "schranka"
   },
   {
+   "scan": 57,
+   "type": "O",
+   "year": 1823,
+   "year_to": 1828,
+   "months": "V–X",
+   "page": "16–17",
+   "place": "Kozojedy",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 65,
+   "type": "O",
+   "year": 1824,
+   "year_to": 1828,
+   "months": "V–V",
+   "page": "14–15",
+   "place": "Češov",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 69,
    "type": "O",
    "year": 1790,
@@ -57,6 +95,10 @@
   {
    "by": "schranka",
    "date": "2026-12-20"
+  },
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-30"
   }
  ]
 }
